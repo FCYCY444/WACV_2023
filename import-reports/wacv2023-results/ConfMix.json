@@ -1,0 +1,654 @@
+{
+  "folder": "ConfMix",
+  "repo": "giuliomattolin/ConfMix",
+  "resolved_repo": "giuliomattolin/ConfMix",
+  "status": "imported",
+  "upstream_commit": "f4c0ef3c385f103597537e8b4d7624601732b2b3",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "27cda0c7398b07f9d3cfc59b22109a6c4c3df85aa63e72f596d3d5903fe692a6",
+  "scope_paths": [],
+  "license_label": "GPL-3.0",
+  "source_file_count": 105,
+  "code_file_count": 41,
+  "source_bytes": 3387369,
+  "example_file": "detect.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "e0bcb2ec72368986e448663adfa79968f1ebc9e9",
+      "mode": "100644",
+      "bytes": 4041
+    },
+    {
+      "path": "LICENSE",
+      "sha": "92b370f0e0e1b91cf8baf5d0f78c56a9824c39f1",
+      "mode": "100644",
+      "bytes": 35127
+    },
+    {
+      "path": "README.md",
+      "sha": "04c331015f804bce12bb4191d7ac86c5cf46c688",
+      "mode": "100644",
+      "bytes": 10047
+    },
+    {
+      "path": "data/Argoverse.yaml",
+      "sha": "43426f5ebe1589573bd91229295f0ba476db90a4",
+      "mode": "100644",
+      "bytes": 2778
+    },
+    {
+      "path": "data/Cityscapes.yaml",
+      "sha": "eba5309a779652195c3494f2d15541e94d5b7464",
+      "mode": "100644",
+      "bytes": 1652
+    },
+    {
+      "path": "data/Cityscapes2Foggy.yaml",
+      "sha": "a129151f2919374ad7aa115b4f1fa741dba1f181",
+      "mode": "100644",
+      "bytes": 2600
+    },
+    {
+      "path": "data/Cityscapes2Foggy_PseudoLabelling.yaml",
+      "sha": "d3b7d771c7822e3183accbbe9d0114e22e1b4c5f",
+      "mode": "100644",
+      "bytes": 1575
+    },
+    {
+      "path": "data/FoggyCityscapes.yaml",
+      "sha": "228ee4d4a6f1d08f25c4393f9664b6c6567cfe28",
+      "mode": "100644",
+      "bytes": 1616
+    },
+    {
+      "path": "data/GlobalWheat2020.yaml",
+      "sha": "4c43693f1d820bee8e78df630b4300684655cbc8",
+      "mode": "100644",
+      "bytes": 1926
+    },
+    {
+      "path": "data/KITTI2Cityscapes.yaml",
+      "sha": "0b1cbb441bff0e2a00b759dd51373c26068389df",
+      "mode": "100644",
+      "bytes": 1695
+    },
+    {
+      "path": "data/KITTI2Cityscapes_PseudoLabelling.yaml",
+      "sha": "618181dd3e9256066ab64c0f5bccc7a30aafda67",
+      "mode": "100644",
+      "bytes": 580
+    },
+    {
+      "path": "data/Objects365.yaml",
+      "sha": "4cc94753f5304ce2dbfdd605f780c9b070125d7e",
+      "mode": "100644",
+      "bytes": 8205
+    },
+    {
+      "path": "data/SKU-110K.yaml",
+      "sha": "2acf34d155bd3e1516ce790b01742deaa3696b64",
+      "mode": "100644",
+      "bytes": 2382
+    },
+    {
+      "path": "data/Sim10K2Cityscapes.yaml",
+      "sha": "59ece6e0270c61f3ff1b9670b1b004894b8766cf",
+      "mode": "100644",
+      "bytes": 1696
+    },
+    {
+      "path": "data/Sim10K2Cityscapes_PseudoLabelling.yaml",
+      "sha": "5c494c2d8a1ca91ddd375207d4247e93aedcb02a",
+      "mode": "100644",
+      "bytes": 582
+    },
+    {
+      "path": "data/VOC.yaml",
+      "sha": "ba7347917bbf69ceadbf8d1b058b1aae3910d155",
+      "mode": "100644",
+      "bytes": 3459
+    },
+    {
+      "path": "data/VisDrone.yaml",
+      "sha": "10337b46f10450ac7405883ab57a9a041531ab8a",
+      "mode": "100644",
+      "bytes": 2980
+    },
+    {
+      "path": "data/coco.yaml",
+      "sha": "0c0c4adab05df585c3c38ba07db5e29a03b5a3e0",
+      "mode": "100644",
+      "bytes": 2373
+    },
+    {
+      "path": "data/coco128.yaml",
+      "sha": "2517d2079257571e90fcdf7e3c8f6e6c035f0b06",
+      "mode": "100644",
+      "bytes": 1730
+    },
+    {
+      "path": "data/hyps/hyp.Objects365.yaml",
+      "sha": "74971740f7c73bf661950f339792b790a26b2b1c",
+      "mode": "100644",
+      "bytes": 673
+    },
+    {
+      "path": "data/hyps/hyp.VOC.yaml",
+      "sha": "0aa4e7d9f8f5162653e3999b04b4636b103c355f",
+      "mode": "100644",
+      "bytes": 1156
+    },
+    {
+      "path": "data/hyps/hyp.scratch-high.yaml",
+      "sha": "123cc8407413e9c130e21a3b5dd8ed33a3632db5",
+      "mode": "100644",
+      "bytes": 1683
+    },
+    {
+      "path": "data/hyps/hyp.scratch-low.yaml",
+      "sha": "b9ef1d55a3b6ec8873ac87d6f4aa0ca081868bd6",
+      "mode": "100644",
+      "bytes": 1691
+    },
+    {
+      "path": "data/hyps/hyp.scratch-med.yaml",
+      "sha": "d6867d7557bac73db7f8787db60cff4c4c64b440",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "data/images/bus.jpg",
+      "sha": "b43e311165c785f000eb7493ff8fb662d06a3f83",
+      "mode": "100644",
+      "bytes": 487438
+    },
+    {
+      "path": "data/images/zidane.jpg",
+      "sha": "92d72ea124760ce5dbf9425e3aa8f371e7481328",
+      "mode": "100644",
+      "bytes": 168949
+    },
+    {
+      "path": "data/scripts/download_weights.sh",
+      "sha": "e9fa65394178005ba42ad02b91fed2873effb66b",
+      "mode": "100755",
+      "bytes": 523
+    },
+    {
+      "path": "data/scripts/get_coco.sh",
+      "sha": "0210c8ebbda4c8f2f2c03f064b73f8f51d3a7425",
+      "mode": "100755",
+      "bytes": 900
+    },
+    {
+      "path": "data/scripts/get_coco128.sh",
+      "sha": "ee05a867e5644be8cc7549b89cad89d5e84573d0",
+      "mode": "100644",
+      "bytes": 615
+    },
+    {
+      "path": "data/xView.yaml",
+      "sha": "3b38f1ff4439760e84cfdb58604ffaba58f38e33",
+      "mode": "100644",
+      "bytes": 5105
+    },
+    {
+      "path": "detect.py",
+      "sha": "8feb07d5f15e78034876cf642cdfa68e4ae299ea",
+      "mode": "100644",
+      "bytes": 13296
+    },
+    {
+      "path": "export.py",
+      "sha": "1d395ac1834665d171deb2c58c59ea9e12a26492",
+      "mode": "100644",
+      "bytes": 29723
+    },
+    {
+      "path": "hubconf.py",
+      "sha": "01f4eba08c81e99619d5eb1d29f066a983e3c326",
+      "mode": "100644",
+      "bytes": 6465
+    },
+    {
+      "path": "media/method.jpg",
+      "sha": "892da11196eb4ff5f0151aa6c0c2423b31df9e13",
+      "mode": "100644",
+      "bytes": 1406023
+    },
+    {
+      "path": "media/teaser.jpg",
+      "sha": "4e92daaf9f7d6d5c4779b270edc4ab4d1815b957",
+      "mode": "100644",
+      "bytes": 659078
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models/common.py",
+      "sha": "ce0f033957607894512c43c7ee6f1a4ad1e69f44",
+      "mode": "100644",
+      "bytes": 36840
+    },
+    {
+      "path": "models/experimental.py",
+      "sha": "7bf249e809842402bf2f263920c328250cfbcc30",
+      "mode": "100644",
+      "bytes": 4148
+    },
+    {
+      "path": "models/hub/anchors.yaml",
+      "sha": "e4d7beb06e07f295eaf58b1ebb2430a67997d2d4",
+      "mode": "100644",
+      "bytes": 3335
+    },
+    {
+      "path": "models/hub/yolov3-spp.yaml",
+      "sha": "c66982158ce82d4e4ed7241c469b6f0166f0db49",
+      "mode": "100644",
+      "bytes": 1567
+    },
+    {
+      "path": "models/hub/yolov3-tiny.yaml",
+      "sha": "b28b443152485e39dcf690d18c403780c898bfab",
+      "mode": "100644",
+      "bytes": 1232
+    },
+    {
+      "path": "models/hub/yolov3.yaml",
+      "sha": "d1ef91290a8d261ccaf3a9663802e78b6b4e7542",
+      "mode": "100644",
+      "bytes": 1558
+    },
+    {
+      "path": "models/hub/yolov5-bifpn.yaml",
+      "sha": "504815f5cfa03329618c4a1801f16ce68ec666e0",
+      "mode": "100644",
+      "bytes": 1423
+    },
+    {
+      "path": "models/hub/yolov5-fpn.yaml",
+      "sha": "a23e9c6fbf9f7f00c9e7f2a24bc8513a9d5717ea",
+      "mode": "100644",
+      "bytes": 1214
+    },
+    {
+      "path": "models/hub/yolov5-p2.yaml",
+      "sha": "554117dda59aca4a016b2ff42851d39cdc34f714",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "models/hub/yolov5-p34.yaml",
+      "sha": "dbf0f850083ebf546ae7fc367be029297c174da1",
+      "mode": "100644",
+      "bytes": 1349
+    },
+    {
+      "path": "models/hub/yolov5-p6.yaml",
+      "sha": "a17202f22044c0546bd9373ea58bd21c06b1d334",
+      "mode": "100644",
+      "bytes": 1741
+    },
+    {
+      "path": "models/hub/yolov5-p7.yaml",
+      "sha": "edd7d13a34a6c40e94d900ecce8ca64ae11bf5a1",
+      "mode": "100644",
+      "bytes": 2122
+    },
+    {
+      "path": "models/hub/yolov5-panet.yaml",
+      "sha": "ccfbf900691c5738b4705d2ce7944171b6152c98",
+      "mode": "100644",
+      "bytes": 1407
+    },
+    {
+      "path": "models/hub/yolov5l6.yaml",
+      "sha": "632c2cb699e3cf261da462ec7dd20c0ffb7aaad3",
+      "mode": "100644",
+      "bytes": 1820
+    },
+    {
+      "path": "models/hub/yolov5m6.yaml",
+      "sha": "ecc53fd68ba6421b4fe63d6693b6563ecaa0e981",
+      "mode": "100644",
+      "bytes": 1822
+    },
+    {
+      "path": "models/hub/yolov5n6.yaml",
+      "sha": "0c0c71d32551789d57e5f44fd936636ecb4e3414",
+      "mode": "100644",
+      "bytes": 1822
+    },
+    {
+      "path": "models/hub/yolov5s-cbam.yaml",
+      "sha": "9b6e7619916991b954c3a72660cf7b8eb3b02802",
+      "mode": "100644",
+      "bytes": 1480
+    },
+    {
+      "path": "models/hub/yolov5s-ghost.yaml",
+      "sha": "ff9519c3f1aa354f512ddab8b23e861d0f3de6c6",
+      "mode": "100644",
+      "bytes": 1483
+    },
+    {
+      "path": "models/hub/yolov5s-transformer.yaml",
+      "sha": "100d7c447527f1116e0edb3e1c096904fe3302f1",
+      "mode": "100644",
+      "bytes": 1441
+    },
+    {
+      "path": "models/hub/yolov5s6.yaml",
+      "sha": "a28fb559482b25a41531517a68f08253f08edb0f",
+      "mode": "100644",
+      "bytes": 1822
+    },
+    {
+      "path": "models/hub/yolov5x6.yaml",
+      "sha": "ba795c4aad319b94db0fb4fd6961e9ef0cac207a",
+      "mode": "100644",
+      "bytes": 1822
+    },
+    {
+      "path": "models/tf.py",
+      "sha": "202a957e3e63e1d8282901e0bbed46755251ae88",
+      "mode": "100644",
+      "bytes": 25508
+    },
+    {
+      "path": "models/yolo.py",
+      "sha": "aa8f99087bd29be29ec892d76e9d65858f0d9470",
+      "mode": "100644",
+      "bytes": 17926
+    },
+    {
+      "path": "models/yolo_original.py",
+      "sha": "c7674a57c1d2cd565ace9951fa6f2f254fbd961e",
+      "mode": "100644",
+      "bytes": 15355
+    },
+    {
+      "path": "models/yolov5l.yaml",
+      "sha": "ce8a5de46a2785f5537c09fe27f3077c057bb4f3",
+      "mode": "100644",
+      "bytes": 1401
+    },
+    {
+      "path": "models/yolov5m.yaml",
+      "sha": "ad13ab370ff6532931284a0193959afba214f6f4",
+      "mode": "100644",
+      "bytes": 1403
+    },
+    {
+      "path": "models/yolov5n.yaml",
+      "sha": "8a28a40d6e20383727da1a9eed180c9e13ee89fd",
+      "mode": "100644",
+      "bytes": 1403
+    },
+    {
+      "path": "models/yolov5s.yaml",
+      "sha": "f35beabb1e1c76f9ec2cad0cb7adbce76f6b7c4c",
+      "mode": "100644",
+      "bytes": 1403
+    },
+    {
+      "path": "models/yolov5x.yaml",
+      "sha": "f617a027d8a20a2b7c2a4b415da0941c02aeb3a3",
+      "mode": "100644",
+      "bytes": 1403
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "1b954842f64ad96c5e184168a61b14e7fe6fdd04",
+      "mode": "100755",
+      "bytes": 493
+    },
+    {
+      "path": "train.py",
+      "sha": "aa83c49ea228efc74adea9f09e11d75477b6dd1b",
+      "mode": "100644",
+      "bytes": 35116
+    },
+    {
+      "path": "uda_train.py",
+      "sha": "e53c6344daa7071a7c2c72e68167e4fd0e4a9770",
+      "mode": "100644",
+      "bytes": 43083
+    },
+    {
+      "path": "uda_val.py",
+      "sha": "172758f3c3511eef3a59fbba4beb5deb644e0d18",
+      "mode": "100644",
+      "bytes": 19456
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "a63c473a4340473f1036d483c165ece673b631e5",
+      "mode": "100644",
+      "bytes": 1093
+    },
+    {
+      "path": "utils/activations.py",
+      "sha": "084ce8c41230dcde25f0c01311a4c0abcd4584e7",
+      "mode": "100644",
+      "bytes": 3449
+    },
+    {
+      "path": "utils/augmentations.py",
+      "sha": "e2e973d140b69d4961297135805b2df9385b8267",
+      "mode": "100644",
+      "bytes": 11971
+    },
+    {
+      "path": "utils/autoanchor.py",
+      "sha": "1a4c52141bc68d9cb390a033eda90eddc2f235f7",
+      "mode": "100644",
+      "bytes": 7443
+    },
+    {
+      "path": "utils/autobatch.py",
+      "sha": "11009453b36a4ff62c9504c0febdbe0d3af755cc",
+      "mode": "100644",
+      "bytes": 2199
+    },
+    {
+      "path": "utils/aws/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "utils/aws/mime.sh",
+      "sha": "c319a83cfbdf09bea634c3bd9fca737c0b1dd505",
+      "mode": "100644",
+      "bytes": 780
+    },
+    {
+      "path": "utils/aws/resume.py",
+      "sha": "b21731c979a121ab8227280351b70d6062efd983",
+      "mode": "100644",
+      "bytes": 1198
+    },
+    {
+      "path": "utils/aws/userdata.sh",
+      "sha": "5fc1332ac1b0d1794cf8f8c5f6918059ae5dc381",
+      "mode": "100644",
+      "bytes": 1247
+    },
+    {
+      "path": "utils/benchmarks.py",
+      "sha": "99910050d0f77f0cd0b344cb8652a60034b4e250",
+      "mode": "100644",
+      "bytes": 6369
+    },
+    {
+      "path": "utils/callbacks.py",
+      "sha": "2b32df0bf1c13ffaaec2e7598bb7c16ae76ab14c",
+      "mode": "100644",
+      "bytes": 2402
+    },
+    {
+      "path": "utils/dataloaders.py",
+      "sha": "baed80baaf9142b0a49974bc219bbc03f345a682",
+      "mode": "100755",
+      "bytes": 49685
+    },
+    {
+      "path": "utils/docker/.dockerignore",
+      "sha": "af51ccc3d8df7681ca03ea6f5b669bac37e6baa6",
+      "mode": "100644",
+      "bytes": 3702
+    },
+    {
+      "path": "utils/docker/Dockerfile",
+      "sha": "182a6862b7b40c4f0baa8ceca733d3b8cc01f10d",
+      "mode": "100644",
+      "bytes": 873
+    },
+    {
+      "path": "utils/docker/Dockerfile-arm64",
+      "sha": "b7cec71dbf725fad40e2678c754c1813cab2ea08",
+      "mode": "100644",
+      "bytes": 990
+    },
+    {
+      "path": "utils/docker/Dockerfile-cpu",
+      "sha": "9d71624c28650fb46d7b4d2e7488320e05a1829e",
+      "mode": "100644",
+      "bytes": 880
+    },
+    {
+      "path": "utils/downloads.py",
+      "sha": "ebe5bd36e8ff87c85252eaa38bc9125f3c8c1e2b",
+      "mode": "100644",
+      "bytes": 7111
+    },
+    {
+      "path": "utils/flask_rest_api/README.md",
+      "sha": "a726acbd92043458311dd949cc09c0195cd35400",
+      "mode": "100644",
+      "bytes": 1710
+    },
+    {
+      "path": "utils/flask_rest_api/example_request.py",
+      "sha": "773ad893296750992789a77a59e0f5ad657d0e35",
+      "mode": "100644",
+      "bytes": 368
+    },
+    {
+      "path": "utils/flask_rest_api/restapi.py",
+      "sha": "08036dd644907e664e87ff0ee31a503da19c648e",
+      "mode": "100644",
+      "bytes": 1410
+    },
+    {
+      "path": "utils/general.py",
+      "sha": "0281ee6c0493d302641b729d8c85ea26166635f2",
+      "mode": "100755",
+      "bytes": 41731
+    },
+    {
+      "path": "utils/google_app_engine/Dockerfile",
+      "sha": "0155618f475104e9858b81470339558156c94e13",
+      "mode": "100644",
+      "bytes": 821
+    },
+    {
+      "path": "utils/google_app_engine/additional_requirements.txt",
+      "sha": "42d7ffc0eed83e62f67adde186a711ebeef0be5a",
+      "mode": "100644",
+      "bytes": 105
+    },
+    {
+      "path": "utils/google_app_engine/app.yaml",
+      "sha": "5056b7c1186d6ad278957bbd6e976c3a0f169a30",
+      "mode": "100644",
+      "bytes": 174
+    },
+    {
+      "path": "utils/loggers/__init__.py",
+      "sha": "1a454ede2203372f98274d9c7860c3ab36339f6c",
+      "mode": "100644",
+      "bytes": 8197
+    },
+    {
+      "path": "utils/loggers/wandb/README.md",
+      "sha": "d78324b4c8e9405f388091310227d51d1ead5712",
+      "mode": "100644",
+      "bytes": 10802
+    },
+    {
+      "path": "utils/loggers/wandb/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "utils/loggers/wandb/log_dataset.py",
+      "sha": "06e81fb693072c99703e5c52b169892b7fd9a8cc",
+      "mode": "100644",
+      "bytes": 1032
+    },
+    {
+      "path": "utils/loggers/wandb/sweep.py",
+      "sha": "d49ea6f2778b2e87d0f535c2b3595ccceebab459",
+      "mode": "100644",
+      "bytes": 1213
+    },
+    {
+      "path": "utils/loggers/wandb/sweep.yaml",
+      "sha": "688b1ea0285f42e779d301ba910bf4e9fe50305c",
+      "mode": "100644",
+      "bytes": 2463
+    },
+    {
+      "path": "utils/loggers/wandb/wandb_utils.py",
+      "sha": "04521bf3681ddc8be3db942820725d9061f47f6a",
+      "mode": "100644",
+      "bytes": 27586
+    },
+    {
+      "path": "utils/loss.py",
+      "sha": "21ddc12de14f8fbede4c9dddd51c04404e6cb443",
+      "mode": "100644",
+      "bytes": 10753
+    },
+    {
+      "path": "utils/metrics.py",
+      "sha": "e17747b703fa2fb51b8cb845debc1674367c1e68",
+      "mode": "100644",
+      "bytes": 14361
+    },
+    {
+      "path": "utils/plots.py",
+      "sha": "655a58a76023b8c925bfee228c0207b3d7d4d22a",
+      "mode": "100644",
+      "bytes": 21014
+    },
+    {
+      "path": "utils/torch_utils.py",
+      "sha": "ca32b1999e817e406cb1e9e56870ddd0810eb983",
+      "mode": "100644",
+      "bytes": 13435
+    },
+    {
+      "path": "val.py",
+      "sha": "8d775ac4f948f0c9b73338c5d13e52eb473379a6",
+      "mode": "100644",
+      "bytes": 19670
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
