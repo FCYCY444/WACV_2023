@@ -1,0 +1,156 @@
+{
+  "folder": "SDSSL",
+  "repo": "hagiss/SDSSL",
+  "resolved_repo": "hagiss/SDSSL",
+  "status": "imported",
+  "upstream_commit": "bbd34fab1b898a381a11566b915fa1e16158842b",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "bb179714b7e7e2458bd2f6c7d5c165b4e6c9e9fb17022ede56210cb91ce42b3b",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 22,
+  "code_file_count": 8,
+  "source_bytes": 491837,
+  "example_file": "pl_train_byol.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".github/workflows/python-publish.yml",
+      "sha": "4e1ef42d2b7c2a905e0f8ca522e6e62ff27a9416",
+      "mode": "100644",
+      "bytes": 865
+    },
+    {
+      "path": ".gitignore",
+      "sha": "a03c0288404678558536a0caff2a2f7c913d1be4",
+      "mode": "100644",
+      "bytes": 1806
+    },
+    {
+      "path": "LICENSE",
+      "sha": "cad43213602892aadc2290cca7afa74cc9f6af64",
+      "mode": "100644",
+      "bytes": 1066
+    },
+    {
+      "path": "README.md",
+      "sha": "98f60122535d873f534615fb930395c37e0c4b48",
+      "mode": "100644",
+      "bytes": 1657
+    },
+    {
+      "path": "SD_byol.json",
+      "sha": "a649308dd65fd0a9c70339d9d537bfe41d7dbaf7",
+      "mode": "100644",
+      "bytes": 616
+    },
+    {
+      "path": "SD_moco.json",
+      "sha": "c69baf2c4ff7b6fc6045bf26de4ab13a4e9041b8",
+      "mode": "100644",
+      "bytes": 614
+    },
+    {
+      "path": "SD_simclr.json",
+      "sha": "d327f45424272a05ef3e289baa484a767e9aa35b",
+      "mode": "100644",
+      "bytes": 618
+    },
+    {
+      "path": "baseline_byol.json",
+      "sha": "491e386cb32c5cfb10347456488dfe890a73eb31",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "baseline_moco.json",
+      "sha": "e6ee6c1caa1e7610913aff7949e51ce638db947b",
+      "mode": "100644",
+      "bytes": 547
+    },
+    {
+      "path": "baseline_simclr.json",
+      "sha": "9911e76ae1455cf39ff649b38edf27eec7d27954",
+      "mode": "100644",
+      "bytes": 600
+    },
+    {
+      "path": "byol_pytorch/__init__.py",
+      "sha": "7d9c56dd4a8618e40dd5abaa9d1f09fab07dc23f",
+      "mode": "100644",
+      "bytes": 54
+    },
+    {
+      "path": "byol_pytorch/byol_pytorch.py",
+      "sha": "b7109235354090e921b3b93431b680643b60f1f0",
+      "mode": "100644",
+      "bytes": 7454
+    },
+    {
+      "path": "examples/lightning/README.md",
+      "sha": "60f65b5a5707ab1f06bb1e656d5877c479c4db9c",
+      "mode": "100644",
+      "bytes": 196
+    },
+    {
+      "path": "examples/lightning/train.py",
+      "sha": "ada578b700c6ee553c3e708893003bd9d25bf722",
+      "mode": "100644",
+      "bytes": 2883
+    },
+    {
+      "path": "img.png",
+      "sha": "7b2c54a26aefa1939b56159044f71f5597f3be30",
+      "mode": "100644",
+      "bytes": 208548
+    },
+    {
+      "path": "img_1.png",
+      "sha": "f642d19a54a56c5a555b9f028a5e35fc2e6ab7c9",
+      "mode": "100644",
+      "bytes": 86523
+    },
+    {
+      "path": "img_2.png",
+      "sha": "ac12827520175374de2d5fd1f9a4ca9993805e05",
+      "mode": "100644",
+      "bytes": 78295
+    },
+    {
+      "path": "pl_train_byol.py",
+      "sha": "31a507ab4562500c95404177250e0fa1482d5abc",
+      "mode": "100644",
+      "bytes": 21392
+    },
+    {
+      "path": "pl_train_moco.py",
+      "sha": "e626d7ec83903f576a583c3d967616726f59a55c",
+      "mode": "100644",
+      "bytes": 22882
+    },
+    {
+      "path": "pl_train_simclr.py",
+      "sha": "b0183bab75eac148175fbfe38a913ecb4d775b67",
+      "mode": "100644",
+      "bytes": 22264
+    },
+    {
+      "path": "utils.py",
+      "sha": "6d46e8e4bd3c6b104fd6e5a285cf630739c173c5",
+      "mode": "100644",
+      "bytes": 21559
+    },
+    {
+      "path": "vision_transformer.py",
+      "sha": "b116f0bbcb46a82916b2cd1c48d4b78d2b1280f5",
+      "mode": "100644",
+      "bytes": 10800
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
