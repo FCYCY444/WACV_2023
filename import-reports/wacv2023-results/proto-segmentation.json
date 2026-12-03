@@ -1,0 +1,331 @@
+{
+  "folder": "proto-segmentation",
+  "repo": "gmum/proto-segmentation",
+  "resolved_repo": "gmum/proto-segmentation",
+  "status": "imported",
+  "upstream_commit": "395dc563a3d29f4649423e236fbc37e4438101c2",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "1e4b1fd4f8f4f64aa241b943f10acf0291e6dd67df4ea38ad1cde1f3cf1dc04b",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 50,
+  "code_file_count": 36,
+  "source_bytes": 4840010,
+  "example_file": "deeplab_features.py",
+  "omitted": [
+    {
+      "path": "deeplab_pytorch",
+      "sha": "4219467fa5de07985f834f1bd8c04c186dc8f6d8",
+      "mode": "160000",
+      "reason": "submodule"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "5ea3f0d73b13eacebcc6c602320d3540a4deb7e5",
+      "mode": "100644",
+      "bytes": 3076
+    },
+    {
+      "path": ".gitmodules",
+      "sha": "dad341896fd0284a63cab27967e751c123c7178c",
+      "mode": "100644",
+      "bytes": 292
+    },
+    {
+      "path": "LICENSE",
+      "sha": "0959ed6ea02ebb7b8dc768f6b9c9585233b3cbe6",
+      "mode": "100644",
+      "bytes": 1071
+    },
+    {
+      "path": "README.md",
+      "sha": "444975198a9f231d02f2ee0fee0116388e8c7bc9",
+      "mode": "100644",
+      "bytes": 3047
+    },
+    {
+      "path": "deeplab_features.py",
+      "sha": "98c0e0b441a5a2dce896e7386720a7acf8b6b55c",
+      "mode": "100644",
+      "bytes": 1954
+    },
+    {
+      "path": "densenet_features.py",
+      "sha": "01ee4941ec652819314d90e6438a94e743ce80f2",
+      "mode": "100644",
+      "bytes": 13756
+    },
+    {
+      "path": "env.sh",
+      "sha": "ca3a85969229ab5e983a21eb8d8944ac19f8c046",
+      "mode": "100644",
+      "bytes": 559
+    },
+    {
+      "path": "env.yml",
+      "sha": "b5b3cae3528f792409a6d9ce238470f7c9190749",
+      "mode": "100644",
+      "bytes": 4216
+    },
+    {
+      "path": "find_nearest.py",
+      "sha": "ca8c1782a049667ec851635191766adb2bc9e596",
+      "mode": "100644",
+      "bytes": 16802
+    },
+    {
+      "path": "global_analysis.py",
+      "sha": "9ad49ea5f645f721e588c286f8d41d6308d7d5ed",
+      "mode": "100644",
+      "bytes": 5794
+    },
+    {
+      "path": "helpers.py",
+      "sha": "efde26e709c9f07c0fc08ad3c56e7334e33bb876",
+      "mode": "100644",
+      "bytes": 2653
+    },
+    {
+      "path": "img_aug.py",
+      "sha": "ca05b1954a1c99aa785175885c6841d7ee5b7ce4",
+      "mode": "100644",
+      "bytes": 1596
+    },
+    {
+      "path": "links_to_datasets.txt",
+      "sha": "7b4de6c753e2fbe1466c09ee7adef28706f57ce0",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "local_analysis.py",
+      "sha": "1f80224baa6905b138e10422919a4755d96b2558",
+      "mode": "100644",
+      "bytes": 18101
+    },
+    {
+      "path": "log.py",
+      "sha": "8868fdc4e621d63b0c7eef675268fe6caeb44e6f",
+      "mode": "100644",
+      "bytes": 462
+    },
+    {
+      "path": "main.py",
+      "sha": "bd2ef4bffa1091f449cd4c5ccc70b954a7dac73c",
+      "mode": "100644",
+      "bytes": 8352
+    },
+    {
+      "path": "model.py",
+      "sha": "ef4a0bcf34344910e160adbfccb7f798c2b649ce",
+      "mode": "100644",
+      "bytes": 18137
+    },
+    {
+      "path": "preprocess.py",
+      "sha": "ce4d1be6851e9992c0c27b36d4e25e7a408715e7",
+      "mode": "100644",
+      "bytes": 820
+    },
+    {
+      "path": "protoseg_supplement.pdf",
+      "sha": "7da1b15e6bd45ce62849132f6ff51bcbefe76f93",
+      "mode": "100644",
+      "bytes": 4563721
+    },
+    {
+      "path": "prune.py",
+      "sha": "f803617099fb7b978bd66fa1e5d11d26bf4e1023",
+      "mode": "100644",
+      "bytes": 5674
+    },
+    {
+      "path": "push.py",
+      "sha": "78182241dcb57cfddf7c017a61528b681ea51569",
+      "mode": "100644",
+      "bytes": 16550
+    },
+    {
+      "path": "receptive_field.py",
+      "sha": "486c08cc4acd95a817ce432e0d8a59ef960262a6",
+      "mode": "100644",
+      "bytes": 6229
+    },
+    {
+      "path": "resnet_features.py",
+      "sha": "12ca632770fe0bef021c499aa863c8fa362de87f",
+      "mode": "100644",
+      "bytes": 10448
+    },
+    {
+      "path": "run_pruning.py",
+      "sha": "fbf7498f60a3f9bc7079a6e8744a4d7760dd39a6",
+      "mode": "100644",
+      "bytes": 5271
+    },
+    {
+      "path": "save.py",
+      "sha": "c958fb90bda81245274befd7e67caa85676328db",
+      "mode": "100644",
+      "bytes": 450
+    },
+    {
+      "path": "segmentation/__init__.py",
+      "sha": "1a72c016bb19e89b2c979630892e0fbf61386de5",
+      "mode": "100644",
+      "bytes": 113
+    },
+    {
+      "path": "segmentation/config.py",
+      "sha": "2300b341bf3af96177822a9cefa1ffac7ec4c4ff",
+      "mode": "100644",
+      "bytes": 853
+    },
+    {
+      "path": "segmentation/configs/cells.gin",
+      "sha": "db9a54722660ac7486659164b35c315f235f0a85",
+      "mode": "100644",
+      "bytes": 2057
+    },
+    {
+      "path": "segmentation/configs/cityscapes_kld_coco.gin",
+      "sha": "fae920da2ca9f41e73323345989d381a460e4800",
+      "mode": "100644",
+      "bytes": 2007
+    },
+    {
+      "path": "segmentation/configs/cityscapes_kld_imnet.gin",
+      "sha": "71decc9b947d44c10602f863e377bb9908596d17",
+      "mode": "100644",
+      "bytes": 2157
+    },
+    {
+      "path": "segmentation/configs/cityscapes_no_kld_imnet.gin",
+      "sha": "6f9ff80dd8833d2978252898f1036ad473463a7f",
+      "mode": "100644",
+      "bytes": 2007
+    },
+    {
+      "path": "segmentation/configs/pascal_kld_coco.gin",
+      "sha": "2263d3bb27559fe07d619646446b130f76e8741d",
+      "mode": "100644",
+      "bytes": 2021
+    },
+    {
+      "path": "segmentation/configs/pascal_kld_imnet.gin",
+      "sha": "d309ecd0ec3ffda7a9a9d6b5bc0d038ae47cf579",
+      "mode": "100644",
+      "bytes": 2022
+    },
+    {
+      "path": "segmentation/configs/pascal_no_kld_imnet.gin",
+      "sha": "d88c73d34f29ff0c84ffff07c86f612f870408cc",
+      "mode": "100644",
+      "bytes": 2021
+    },
+    {
+      "path": "segmentation/constants.py",
+      "sha": "89caf974f9eacb9f5286f6d5d25710e2f044311c",
+      "mode": "100644",
+      "bytes": 2470
+    },
+    {
+      "path": "segmentation/data_module.py",
+      "sha": "c1f5c24d41aaabbbe30006ecb7b9298071d735e6",
+      "mode": "100644",
+      "bytes": 2637
+    },
+    {
+      "path": "segmentation/dataset.py",
+      "sha": "4a590680e5f6cdf41aee22d9deb4f6160fc58048",
+      "mode": "100644",
+      "bytes": 5923
+    },
+    {
+      "path": "segmentation/eval_test.py",
+      "sha": "b7629c26379959eff00d3a2f78d7c79ad48972b2",
+      "mode": "100644",
+      "bytes": 4209
+    },
+    {
+      "path": "segmentation/eval_valid.py",
+      "sha": "e077b9c08891336dd1dd2638cfa2c57d748c44ab",
+      "mode": "100644",
+      "bytes": 14279
+    },
+    {
+      "path": "segmentation/img_to_numpy.py",
+      "sha": "d157d7be180b81432baa785d81ee74b1b4e5dcb8",
+      "mode": "100644",
+      "bytes": 1047
+    },
+    {
+      "path": "segmentation/module.py",
+      "sha": "fd5baf670daacb543bb1654330d8ef78ee3bdd3c",
+      "mode": "100644",
+      "bytes": 16505
+    },
+    {
+      "path": "segmentation/preprocess_cityscapes.py",
+      "sha": "b575d4a413b5dee788dbe6f36a61ab9a294d7fbc",
+      "mode": "100644",
+      "bytes": 6104
+    },
+    {
+      "path": "segmentation/preprocess_pascal.py",
+      "sha": "4c2472fe2fd7e06353e51a708e11d13761f705c2",
+      "mode": "100644",
+      "bytes": 3444
+    },
+    {
+      "path": "segmentation/push.py",
+      "sha": "4a1bafdfd8bbfabd7b2703cf74a1486051e63276",
+      "mode": "100644",
+      "bytes": 24030
+    },
+    {
+      "path": "segmentation/run_pruning.py",
+      "sha": "58ad27c1548b396c524b72cce6707cde4ec2d655",
+      "mode": "100644",
+      "bytes": 3140
+    },
+    {
+      "path": "segmentation/train.py",
+      "sha": "1dd9f23b4c963ff8817f7b775d770be6110e389b",
+      "mode": "100644",
+      "bytes": 9917
+    },
+    {
+      "path": "segmentation/utils.py",
+      "sha": "3c3d17d30eeab59f0226bb682fce3295793f6ab6",
+      "mode": "100644",
+      "bytes": 3754
+    },
+    {
+      "path": "settings.py",
+      "sha": "4382596b64903e00dce95331da8014153ad64993",
+      "mode": "100644",
+      "bytes": 1104
+    },
+    {
+      "path": "train_and_test.py",
+      "sha": "fa006bbd6a6adc9e1a82952726291b4a54762622",
+      "mode": "100644",
+      "bytes": 7365
+    },
+    {
+      "path": "vgg_features.py",
+      "sha": "cbfc3727107c37ab3df48f60469c0708566c1da9",
+      "mode": "100644",
+      "bytes": 9604
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

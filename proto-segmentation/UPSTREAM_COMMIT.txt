@@ -1,0 +1,6 @@
+Original source: https://github.com/gmum/proto-segmentation
+Resolved source: https://github.com/gmum/proto-segmentation
+Imported upstream SHA: 395dc563a3d29f4649423e236fbc37e4438101c2
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
