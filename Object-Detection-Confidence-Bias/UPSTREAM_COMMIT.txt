@@ -1,0 +1,6 @@
+Original source: https://github.com/Blueblue4/Object-Detection-Confidence-Bias
+Resolved source: https://github.com/Blueblue4/Object-Detection-Confidence-Bias
+Imported upstream SHA: c1ee22dc916531ea00638928c2886c234687725c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

@@ -1,13 +1,234 @@
 {
   "folder": "Object-Detection-Confidence-Bias",
   "repo": "Blueblue4/Object-Detection-Confidence-Bias",
-  "status": "link_only",
   "resolved_repo": "Blueblue4/Object-Detection-Confidence-Bias",
+  "status": "imported",
+  "upstream_commit": "c1ee22dc916531ea00638928c2886c234687725c",
+  "ref": "main",
   "checked_on": "2026-12-03",
-  "license_label": "unverified",
-  "reason": "License at LICENSE.txt is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
-  "source_file_count": 0,
-  "code_file_count": 0,
+  "manifest_fingerprint": "cebade4aae962ec42cfc79cd1a8d72831012ccbf0a7276d4e59939699d28610e",
+  "scope_paths": [],
+  "license_label": "MIT-0",
+  "source_file_count": 35,
+  "code_file_count": 8,
+  "source_bytes": 63173,
+  "example_file": "calibrate.py",
   "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "fd7e8bbdd3431e8a68ff944ae21d954467c6d2bb",
+      "mode": "100644",
+      "bytes": 1948
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha": "cd899538e80e17a354799c85a6604f7442e048d6",
+      "mode": "100644",
+      "bytes": 903
+    },
+    {
+      "path": "README.md",
+      "sha": "f12eeb1dc00742932ff52d215984a1a80545fd95",
+      "mode": "100644",
+      "bytes": 9242
+    },
+    {
+      "path": "calibrate.py",
+      "sha": "df3e2b101b4a1f8e427f3f66e99177e24af1f208",
+      "mode": "100644",
+      "bytes": 10207
+    },
+    {
+      "path": "config/ablate_metrics.yaml",
+      "sha": "474b48781690cca1573051f2412cf0a6669ea333",
+      "mode": "100644",
+      "bytes": 391
+    },
+    {
+      "path": "config/ablate_metrics_extended.yaml",
+      "sha": "af6b2e91239510f9549acb0208fadab338093389",
+      "mode": "100644",
+      "bytes": 428
+    },
+    {
+      "path": "config/ablate_modified_hist.yaml",
+      "sha": "1c3589281c35fa7c6cdf810d91f92d041108e196",
+      "mode": "100644",
+      "bytes": 423
+    },
+    {
+      "path": "config/all/default_calibrate.yaml",
+      "sha": "0fce61889293e7f06f372317a40029792a6314c4",
+      "mode": "100644",
+      "bytes": 781
+    },
+    {
+      "path": "config/all/default_ensemble.yaml",
+      "sha": "e101106f9bf72e964cfe03e163e93fbeea7c13c6",
+      "mode": "100644",
+      "bytes": 216
+    },
+    {
+      "path": "config/all/default_plot_miscal.yaml",
+      "sha": "71fb4f56e09dff73b49948cf58c2ec4c3962b78b",
+      "mode": "100644",
+      "bytes": 345
+    },
+    {
+      "path": "config/all/detections/default_all.yaml",
+      "sha": "a1199322ab62dcad7bace0aaf0ac55f66bda5883",
+      "mode": "100644",
+      "bytes": 4432
+    },
+    {
+      "path": "config/all/nms/nms.yaml",
+      "sha": "e2b240f062df7a5c06e4244ff1a0d40f44de3110",
+      "mode": "100644",
+      "bytes": 57
+    },
+    {
+      "path": "config/all/paths/annotations/coco_2017.yaml",
+      "sha": "0459a1cd6d44cadd848a90a08e32018312ac1b83",
+      "mode": "100644",
+      "bytes": 141
+    },
+    {
+      "path": "config/all/paths/detections/calibrated.yaml",
+      "sha": "09cf64e935747e2495dd3d7caa7c35afdc635609",
+      "mode": "100644",
+      "bytes": 24
+    },
+    {
+      "path": "config/all/paths/detections/default.yaml",
+      "sha": "7d74cb79cb7ea37781e226b248454e53757dcde2",
+      "mode": "100644",
+      "bytes": 24
+    },
+    {
+      "path": "config/all/settings/default.yaml",
+      "sha": "4513131cbb70fe08c81dc16d1d98f01bfe3e1a1b",
+      "mode": "100644",
+      "bytes": 165
+    },
+    {
+      "path": "config/calibrate_train.yaml",
+      "sha": "26a88b567656fd4d67638d284f5f1b7f914d8d9e",
+      "mode": "100644",
+      "bytes": 333
+    },
+    {
+      "path": "config/calibrate_train_larger_bbins.yaml",
+      "sha": "79b1126c1f50311f93d7c3a4244521eedb0c8f78",
+      "mode": "100644",
+      "bytes": 356
+    },
+    {
+      "path": "config/calibrate_train_larger_cbbins.yaml",
+      "sha": "55eb7e5b2c3dd8aadd714dd99528dbc76e8a25e8",
+      "mode": "100644",
+      "bytes": 398
+    },
+    {
+      "path": "config/calibrate_train_larger_cbins.yaml",
+      "sha": "1f31693dd28c78d539e69fafda2805b66da5f070",
+      "mode": "100644",
+      "bytes": 355
+    },
+    {
+      "path": "config/calibrate_val.yaml",
+      "sha": "98548764f48b523d2515e0bc801d004ee9162c7c",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "config/ensemble.yaml",
+      "sha": "51ca085bbaac028ef5bee6ba8550b9416aadec3f",
+      "mode": "100644",
+      "bytes": 239
+    },
+    {
+      "path": "config/explore_train.yaml",
+      "sha": "287bc9d2acc3e763c275e5410c8516c0e0d4ff2b",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "config/plot_miscal.yaml",
+      "sha": "e7899aed58b0b4a3b98dde1dfd832e5c925a404e",
+      "mode": "100644",
+      "bytes": 121
+    },
+    {
+      "path": "config/plot_mod_hist_bin.yaml",
+      "sha": "60469e1b5e53392962aa901c0afe3077448510c9",
+      "mode": "100644",
+      "bytes": 168
+    },
+    {
+      "path": "config/plot_org_hist_bin.yaml",
+      "sha": "9d715311d0c80a833562d12447bd276962f850ef",
+      "mode": "100644",
+      "bytes": 169
+    },
+    {
+      "path": "config/self_ensemble.yaml",
+      "sha": "3f0b640565477d0df52a21210be21d0a87b2d507",
+      "mode": "100644",
+      "bytes": 117
+    },
+    {
+      "path": "create_plots.py",
+      "sha": "b261b12020b05a9aaf9f752230398f69859b8219",
+      "mode": "100644",
+      "bytes": 3927
+    },
+    {
+      "path": "ensemble.py",
+      "sha": "0f25209c648928f85c2140f2f91ac5541d7e36ff",
+      "mode": "100644",
+      "bytes": 3000
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "e6f40fb4613f9b22a6c04724fb6487158812f64d",
+      "mode": "100644",
+      "bytes": 173
+    },
+    {
+      "path": "src/binning.py",
+      "sha": "8d433215c0746bc98a28ab93ae63d43d74509ead",
+      "mode": "100644",
+      "bytes": 2824
+    },
+    {
+      "path": "src/calib.py",
+      "sha": "422ce2aa0c4138ded2adc16307b4439f7d0821e6",
+      "mode": "100644",
+      "bytes": 6508
+    },
+    {
+      "path": "src/calibration_factory.py",
+      "sha": "fcb446514acacb73717b7c05bc80a67597847829",
+      "mode": "100644",
+      "bytes": 3195
+    },
+    {
+      "path": "src/utils/coco_helpers.py",
+      "sha": "d03bf9dea31ba8858d1df7b867532abd1d8ca49b",
+      "mode": "100644",
+      "bytes": 8444
+    },
+    {
+      "path": "src/utils/general.py",
+      "sha": "8b0d3c9324db3425593172da33c95f214e609aec",
+      "mode": "100644",
+      "bytes": 2464
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
   "provenance_file": "SOURCE.md"
 }
