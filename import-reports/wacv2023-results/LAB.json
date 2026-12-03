@@ -1,0 +1,103 @@
+{
+  "folder": "LAB",
+  "repo": "sfalkena/LAB",
+  "resolved_repo": "sfalkena/LAB",
+  "status": "imported",
+  "upstream_commit": "dae06852c61f1560e3b3255e77d56eb3629ae528",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "d57eeecdc39e373c36f2408949345008a157e03cf9f9b847769bd51d5b3172f2",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 9,
+  "code_file_count": 3,
+  "source_bytes": 2194037,
+  "example_file": "visualization/show_op_profile.py",
+  "omitted": [
+    {
+      "path": "compute-engine",
+      "sha": "660c810b2030b801d780bd909b8cb15977ba0001",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "larq",
+      "sha": "41b6be9670fb61d41a1a4b23629df72374745fef",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "zoo",
+      "sha": "4fdd7de9be455713b7fd6ff4eea7fe39da9238a8",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "zookeeper",
+      "sha": "9c0a51bf11bcc25065b2c3077962ee939906aea8",
+      "mode": "160000",
+      "reason": "submodule"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "a478c03f46a8a3563d88a1418baec5c8bb35aa67",
+      "mode": "100644",
+      "bytes": 1897
+    },
+    {
+      "path": ".gitmodules",
+      "sha": "55b9243c6bc539255ed88c3edf9ccb203c188b8f",
+      "mode": "100644",
+      "bytes": 330
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "92ac5b008eb4580af9b8db7e9078dc15ffd0f7c1",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": "imgs/l1_comparison.png",
+      "sha": "1a28c8ae90b39c98b2badb8aae0d8f0139586259",
+      "mode": "100644",
+      "bytes": 1445365
+    },
+    {
+      "path": "imgs/lab_arch.png",
+      "sha": "f5a59ecd41fb767978463824040fbcea9d2861cf",
+      "mode": "100644",
+      "bytes": 723976
+    },
+    {
+      "path": "install_requirements.sh",
+      "sha": "d20f848c350c6d750b93166ed84498de6d7a0ea0",
+      "mode": "100755",
+      "bytes": 152
+    },
+    {
+      "path": "visualization/show_op_profile.py",
+      "sha": "63fab10bcdb66677b729115315f5a046fa96ec79",
+      "mode": "100644",
+      "bytes": 2575
+    },
+    {
+      "path": "visualization/show_scatterplot.py",
+      "sha": "fa7acb10523074b60345390c8fe5391abb2e88ac",
+      "mode": "100644",
+      "bytes": 2237
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

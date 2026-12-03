@@ -1,0 +1,6 @@
+Original source: https://github.com/sfalkena/LAB
+Resolved source: https://github.com/sfalkena/LAB
+Imported upstream SHA: dae06852c61f1560e3b3255e77d56eb3629ae528
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
