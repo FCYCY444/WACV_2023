@@ -1,0 +1,2598 @@
+{
+  "folder": "KnowWhatToLabel",
+  "repo": "Yussef93/KnowWhatToLabel",
+  "resolved_repo": "Yussef93/KnowWhatToLabel",
+  "status": "imported",
+  "upstream_commit": "50d188c6edfce9a515e1a61b477d4d5fbe461e4a",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "60a94d895de379b6c5e55e9d4df3b71be02010e44219daed27d680048e11ea50",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 429,
+  "code_file_count": 7,
+  "source_bytes": 1099950,
+  "example_file": "WorkSpace.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "Code/Datasets.py",
+      "sha": "6cfd7d6b72c850daa56fe251c053a4f2fae8b8f8",
+      "mode": "100755",
+      "bytes": 6820
+    },
+    {
+      "path": "Code/Evaluation.py",
+      "sha": "b698582bf658ceb191ffe6b175914598ca064559",
+      "mode": "100755",
+      "bytes": 33955
+    },
+    {
+      "path": "Code/Evaluation_main.py",
+      "sha": "edda41ed4e7492a412818b188462e3cd472a54c2",
+      "mode": "100755",
+      "bytes": 4283
+    },
+    {
+      "path": "Code/Models.py",
+      "sha": "c25f7cc56f18e664f667ee0aac74c0daeadb141f",
+      "mode": "100755",
+      "bytes": 24839
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_0.pth",
+      "sha": "0e9976b9803bf1495e7c484bc1e0a8d8f5fdb56e",
+      "mode": "100644",
+      "bytes": 1686
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_1.pth",
+      "sha": "0e9976b9803bf1495e7c484bc1e0a8d8f5fdb56e",
+      "mode": "100644",
+      "bytes": 1686
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_10.pth",
+      "sha": "0e9976b9803bf1495e7c484bc1e0a8d8f5fdb56e",
+      "mode": "100644",
+      "bytes": 1686
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_11.pth",
+      "sha": "905c920db1798f4c1c6138a505f60bc1e524810b",
+      "mode": "100644",
+      "bytes": 1688
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_12.pth",
+      "sha": "b69eedd7cccfac08ea0ca43fd80d2d18c1ec433a",
+      "mode": "100644",
+      "bytes": 1688
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_13.pth",
+      "sha": "f96f3717fba7b067cea0a120f22fa5c25e612cce",
+      "mode": "100644",
+      "bytes": 1680
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_14.pth",
+      "sha": "51b46ea3a4681c31a79b16a796516a85348cb6da",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_15.pth",
+      "sha": "992ca4a4a270a7c5b6b676a01bf895107e400b9f",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_16.pth",
+      "sha": "1642d92fb4fbc813798d6bd767e22e29eac8b5b7",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_17.pth",
+      "sha": "b16d3268cdb6e977a05c3bffa535990b66928f55",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_18.pth",
+      "sha": "05fe6e0efb186d1f6a9a6f17e0909e9c9285ebd8",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_19.pth",
+      "sha": "924343a9013868f9a7f347f917fd7e997acf77fc",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_2.pth",
+      "sha": "d774c0f9938866f307b18326a29b16bed6a9cbb9",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_20.pth",
+      "sha": "8d63c16372156974fb129b72866d050795c7be5c",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_21.pth",
+      "sha": "3f18eb3e376e5069195fe65388d00a27dd66710f",
+      "mode": "100644",
+      "bytes": 1684
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_22.pth",
+      "sha": "e3ef7dfbc40708f6e1eb3786706ffb50f75a192b",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_23.pth",
+      "sha": "7b3aec3312f681712030681c6d30992ad757e302",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_24.pth",
+      "sha": "e07a3026988496dd6059d92818cb018467da397c",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_25.pth",
+      "sha": "6785d93959b9d7520b2461c3d62f41b071c33670",
+      "mode": "100644",
+      "bytes": 1681
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_26.pth",
+      "sha": "42e772769820859dfba73cba7b6d125461f7fa1a",
+      "mode": "100644",
+      "bytes": 1681
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_27.pth",
+      "sha": "13f74f81c651661f444b41a23e5060b3e139d0e3",
+      "mode": "100644",
+      "bytes": 1679
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_28.pth",
+      "sha": "c89c26235cfb950c4ad5633ad71d3272eab77d1f",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_29.pth",
+      "sha": "06c1fe9b2b2919b514363b1974368a7e562b2419",
+      "mode": "100644",
+      "bytes": 1688
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_3.pth",
+      "sha": "163fafb5e40efa21aedfed6fec56bc04186d649e",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_30.pth",
+      "sha": "7d464a3bb5677ffb679413b1cd9c52e897d4e42d",
+      "mode": "100644",
+      "bytes": 1684
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_31.pth",
+      "sha": "1d3d4a0612aa3fad5f1a9fbb4aa37fa096639e43",
+      "mode": "100644",
+      "bytes": 1690
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_32.pth",
+      "sha": "deb11f085966864d232731c1fce86683d63fc683",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_33.pth",
+      "sha": "eb6ceb7c37eab2bb654964c0ff81fe0871b70ba6",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_34.pth",
+      "sha": "c9417afdbb39fedaa58c1a3397287d2da01c52db",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_35.pth",
+      "sha": "ac154137695c4aa8e46f624ef083f374aa62fed7",
+      "mode": "100644",
+      "bytes": 1683
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_36.pth",
+      "sha": "e8acc7953ece09324ab0a4caa814bd0b4344158f",
+      "mode": "100644",
+      "bytes": 1686
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_37.pth",
+      "sha": "cac12d0e14ab77c662e6dfae71527cd05a8d833e",
+      "mode": "100644",
+      "bytes": 1690
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_38.pth",
+      "sha": "1d584b586da500c6ba5e994f26c2be497d60a16c",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_39.pth",
+      "sha": "0987c6a16cd40a2c14306dfde5e3722262f5f369",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_4.pth",
+      "sha": "e44ea680e46a772e900dd4f843c69005cad2b730",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_40.pth",
+      "sha": "1bffe6f80c3b26f2aa6a561fea3881f2040116d0",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_41.pth",
+      "sha": "be4ca44ea2a28b933e607b913c1a52a677a71e53",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_42.pth",
+      "sha": "b9f3a03148efb6ba9eebb4df022d5cbb18935e18",
+      "mode": "100644",
+      "bytes": 1682
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_5.pth",
+      "sha": "4e7fcc668e493406584eb4069cd8c7076b5bd361",
+      "mode": "100644",
+      "bytes": 1684
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_6.pth",
+      "sha": "a258100e9687367a03828a95d604da1f4f387dbe",
+      "mode": "100644",
+      "bytes": 1686
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_7.pth",
+      "sha": "027ee408ecf553009798068fbf4a2b2a3ba62a99",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_8.pth",
+      "sha": "52cc37f16968d96a47d20e9101f1f561aad47de7",
+      "mode": "100644",
+      "bytes": 1687
+    },
+    {
+      "path": "Code/Test_sets/B39/20percent_testset_9.pth",
+      "sha": "67ea2ce3c692643e4b64e916ed9973d9ba2edb68",
+      "mode": "100644",
+      "bytes": 1684
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_0_10_shot.pth",
+      "sha": "3ecee371536936eb16331d634561eff4e492c510",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_0_1_shot.pth",
+      "sha": "73738d3efb3eba5d11d95664bcbccfc6e459727b",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_0_3_shot.pth",
+      "sha": "35607373fcaf5082cf79b9d52b7c70fa65d91b9c",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_0_5_shot.pth",
+      "sha": "f55c29b80d2ae76f4f14d6604c458682b4a9f9a3",
+      "mode": "100644",
+      "bytes": 448
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_0_7_shot.pth",
+      "sha": "050b2a26630a4b5d857b61744f2a21ad50217fbd",
+      "mode": "100644",
+      "bytes": 519
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_10_3_shot.pth",
+      "sha": "10aa2033e7e75cad102f07bb1ae46e0fce821400",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_11_3_shot.pth",
+      "sha": "a1ca9ab89593861914992e8c059b08a2cbe3a446",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_12_3_shot.pth",
+      "sha": "b9d59b47e9e6a435322da43840ab48448b5f3fd1",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_13_3_shot.pth",
+      "sha": "bbf7630792fc84038643ece8d3a00d4c9c490779",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_14_3_shot.pth",
+      "sha": "b85d351ab4cc76e3a7d739116c4f1f4d577978ca",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_15_3_shot.pth",
+      "sha": "eed94a2b6791012c8e82a60e9d6b2baef8738dd2",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_16_3_shot.pth",
+      "sha": "9f10e8a4c3ba92b49ff29c547acb6b9b39dd4b0f",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_17_3_shot.pth",
+      "sha": "e1918ad0e4832b206931c48b07c2066a9dbdc0a7",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_18_3_shot.pth",
+      "sha": "fc7ec9aec45e0e76a64042c123fd2c256c283bc7",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_19_3_shot.pth",
+      "sha": "83f7eb65f430bc5ebd3c37ee8272d6c95e5e285f",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_1_10_shot.pth",
+      "sha": "27691412eb3ef81ab8507408982eafa91365d788",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_1_1_shot.pth",
+      "sha": "73738d3efb3eba5d11d95664bcbccfc6e459727b",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_1_3_shot.pth",
+      "sha": "9576ca57ae17373e0875ee55a84f0bf404493015",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_1_5_shot.pth",
+      "sha": "d25046414ec6b87781839a74d1cac9219bae0c66",
+      "mode": "100644",
+      "bytes": 448
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_1_7_shot.pth",
+      "sha": "36199a0079b0d304984193932ff53982c89bc9eb",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_20_3_shot.pth",
+      "sha": "5f9bb61394e369be427304b62c743006e60fdeae",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_21_3_shot.pth",
+      "sha": "54c593c7fad873e220382e198576d6c24de0341e",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_22_3_shot.pth",
+      "sha": "1248d9d6bef76101f4778a29c97f216045bc13ae",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_23_3_shot.pth",
+      "sha": "ece278c63a5854a7f980a0fca73b2ecd889ea142",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_24_3_shot.pth",
+      "sha": "29cf7ae98d43c087a1523928cd347f9445ff1904",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_25_3_shot.pth",
+      "sha": "d137c53f21f20310e368b5c6f5ceb7481127a196",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_26_3_shot.pth",
+      "sha": "923f86d3a6bd5ee776d06a59238df0c18d8d19cb",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_27_3_shot.pth",
+      "sha": "b911ac226565059fa38a5de1bd54d91a12aed256",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_28_3_shot.pth",
+      "sha": "534fcf571c624bd2e6435bf9adb63d618f7fbc7a",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_29_3_shot.pth",
+      "sha": "398ab4a0f200aa79f58a07eb9d1512b14af74c78",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_2_10_shot.pth",
+      "sha": "37d44623c831a1ead88c094663fb6b74f943ac80",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_2_1_shot.pth",
+      "sha": "7e28be9e513ae8ef9c3bd8ca1c192dfc28b4a691",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_2_3_shot.pth",
+      "sha": "3afa94de2a969576f26126f0b4ad0fbe1e386656",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_2_5_shot.pth",
+      "sha": "ba5d458af5faff50d840c2cda2fcaa2c075ba89b",
+      "mode": "100644",
+      "bytes": 446
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_2_7_shot.pth",
+      "sha": "a3a289b65128637587a02de7588a8f6f31d80c88",
+      "mode": "100644",
+      "bytes": 519
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_30_3_shot.pth",
+      "sha": "579d22cff0547d75d320e57ce28b5b329d3e0e52",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_31_3_shot.pth",
+      "sha": "9caee2b76058e9863be31943abd15e35a7919b8c",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_32_3_shot.pth",
+      "sha": "8335a6da8c19851e252075a1bab6bb441b3873aa",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_33_3_shot.pth",
+      "sha": "47012ae69c7ba93a75ee9e243933ab49ed23a1e4",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_34_3_shot.pth",
+      "sha": "296498a0fd925a05b280f00a104b5516563fa8a2",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_35_3_shot.pth",
+      "sha": "5f09cae08e5b2dda8b17c1f388dce044295a7412",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_36_3_shot.pth",
+      "sha": "ee1d37de9e4a6f556108308adb00b6891d03d49e",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_37_3_shot.pth",
+      "sha": "9626895a9520772d446e19fb5bb022f7538fc747",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_38_3_shot.pth",
+      "sha": "02f030fca7eeba90e1faeff7d94e9546391876c8",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_39_3_shot.pth",
+      "sha": "ac70591469af4c8fcd985a04f8a230de2e1d75fc",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_3_10_shot.pth",
+      "sha": "322670778e34c1763d2cee7a7e0c94df69ebf076",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_3_1_shot.pth",
+      "sha": "20d93242ea1707c2b9d2501b32635f4c46c9f2c3",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_3_3_shot.pth",
+      "sha": "26f166dd2a1dd314d3e6ab82986dfc72cfea2e67",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_3_5_shot.pth",
+      "sha": "1d6cb936d1480406cefb608960f3bc76c648443a",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_3_7_shot.pth",
+      "sha": "56204b15e94d234bfa28af8d7a72d3b5ee450fb2",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_40_3_shot.pth",
+      "sha": "b055bbf1a92809335c43e639790b4d3255322de1",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_41_3_shot.pth",
+      "sha": "ee383ab056779205084708929ebcd87809bb57d0",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_42_3_shot.pth",
+      "sha": "39a863fe9b9209ec520a75c40e747390d0ff78b0",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_4_10_shot.pth",
+      "sha": "2c4a8760197645d7b8f49b27503eee0a34f21023",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_4_1_shot.pth",
+      "sha": "6f2909a45f7f75bc528a46b75b94356762566704",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_4_3_shot.pth",
+      "sha": "9fac29bcecf5c3e7abb349ef20c958df2d871ebe",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_4_5_shot.pth",
+      "sha": "8a21295774daa142ed9307b008df93754c88a570",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_4_7_shot.pth",
+      "sha": "1590ec016e96fa4fa6ab94f74cbbd9ca800ccffa",
+      "mode": "100644",
+      "bytes": 516
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_5_10_shot.pth",
+      "sha": "795ef2cdd2e1c3f6d42acf29e802dea9a478493a",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_5_1_shot.pth",
+      "sha": "50f4326fe399652dc767f472057019f8868f2f88",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_5_3_shot.pth",
+      "sha": "cda34ca1ef134e00aa2df0a5f20b89a1b958ca94",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_5_5_shot.pth",
+      "sha": "0721d24e55004b21454aa984f2a0cccba4ccd144",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_5_7_shot.pth",
+      "sha": "89ae8ac6dcd75ac7ad60b0a19562d377971578d8",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_6_10_shot.pth",
+      "sha": "6ab490ad81f70aa03b1e077ee12a3d09e2f6197a",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_6_1_shot.pth",
+      "sha": "adf2a160dbdcc84287b90bdb3d738dc93743c7a1",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_6_3_shot.pth",
+      "sha": "0adbfbcc4a0c5cfa33d805f40033df9d587be865",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_6_5_shot.pth",
+      "sha": "96f813e195925968927a6f9f798726e9ceed3294",
+      "mode": "100644",
+      "bytes": 446
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_6_7_shot.pth",
+      "sha": "362c5b21adca1defc6a0a11a886d86bf487e5d8b",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_7_10_shot.pth",
+      "sha": "473c14ed06c7c4bfecb761ad0c32e155e4d9e71a",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_7_1_shot.pth",
+      "sha": "4f6e26b56221e4da98578ced1907eb8bc8a4668d",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_7_3_shot.pth",
+      "sha": "6359b740e55c8cebd2e8520463dd50f957640fd9",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_7_5_shot.pth",
+      "sha": "bf18f39ed39e923238f52d9d2ac772bbdfd389ae",
+      "mode": "100644",
+      "bytes": 448
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_7_7_shot.pth",
+      "sha": "6b55faa0bb9efa5648995a17194e3473df19f12a",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_8_10_shot.pth",
+      "sha": "38492dec2188a0d17cd2bd7ac7df3db7f52c9112",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_8_1_shot.pth",
+      "sha": "30e0c65d5524fbc546688e99fb2c77cfbdafb8f5",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_8_3_shot.pth",
+      "sha": "4befeae2f67f36c104406d68c1584e2656d38d0c",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_8_5_shot.pth",
+      "sha": "ffc10ac59d7ac1da4440ff4da27a3f3bedd2c4f0",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_8_7_shot.pth",
+      "sha": "045c120dbb633150104ebb47e8662bb8065bd70e",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_9_10_shot.pth",
+      "sha": "498b588769fd471586543e4a0ccf1a7f120728cd",
+      "mode": "100644",
+      "bytes": 623
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_9_1_shot.pth",
+      "sha": "6f80cb9df74cc2aebea1ba47ff60106553d086d2",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_9_3_shot.pth",
+      "sha": "6d5b0cd68496c582300dadaac07992ea67adb4a8",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_9_5_shot.pth",
+      "sha": "56c2f0d8046e860955aef302a41f7bd0b9552256",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/B39/randomset_9_7_shot.pth",
+      "sha": "7de221811f52938cb333e1d54f6a49aef77bea8b",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_0.pth",
+      "sha": "1cc74c14d4bd93243b25082201669af948f32ea2",
+      "mode": "100644",
+      "bytes": 7588
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_1.pth",
+      "sha": "1cc74c14d4bd93243b25082201669af948f32ea2",
+      "mode": "100644",
+      "bytes": 7588
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_10.pth",
+      "sha": "1cc74c14d4bd93243b25082201669af948f32ea2",
+      "mode": "100644",
+      "bytes": 7588
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_2.pth",
+      "sha": "2eec8344bb3c79730cfb1a5e182b3f44fe1ad33c",
+      "mode": "100644",
+      "bytes": 7587
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_3.pth",
+      "sha": "cab94a26b20b063f02fa105239e78e624e260ab7",
+      "mode": "100644",
+      "bytes": 7587
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_4.pth",
+      "sha": "1c3df80f640dfd58cdc1709f2d59c250bd3a5e1f",
+      "mode": "100644",
+      "bytes": 7592
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_5.pth",
+      "sha": "b7010c520c01fa80fae60fbcad5cccd3ef4e226e",
+      "mode": "100644",
+      "bytes": 7590
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_6.pth",
+      "sha": "35c01ef39da8535ec87bfafe2116fabf48ba958c",
+      "mode": "100644",
+      "bytes": 7588
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_7.pth",
+      "sha": "ad268b0ccf19281e66994ba5d37469a23307e1ca",
+      "mode": "100644",
+      "bytes": 7589
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_8.pth",
+      "sha": "0a1ed76815d94d0f11456f32a662dec30f1c8cc6",
+      "mode": "100644",
+      "bytes": 7587
+    },
+    {
+      "path": "Code/Test_sets/B39/unlabelledset_9.pth",
+      "sha": "c9b00ac5866194338dc5a67ba4317272cc79cdc2",
+      "mode": "100644",
+      "bytes": 7590
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_0.pth",
+      "sha": "982fb179a3bce9c83f6733495e54dec5f8d11b60",
+      "mode": "100644",
+      "bytes": 11646
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_1.pth",
+      "sha": "fb958044b6936bdb4b4a612bbc54f6935320880b",
+      "mode": "100644",
+      "bytes": 11656
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_2.pth",
+      "sha": "3f332cd7a72e1e8a69bed5204430514d3fb8c623",
+      "mode": "100644",
+      "bytes": 11654
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_3.pth",
+      "sha": "c8321cef539affb1e7cc82ede22d8c1dd1bdba69",
+      "mode": "100644",
+      "bytes": 11646
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_4.pth",
+      "sha": "35c780a7cfae925e031cd65ca27b8ccd050d1f0b",
+      "mode": "100644",
+      "bytes": 11649
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_5.pth",
+      "sha": "8a868559f1324836a1ece0ad49395a5e7c49f5f1",
+      "mode": "100644",
+      "bytes": 11644
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_6.pth",
+      "sha": "b191ad09035808bd0c3d569d2ff7f2251a2003bf",
+      "mode": "100644",
+      "bytes": 11630
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_7.pth",
+      "sha": "aa89e138d476ad3b67b33ff64c92d080bc195c9c",
+      "mode": "100644",
+      "bytes": 11643
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_8.pth",
+      "sha": "1f63a1400dc8474741d27444db567eba4a0f6bb6",
+      "mode": "100644",
+      "bytes": 11647
+    },
+    {
+      "path": "Code/Test_sets/B5/20percent_testset_9.pth",
+      "sha": "c3361b4bd8bbf275e986a0641df25d98ad971628",
+      "mode": "100644",
+      "bytes": 11646
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_0_10_shot.pth",
+      "sha": "7e2403c26bacb67d70e0a1089a72382b79ea7d47",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_0_1_shot.pth",
+      "sha": "38d23c4523471604de1d869744a7c28066958957",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_0_3_shot.pth",
+      "sha": "2e4126e59a6f20cce834a85c83a7bc38b762273d",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_0_5_shot.pth",
+      "sha": "c665bae0ba3bffcebbe50b6ee92f7c975fa9e60f",
+      "mode": "100644",
+      "bytes": 446
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_0_7_shot.pth",
+      "sha": "48ecd4d821970b197987f11c16c1e305727e9db7",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_1_10_shot.pth",
+      "sha": "8beb4aa2784f86c5af2db35656cfc65a4531c2af",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_1_1_shot.pth",
+      "sha": "ad6ff6d8b330d6618ddbe02df6fe6a77adb2eee5",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_1_3_shot.pth",
+      "sha": "27dda662c1ffdfd72a26407a10f4d6165ad871bb",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_1_5_shot.pth",
+      "sha": "5528538444cef91639d637d734a3b94ce0c85d8c",
+      "mode": "100644",
+      "bytes": 446
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_1_7_shot.pth",
+      "sha": "474304659a5b396b2f988d95dbc4712c007397ec",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_2_10_shot.pth",
+      "sha": "3c783b2dfe60cbb419e482f16a62c3297978e35d",
+      "mode": "100644",
+      "bytes": 626
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_2_1_shot.pth",
+      "sha": "3efa6591321907f468984d6c3a8a1e4b92c2af0f",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_2_3_shot.pth",
+      "sha": "1748f8c02134f3461e770843d29d6730c06357f6",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_2_5_shot.pth",
+      "sha": "d1840c8e72b49070bc31124601f1f57bd38fc9e5",
+      "mode": "100644",
+      "bytes": 448
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_2_7_shot.pth",
+      "sha": "41d82a000a3dfc03d468130e79ed4b57a12f45ab",
+      "mode": "100644",
+      "bytes": 516
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_3_10_shot.pth",
+      "sha": "2c6908c821b012b0a7128eca2f9f7ba12616acec",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_3_1_shot.pth",
+      "sha": "e5bc7a9188e56accaf6eff0806a634804d00627e",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_3_3_shot.pth",
+      "sha": "5b96c00659bf1408d8c7f427d10144af8b917ede",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_3_5_shot.pth",
+      "sha": "cec4d4063989858ad877f4ed55306ddf0d34d6ad",
+      "mode": "100644",
+      "bytes": 449
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_3_7_shot.pth",
+      "sha": "9d8f3ad4dec7a87d1bf94209927655650687d7e4",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_4_10_shot.pth",
+      "sha": "85c2a02258a8b3d3c12105a784e47a64c22600a3",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_4_1_shot.pth",
+      "sha": "a720b0d6dbc88a77c71fd4180cec3d808aa0e572",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_4_3_shot.pth",
+      "sha": "0cbf2b8632efbddc41ac3f59dd1f869cf02fa2f7",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_4_5_shot.pth",
+      "sha": "8a59a18dd7ef072a036b0b76b14834f9fae7b8a4",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_4_7_shot.pth",
+      "sha": "8bd986481028ff74010faff4aa917f38eafe6b14",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_5_10_shot.pth",
+      "sha": "e909faca47a6fab51b60d5e9d4ef29b978992905",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_5_1_shot.pth",
+      "sha": "2bef0ce5fd42f17912cbe17dc33997395be8bfe0",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_5_3_shot.pth",
+      "sha": "738d19b5494b132a84fd517a8d85d1fd11f2d1d8",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_5_5_shot.pth",
+      "sha": "4249ed31067a5b61ebe33ea3b0c9388f7a956a46",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_5_7_shot.pth",
+      "sha": "52b2bc207e071b824b2a2b3243391a2dc676090a",
+      "mode": "100644",
+      "bytes": 520
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_6_10_shot.pth",
+      "sha": "ac86db3de3e032dfe81d49ef55c25124c94fd00e",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_6_1_shot.pth",
+      "sha": "d18805e3a8ee8563731c68801b9ae2feeac4b044",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_6_3_shot.pth",
+      "sha": "9b156393250f53458cf13dd60a1b1b57b250edbd",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_6_5_shot.pth",
+      "sha": "c4c44d50ae546427440d2ee76f4dbef4a4da2887",
+      "mode": "100644",
+      "bytes": 449
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_6_7_shot.pth",
+      "sha": "623dbfb18c903cd2857efab82b80de0ff1301ff9",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_7_10_shot.pth",
+      "sha": "dbfb941d360f51b1068e4b0d62d252830c4b4268",
+      "mode": "100644",
+      "bytes": 623
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_7_1_shot.pth",
+      "sha": "f0c9d44e42c140a8923703a4c6ec1e614c1066d4",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_7_3_shot.pth",
+      "sha": "349b97f345cacaecb54f28f8b81ca8cc29446913",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_7_5_shot.pth",
+      "sha": "ee6c6cac3a4acba03efa32e6a9678bc230f6560b",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_7_7_shot.pth",
+      "sha": "7bbe68c304ae38f22a4bcdf49404cc81d3e85bac",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_8_10_shot.pth",
+      "sha": "ed6915489d6874699dd9881c54156c780ec257ba",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_8_1_shot.pth",
+      "sha": "2ba6d40624420a75222080e8a49d90c2a198b72c",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_8_3_shot.pth",
+      "sha": "0fa8c6b5d0ce2cae3a1ffcdabe438b4ce07deba2",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_8_5_shot.pth",
+      "sha": "95a55fb8704d72d29e7e9781f5fb4a4049427616",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_8_7_shot.pth",
+      "sha": "940e41cdb606cb51bed772e1cff0581dab3a4b5d",
+      "mode": "100644",
+      "bytes": 519
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_9_10_shot.pth",
+      "sha": "5c46aef7e79316386ad2a6416f3f856c11cb1463",
+      "mode": "100644",
+      "bytes": 628
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_9_1_shot.pth",
+      "sha": "31919bdb1196b0f48ae1120dc4137ff12f14f842",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_9_3_shot.pth",
+      "sha": "449f2d7abd2ca084829c2217e67eec03c2871591",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_9_5_shot.pth",
+      "sha": "eb19447ce8a5955ab6f56a390caf8e28bd77cb3e",
+      "mode": "100644",
+      "bytes": 450
+    },
+    {
+      "path": "Code/Test_sets/B5/randomset_9_7_shot.pth",
+      "sha": "9d44825b7e8971e3513e9a23b14c9f094428e527",
+      "mode": "100644",
+      "bytes": 520
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_0.pth",
+      "sha": "fb26b6fb0fa413afdf8c781e151af0f9c14946e3",
+      "mode": "100644",
+      "bytes": 47978
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_1.pth",
+      "sha": "5363e0293af6eed1b297416ab5e28ff04505cb80",
+      "mode": "100644",
+      "bytes": 47968
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_2.pth",
+      "sha": "b3b26676c31ede9c0a2906230ca52f81e5a8dc93",
+      "mode": "100644",
+      "bytes": 47970
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_3.pth",
+      "sha": "07fe63b272ef2d5386276512be72b36b251a4ef2",
+      "mode": "100644",
+      "bytes": 47978
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_4.pth",
+      "sha": "9d902af3143a0eae80f567fee6b80a2476643153",
+      "mode": "100644",
+      "bytes": 47975
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_5.pth",
+      "sha": "82c3a782a155dd51b883f83d3c819f015d81cd8b",
+      "mode": "100644",
+      "bytes": 47980
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_6.pth",
+      "sha": "a84027093710d8be05db8e764a282240352dd55e",
+      "mode": "100644",
+      "bytes": 47994
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_7.pth",
+      "sha": "aba7e0a42e40a862f741dc344ab1b5ab2726f670",
+      "mode": "100644",
+      "bytes": 47981
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_8.pth",
+      "sha": "cdef2628447f61bd5ef73404f5bb115a6cf6ee25",
+      "mode": "100644",
+      "bytes": 47977
+    },
+    {
+      "path": "Code/Test_sets/B5/unlabelledset_9.pth",
+      "sha": "ba916b6c1f8f697199aacaeaf4f6b5028b03c827",
+      "mode": "100644",
+      "bytes": 47978
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_0.pth",
+      "sha": "b478420e26ea91268cbf409d85d0f46a8678d57c",
+      "mode": "100644",
+      "bytes": 1434
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_1.pth",
+      "sha": "ada8609088879314ece219d169641eb394543691",
+      "mode": "100644",
+      "bytes": 1431
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_2.pth",
+      "sha": "d54098176ba0f8d4db3759613a4aa8b2b422e4d9",
+      "mode": "100644",
+      "bytes": 1434
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_3.pth",
+      "sha": "e64d797ede7c50c606daf890c691448b6b29a894",
+      "mode": "100644",
+      "bytes": 1431
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_4.pth",
+      "sha": "0dab9d4a6ed1eac9164731f8561869b3f615911a",
+      "mode": "100644",
+      "bytes": 1430
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_5.pth",
+      "sha": "0c258c7374ed66f740c9250755c6066894c9d262",
+      "mode": "100644",
+      "bytes": 1428
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_6.pth",
+      "sha": "2aec5ddf58938895f1148efd2b7db5096f6dabd7",
+      "mode": "100644",
+      "bytes": 1433
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_7.pth",
+      "sha": "ae5fad689f7e729cdbe10a839347e6e1e320f40b",
+      "mode": "100644",
+      "bytes": 1432
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_8.pth",
+      "sha": "f87a9c71f6345a2c0abd0dee895b708f0c7c999e",
+      "mode": "100644",
+      "bytes": 1434
+    },
+    {
+      "path": "Code/Test_sets/EM/20percent_testset_9.pth",
+      "sha": "f44b428a2d99a34c3eaf24065502ed9ef6f9b5f4",
+      "mode": "100644",
+      "bytes": 1432
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_0_10_shot.pth",
+      "sha": "390a258f78c0616c53e7d2be72fc6dcdf9920582",
+      "mode": "100644",
+      "bytes": 621
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_0_1_shot.pth",
+      "sha": "aa5d0ff4f38d20e48130f635a410a1532aeaee1e",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_0_3_shot.pth",
+      "sha": "8d08c1559e54ae41912748e7ba06c7af0ed9e256",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_0_5_shot.pth",
+      "sha": "c2a4ab65a44135f4ca8be118a27f71507ef95b65",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_0_7_shot.pth",
+      "sha": "c68b573934a92cc79f6205f332e82fa5d5a600da",
+      "mode": "100644",
+      "bytes": 516
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_1_10_shot.pth",
+      "sha": "b2dc2b3a5cc3f43b22c052b40af7af90e86866ba",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_1_1_shot.pth",
+      "sha": "67464997f85fd8293d74c852ce1e0178b5383504",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_1_3_shot.pth",
+      "sha": "5947db3ad1dfa417cdc7d849f8a45913d33468c5",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_1_5_shot.pth",
+      "sha": "4c8de94aa2bf5c2bd6536b0cd79c5e170334734b",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_1_7_shot.pth",
+      "sha": "6e7fd681637c59d0ad458a787641eac5d8d981b0",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_2_10_shot.pth",
+      "sha": "61244da2503845eb95d4043e88222432df8fb463",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_2_1_shot.pth",
+      "sha": "e4fd0931f6ec8ce77c29f985ce2763cd0f084883",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_2_3_shot.pth",
+      "sha": "2bc8b98650939f0b22ab2d5362f75c2cd430f837",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_2_5_shot.pth",
+      "sha": "da72bc5a7b5517f64728bb7ef5eae2bdacc68427",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_2_7_shot.pth",
+      "sha": "80194ad2393723efc18b90fb89ba185474e92b2e",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_3_10_shot.pth",
+      "sha": "a1ccc3f8e5d777d273b5e2bb1f6c6692695b2091",
+      "mode": "100644",
+      "bytes": 623
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_3_1_shot.pth",
+      "sha": "94293fe185be07ea1f851701c3341ab5df1a8003",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_3_3_shot.pth",
+      "sha": "e5a2021d721f07bde249c498c29d0c670a96f7b3",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_3_5_shot.pth",
+      "sha": "e6dc86fa0a89858736691058f8b4bdf5e17fbaa5",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_3_7_shot.pth",
+      "sha": "d8afcc827d6aedf69ec41cd9ec2b15418e7e3609",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_4_10_shot.pth",
+      "sha": "dc38313af0fd58f722e9cb872cf8b4ef7298ef9d",
+      "mode": "100644",
+      "bytes": 623
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_4_1_shot.pth",
+      "sha": "73435dc98fd8d973b96bc8e72126067bec3b7181",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_4_3_shot.pth",
+      "sha": "d2c00967161b7b09b338ba210bb36a708a5911ab",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_4_5_shot.pth",
+      "sha": "6cd3ecfedafa09aa80ffc88c8eaedd10358e5c12",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_4_7_shot.pth",
+      "sha": "56600af91a6d55efa44319c1c1f884c41572d06b",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_5_10_shot.pth",
+      "sha": "6bfb2be5d09dd1aca2472731918845d19664a65e",
+      "mode": "100644",
+      "bytes": 623
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_5_1_shot.pth",
+      "sha": "53d7a4dd5805e695a6228ac910881fa75551629b",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_5_3_shot.pth",
+      "sha": "89f24d21266a312e0c1e4b7737552d9c1b02c66b",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_5_5_shot.pth",
+      "sha": "442584c643de92d95f27886c16ad51f3933f1323",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_5_7_shot.pth",
+      "sha": "8bf8bc780b8508ac4a3194ca73f2aba279fc5d14",
+      "mode": "100644",
+      "bytes": 516
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_6_10_shot.pth",
+      "sha": "b9105bef4d507db77b9a55ede7a61fc901f7aa69",
+      "mode": "100644",
+      "bytes": 623
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_6_1_shot.pth",
+      "sha": "5392e7886bc9057605180986167c32537162f84e",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_6_3_shot.pth",
+      "sha": "a37f50e900321ea4706c893c31ce7d6976452868",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_6_5_shot.pth",
+      "sha": "4f813f005a2e00ea49c7217973743aa3b733f34f",
+      "mode": "100644",
+      "bytes": 448
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_6_7_shot.pth",
+      "sha": "9528156374635f66311847a9e878acb0df686de4",
+      "mode": "100644",
+      "bytes": 516
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_7_10_shot.pth",
+      "sha": "07e55a6f9edc42310afd37323acbfccced6f71a9",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_7_1_shot.pth",
+      "sha": "2b666dc5a2d5d228e6ebdb5f66f62b1ea585bf47",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_7_3_shot.pth",
+      "sha": "6d2ce0c6da8d8ec0c28b329d619602b6bb2566de",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_7_5_shot.pth",
+      "sha": "afaa59a0fbf0347ee17a61b29507ee7a0950628f",
+      "mode": "100644",
+      "bytes": 446
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_7_7_shot.pth",
+      "sha": "a8174f013aea1a7228bd89bf4bfb32fe22b53fb7",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_8_10_shot.pth",
+      "sha": "e273822f2ed63e7ce600e1fb3f484e5452b36eb3",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_8_1_shot.pth",
+      "sha": "970e4d5c6d08c915e8d24b9e83fdabcf0e4cf5e3",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_8_3_shot.pth",
+      "sha": "c756d2a8fa82d0f11e53163ddcf2e598870eba78",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_8_5_shot.pth",
+      "sha": "bd2ac4f5f52a6a0b654cd0092732e706bab60137",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_8_7_shot.pth",
+      "sha": "cffad081e0e0658718892f903e6640b8b4f4e2cd",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_9_10_shot.pth",
+      "sha": "97c7f116e0b909910ff5fc8381ccef8247a501b0",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_9_1_shot.pth",
+      "sha": "a5b1ebde6ffcc07ee8e5322dc8babdc3c2bd748d",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_9_3_shot.pth",
+      "sha": "ee6c4d47c2d63f931071ec76f63989deab0a6f08",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_9_5_shot.pth",
+      "sha": "de7c4db39f0a9d9a17f94cdee059086f81c32950",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/EM/randomset_9_7_shot.pth",
+      "sha": "12d05627efe07c39f6c65ca78cb69a263a1c3202",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_0.pth",
+      "sha": "74d6881207a87154759a679fff9848262fd9064f",
+      "mode": "100644",
+      "bytes": 6160
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_1.pth",
+      "sha": "b268a973e24e4680ee26288ace463941598b8782",
+      "mode": "100644",
+      "bytes": 6163
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_2.pth",
+      "sha": "f101d534f03c3a3f4cf48a61f77eb36361dd0a2f",
+      "mode": "100644",
+      "bytes": 6160
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_3.pth",
+      "sha": "6c690cc4725d5915a099a5249be14e3787c0db62",
+      "mode": "100644",
+      "bytes": 6163
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_4.pth",
+      "sha": "3358518cc7406a00724a3d4acfd861ed95c4220a",
+      "mode": "100644",
+      "bytes": 6164
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_5.pth",
+      "sha": "c341032d920048e8f6048bbf801104b41505e486",
+      "mode": "100644",
+      "bytes": 6166
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_6.pth",
+      "sha": "53a6366a6a30fe1223eb6ff281b2a444cb2287fe",
+      "mode": "100644",
+      "bytes": 6161
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_7.pth",
+      "sha": "ba668e7ce300ce417cac8aacbfa5803ca70a3010",
+      "mode": "100644",
+      "bytes": 6162
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_8.pth",
+      "sha": "cd2f05cc604c28fe39bffc78417143edb3f87a88",
+      "mode": "100644",
+      "bytes": 6160
+    },
+    {
+      "path": "Code/Test_sets/EM/unlabelledset_9.pth",
+      "sha": "96f7cf741e89673745d19114b83f666946e64e83",
+      "mode": "100644",
+      "bytes": 6162
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_0.pth",
+      "sha": "d7be9034513c039db0ec4351a7952c91dd6fd005",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_1.pth",
+      "sha": "d7be9034513c039db0ec4351a7952c91dd6fd005",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_10.pth",
+      "sha": "d7be9034513c039db0ec4351a7952c91dd6fd005",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_2.pth",
+      "sha": "a953efd5c0b22037da4bcf892aa72ffd47a4d215",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_3.pth",
+      "sha": "45f47cfd5c94d2e60195924ea27ec5fb0453a44f",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_4.pth",
+      "sha": "21e395e9f807440d22c42d15ebb33e4377872e52",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_5.pth",
+      "sha": "a775d1a06255a05ab6c6589de6d83d5ac761b16a",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_6.pth",
+      "sha": "0f07fdff9ccc66ce35cd77eb8871ff2f0ff46454",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_7.pth",
+      "sha": "6cb3d926b59cbb52352d26db69047e9bb4450d5c",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_8.pth",
+      "sha": "db7b09e89be733410f9ec3538c60dcd26724ffa7",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/20percent_testset_9.pth",
+      "sha": "2a1b4af892750a519e7f2151eb2a04d574731de8",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_0.pth",
+      "sha": "b5808fcdde1157a5b554a612a4025963cf1b2bf0",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_0_10_shot.pth",
+      "sha": "b216e296c3b21aba7261c430a2ab58806ee0be9b",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_0_1_shot.pth",
+      "sha": "cecef7acf086fc5fec0e38a0b377bee054deed99",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_0_3_shot.pth",
+      "sha": "9d4998f7d5eae1bb6531760ae1374ddb2685f727",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_0_7_shot.pth",
+      "sha": "d200adcd94a9ed26c9204a37d40f4f748b938b8c",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_1.pth",
+      "sha": "b5808fcdde1157a5b554a612a4025963cf1b2bf0",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_1_10_shot.pth",
+      "sha": "4be8de3fd9df1f5d13f7f3bdefeaae4573d712bb",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_1_1_shot.pth",
+      "sha": "ce18c0b7acef0501493aa235526442381fe9d0cb",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_1_3_shot.pth",
+      "sha": "acd3497293da06a774f3262c294cd378cac02f29",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_1_7_shot.pth",
+      "sha": "e1d14e3f499957a9072f0ef1cf561a0198705647",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_2.pth",
+      "sha": "15e0280ffc2d2b901e3dbb9c2f1f496ca43b7119",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_2_10_shot.pth",
+      "sha": "7a650d6075bb1e7dd3d11bdbefe46ba8736bc622",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_2_1_shot.pth",
+      "sha": "6f80cb9df74cc2aebea1ba47ff60106553d086d2",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_2_3_shot.pth",
+      "sha": "ea5011d4b6e615a04999720d8e577d4275b2b5f2",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_2_7_shot.pth",
+      "sha": "5c995dbf6f299f847d1fe89b1f237676e0f40802",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_3.pth",
+      "sha": "91d818c27f09909fe4090becc1ca73888828af51",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_3_10_shot.pth",
+      "sha": "abb396c11c8a15ebd7a182a885eb327217c4561a",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_3_1_shot.pth",
+      "sha": "633456305623063b96c139c784da3b4d15aad274",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_3_3_shot.pth",
+      "sha": "55bab0e79774e95fbabcefedf337c208bf066f29",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_3_7_shot.pth",
+      "sha": "8e9d96b9e5aa506d0c412b0839be36fdaddaf7b8",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_4.pth",
+      "sha": "e1c974e254dc027b89c2efdfade69931c77b45ac",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_4_10_shot.pth",
+      "sha": "72d1672546ff9887edbc0ec77f585f1aab999b08",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_4_1_shot.pth",
+      "sha": "e398a71020cf5ed2f47ea7cc1e29f587dcf4fed5",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_4_3_shot.pth",
+      "sha": "3df483fcd0953ae992afae96e8e47d1340116498",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_4_7_shot.pth",
+      "sha": "d6fc16ddbbca04d2d3e67848886fc7956c17cfe8",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_5.pth",
+      "sha": "dd99bc2665af199f7885bfffdd29e76ee68d2689",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_5_10_shot.pth",
+      "sha": "fc789b98368adfea3ca56c68580223be4744d337",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_5_1_shot.pth",
+      "sha": "fa4ba8130cdbaeb3e3d1a650e9d278d251227637",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_5_3_shot.pth",
+      "sha": "e3100ded690bf3eead7e87a97dec9b8c0ad8a4c2",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_5_7_shot.pth",
+      "sha": "7ea9e6980ee71f80140788c21a2ae5113f87a7b9",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_6.pth",
+      "sha": "1636eb1e1cad6fb4e4015bce8e55f7cab490ac7e",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_6_10_shot.pth",
+      "sha": "e9de8206b1883cb88bad8eceacf8f4a32a63c019",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_6_1_shot.pth",
+      "sha": "0807d0b0a9ecf76162905a9e1084a7bf4d1d9396",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_6_3_shot.pth",
+      "sha": "a572062076953e710267ec12fe8612313c7424e2",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_6_7_shot.pth",
+      "sha": "746684cfba856b33e594c4d70006c743845f5205",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_7.pth",
+      "sha": "77d83fd347701385897578f8aae3bec5f2f8a61b",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_7_10_shot.pth",
+      "sha": "9210c7d7028ba901faf0893edd6651b7644f9905",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_7_1_shot.pth",
+      "sha": "fca6e982c217f270e72978a3e5d4e79d1678f12a",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_7_3_shot.pth",
+      "sha": "9956add77d0d72e351d2bcd896681a3f448e3912",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_7_7_shot.pth",
+      "sha": "4626236bafb0744c38a45584649bd57bc3129b04",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_8.pth",
+      "sha": "3a4197301169620d5d93107784f771312b8ce0af",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_8_10_shot.pth",
+      "sha": "1018b470ae0620e13917766e007eb4f64e96437e",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_8_1_shot.pth",
+      "sha": "bd7058b5f696ca070a5234011d92b5ccb35c5c43",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_8_3_shot.pth",
+      "sha": "a40b2330b9940d16092cc9e75d90f89f417a4847",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_8_7_shot.pth",
+      "sha": "c991b9ca2401ea4b66ca99f1e1ad62142a060ad2",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_9.pth",
+      "sha": "d55a85e8132371138716c14e82ab2a7eb6fecb89",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_9_10_shot.pth",
+      "sha": "f5db88413f618e23032d3c83df464aa6de2060cf",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_9_1_shot.pth",
+      "sha": "970e4d5c6d08c915e8d24b9e83fdabcf0e4cf5e3",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_9_3_shot.pth",
+      "sha": "f6c70cc971e1f7123b7d30be7a772c6d57966040",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/TNBC/randomset_9_7_shot.pth",
+      "sha": "01e0b649ce576f71b8ceaa5c5278c67918dc9bd5",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_0.pth",
+      "sha": "8d2ef44ff981456781b14f859800d2e09edc7765",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_1.pth",
+      "sha": "8d2ef44ff981456781b14f859800d2e09edc7765",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_10.pth",
+      "sha": "8d2ef44ff981456781b14f859800d2e09edc7765",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_2.pth",
+      "sha": "ae0287e9f9cc03cbb20f7f05edf0412bfb9e5ce7",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_3.pth",
+      "sha": "bd88ca3c024bea7756c3331b28ac5d7db01b98eb",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_4.pth",
+      "sha": "f9804e0ff72c54a866c02adac4a662cf3563ffde",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_5.pth",
+      "sha": "5c699a38b650999a8505ab34e03fdcba3c3f63da",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_6.pth",
+      "sha": "e7dfe62f18e9ec14fd7ce3d499fd8d2ac9875a43",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_7.pth",
+      "sha": "b0fd19d9e08062f42ae9c89bd6c8938a8a3b1f9c",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_8.pth",
+      "sha": "91e3be1b7658b2455d830e42688e10ac6622cd2d",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/TNBC/unlabelledset_9.pth",
+      "sha": "f2899307946c34429171c820e7d25ac7bb8a04a8",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_0.pth",
+      "sha": "c04761dd9507bfd28c72a5b35c94d082ef3aa101",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_1.pth",
+      "sha": "37e593742ca29b8c3789dfeb597f8e9d0312d75e",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_2.pth",
+      "sha": "1c86904f25a9db154e3f39a44adfa99808cf49d5",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_3.pth",
+      "sha": "5f2b4731344bb81fb4c62905c87db7b553134f98",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_4.pth",
+      "sha": "ab8609001fae6f8a7c8f7c1346c578e416ee674a",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_5.pth",
+      "sha": "955f1188839e6602899263440ad619d9bc603740",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_6.pth",
+      "sha": "02870ad2f9bdd1bbd3a20e316579a1c28b578eb4",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_7.pth",
+      "sha": "ed9c67eb0791dad59284b42b95e036076a447767",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_8.pth",
+      "sha": "389ce773a75e0193ac114202dc0b3ce1bd921b30",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/20percent_testset_9.pth",
+      "sha": "5092cc84409baf1a424dbcda4f2d1e03113013b6",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_0_10_shot.pth",
+      "sha": "c925139733855fcd1977f3dc756d827dee95a9d4",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_0_1_shot.pth",
+      "sha": "44ec4d05504fe45e6b0b48223ea0cb7d2b59048f",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_0_3_shot.pth",
+      "sha": "79034dc5ade57c717ba3fca6c353f42ed170d8a2",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_0_5_shot.pth",
+      "sha": "72cf471619ae90bf2e4897606d6103bc744acca2",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_0_7_shot.pth",
+      "sha": "81acb4978b437060553db747c6e38ef420c913ed",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_1_10_shot.pth",
+      "sha": "d123ebdbd09d1050cca805c9a9a4cdce70393d4c",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_1_1_shot.pth",
+      "sha": "bd7058b5f696ca070a5234011d92b5ccb35c5c43",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_1_3_shot.pth",
+      "sha": "518a471d29b3195e9f4a4aeff97b2555cc83402b",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_1_5_shot.pth",
+      "sha": "d0ace314737d2dd2fba8e98bb4c3cd35b0584f2c",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_1_7_shot.pth",
+      "sha": "e19d9fa7dbab927926abba4ad782ad9f60d2d343",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_2_10_shot.pth",
+      "sha": "41cbdb10ecfe8844b51eff0baa99cc7ae7529dbd",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_2_1_shot.pth",
+      "sha": "ce18c0b7acef0501493aa235526442381fe9d0cb",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_2_3_shot.pth",
+      "sha": "3f605d00c6369f8475453d01024f3bebabf72650",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_2_5_shot.pth",
+      "sha": "b89a8da5f10bffe220caf6e57d20e7774ff73f8b",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_2_7_shot.pth",
+      "sha": "4bfe699cc925d8b6a13244eb5c0e0e4354b4989b",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_3_10_shot.pth",
+      "sha": "aa584370822e25dfe4cb98a7791aa0e7d2be4324",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_3_1_shot.pth",
+      "sha": "2e914aaaccc0806c8ca769e1533eadd6d1800f37",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_3_3_shot.pth",
+      "sha": "fa8fc2f22581f9c9097acd9aa66905b2108ccdd1",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_3_5_shot.pth",
+      "sha": "291a1d051dbc697c3aa6b1cd54271a22e6858610",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_3_7_shot.pth",
+      "sha": "f096d0d1e6c84030b43a4161d2b907cf2a2ad940",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_4_10_shot.pth",
+      "sha": "daa2e45018efea8ab9662d272e2c2faf1912826f",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_4_1_shot.pth",
+      "sha": "2e914aaaccc0806c8ca769e1533eadd6d1800f37",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_4_3_shot.pth",
+      "sha": "d64014182b76d8996f3bcfef3341a3cb500ba9c5",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_4_5_shot.pth",
+      "sha": "a5aa49322bbe2d463d360394e529050f202a1875",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_4_7_shot.pth",
+      "sha": "c5c3e8fe80652cabf974f4aeee1cc2c11ae5f21f",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_5_10_shot.pth",
+      "sha": "f2084000b6283459a42b98cb99da98674a31b798",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_5_1_shot.pth",
+      "sha": "73738d3efb3eba5d11d95664bcbccfc6e459727b",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_5_3_shot.pth",
+      "sha": "3d1ebfbf54ec88ac2010ce6299e417d41160c49c",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_5_5_shot.pth",
+      "sha": "97829daabbe3f632619c6ca63bc82299b1010453",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_5_7_shot.pth",
+      "sha": "89b9cbe93f7446686b347265649ee65e7a4a98a3",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_6_10_shot.pth",
+      "sha": "e7e4be58be0232ba80f0f20b0a0b3324b582345d",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_6_1_shot.pth",
+      "sha": "d86c5692e872d8a976badf3ec3100dba7d859e98",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_6_3_shot.pth",
+      "sha": "1d8eddd11f3b39cf0d478dfe6d0b7385b65e0b5d",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_6_5_shot.pth",
+      "sha": "edd52c409c3f5b8a804cb25a6e27fb0cbda86ed1",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_6_7_shot.pth",
+      "sha": "25ecfad92e36ab1481cb5bed72dfc0c873996be2",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_7_10_shot.pth",
+      "sha": "478697b25e7b3333fcf88a5db3dc66b14fdc7cdf",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_7_1_shot.pth",
+      "sha": "bd7058b5f696ca070a5234011d92b5ccb35c5c43",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_7_3_shot.pth",
+      "sha": "6d05434ae630204953aa0897b950951f466ea4dc",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_7_5_shot.pth",
+      "sha": "4032432731f27c6fd8a7595284135eac8cf03d96",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_7_7_shot.pth",
+      "sha": "7023bc9abe12fea1f5df424e3c65567a12a8c15b",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_8_10_shot.pth",
+      "sha": "faa6f83624c5ec596e44dff990da667e73f5dca1",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_8_1_shot.pth",
+      "sha": "8693d3ed91fadb8a4e4bbe2212dc6943ebddbd9b",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_8_3_shot.pth",
+      "sha": "bd8461cff3614f743d36b128a8f57f31ea0044f4",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_8_5_shot.pth",
+      "sha": "c8e1e489799201c092ff18fc2287da8cb6adbf7d",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_8_7_shot.pth",
+      "sha": "83ab1911cf60566fdb10ad59e23824aa7f858411",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_9_10_shot.pth",
+      "sha": "5cb4e56a9e6b6c5d8072859f328345dbc140bcb5",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_9_1_shot.pth",
+      "sha": "bd7058b5f696ca070a5234011d92b5ccb35c5c43",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_9_3_shot.pth",
+      "sha": "4e6eb80803340dd9e357ca6ef26938915cf0c296",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_9_5_shot.pth",
+      "sha": "8b2c9fbde98ebd3d97898c3c8b3e25a083cf68d4",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/randomset_9_7_shot.pth",
+      "sha": "0546a5503b84fe2f1253f3d7e64f8dbead12bbbe",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_0.pth",
+      "sha": "ff2d596f05cc2af3a37f8f133d4f81b083343357",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_1.pth",
+      "sha": "9cb005036071ef94e20e8a7881dea44813293755",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_2.pth",
+      "sha": "29efde8250a0c47215e36a8731856e90b18f5603",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_3.pth",
+      "sha": "f1bd33565d2a209d07d3e01e2c0918a589b2065b",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_4.pth",
+      "sha": "ea5fde19dc282bd58f8f63a6c5d42fa612de2cb7",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_5.pth",
+      "sha": "64f67f548126ea08b2d883a8eaf23d870fc107e3",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_6.pth",
+      "sha": "f912b73b048f8d348a0a1913347eb9ae2122545f",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_7.pth",
+      "sha": "cec2504b8479cb67a251a914952a77ae5de2f243",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_8.pth",
+      "sha": "b0b91eb0ffeb5e275ad32718c2b1921b0dfdd818",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/Test_sets/ssTEM/unlabelledset_9.pth",
+      "sha": "f66036708e5c463c510ba63b68cc3b87202c4744",
+      "mode": "100644",
+      "bytes": 830
+    },
+    {
+      "path": "Code/augmentations.py",
+      "sha": "c6c6d78d6fef3f02ff1c432c369451a90291bf12",
+      "mode": "100755",
+      "bytes": 7011
+    },
+    {
+      "path": "LICENSE",
+      "sha": "f5f2660cf5ccaf9abfc556c80e042393fb79e521",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha": "fb42ebf1c85134249dd415405799d41fc4a9b3f9",
+      "mode": "100644",
+      "bytes": 3267
+    },
+    {
+      "path": "WorkSpace.py",
+      "sha": "4659b5d05e8b09e3bc2b5cce5468fd518ac7812c",
+      "mode": "100755",
+      "bytes": 2650
+    },
+    {
+      "path": "env.yaml",
+      "sha": "021010935498486eb55500adcacbb0f7a49dc04d",
+      "mode": "100644",
+      "bytes": 4317
+    },
+    {
+      "path": "preprocessing.py",
+      "sha": "b9a819f710161f50966dd0ec92184d7b6cbf151d",
+      "mode": "100755",
+      "bytes": 20412
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

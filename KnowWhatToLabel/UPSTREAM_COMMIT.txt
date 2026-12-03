@@ -1,0 +1,6 @@
+Original source: https://github.com/Yussef93/KnowWhatToLabel
+Resolved source: https://github.com/Yussef93/KnowWhatToLabel
+Imported upstream SHA: 50d188c6edfce9a515e1a61b477d4d5fbe461e4a
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
