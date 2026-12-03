@@ -1,0 +1,70 @@
+name: Supplemental WACV 2023 verified-license import
+
+on:
+  push:
+    branches: [wacv2023-license-review]
+    paths:
+      - .github/workflows/import-wacv2023-reviewed.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wacv2023-source-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.repository == 'FCYCY444/WACV_2023'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out current main after first import
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Import manually reviewed projects and verify snapshots
+        shell: bash
+        env:
+          GIT_TERMINAL_PROMPT: "0"
+          GIT_LFS_SKIP_SMUDGE: "1"
+          PYTHONUNBUFFERED: "1"
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config core.hooksPath /dev/null
+          git config core.autocrlf false
+          python - <<'PY'
+          import json, sys
+          sys.path.insert(0, "scripts")
+          from import_wacv2023 import ROOT, MANIFEST, validate_manifest, write_json, commit_and_push
+          reviewed = json.loads("[{\"folder\":\"Object-Detection-Confidence-Bias\",\"pin\":\"c1ee22dc916531ea00638928c2886c234687725c\",\"label\":\"MIT-0\",\"checks\":[{\"path\":\"LICENSE.txt\",\"sha\":\"cd899538e80e17a354799c85a6604f7442e048d6\"}],\"notes\":\"Reviewed the pinned MIT No Attribution license. It explicitly permits copying and redistribution. Preserve the original license, copyright and source files.\"},{\"folder\":\"DA-Detect\",\"pin\":\"3f1f0ff094a5ddce5cc7addc48433b5dc271389e\",\"label\":\"MIT (project README declaration; component notices retained)\",\"checks\":[{\"path\":\"README.md\",\"sha\":\"b53d2cd0fe00e8ff23acdde1cb9acfff27369e7c\"},{\"path\":\"LICENSE_maskrcnn_benchmark\",\"sha\":\"8585e11b83ab25bea5fbe4b8230fbf909f8b296b\"},{\"path\":\"efficientderain-master/LICENSE\",\"sha\":\"b1ab16092f4a6a0bd74a9f7ebf4c1872159bdcf1\"}],\"notes\":\"The pinned author README explicitly labels the project MIT and links the MIT license. The original maskrcnn-benchmark and EfficientDeRain notices both grant MIT redistribution rights. Keep the README, license text, original authors and all third-party notices; do not relicense the upstream components.\"}]")
+          m = json.loads(MANIFEST.read_text(encoding="utf-8"))
+          by_folder = {r["folder"]: r for r in m["records"]}
+          for v in reviewed:
+              r = by_folder[v["folder"]]
+              if r.get("pinned_commit") != v["pin"]:
+                  raise RuntimeError("Upstream pin differs from manual audit: " + v["folder"])
+              r["license_label"] = v["label"]
+              r["license_notes"] = v["notes"]
+              r["license_checks"] = v["checks"]
+              r["evidence_urls"] = ["https://github.com/" + r["repo"] + "/blob/" + v["pin"] + "/" + x["path"] for x in v["checks"]]
+              r["decision"] = "import"
+              r["audit_status"] = "redistribution_grant_identified"
+          for folder, label, notes in [
+              ("CASCADE", "UT Austin Research License (redistribution restricted)", "Pinned research license section 3.1 prohibits distribution, sublicensing or other transfer of copies without separate permission. Retain source link only."),
+              ("cropandweed-dataset", "Dataset license (redistribution restricted; code grant unverified)", "Pinned LICENCE forbids redistributing the dataset or modified versions; README confirms noncommercial dataset license. No separate applicable project software redistribution grant established. Retain source link only.")
+          ]:
+              r = by_folder[folder]
+              r["license_label"] = label
+              r["license_notes"] = notes
+          validate_manifest(m)
+          write_json(MANIFEST, m)
+          commit_and_push([MANIFEST.relative_to(ROOT).as_posix()], "Apply pinned WACV 2023 manual redistribution review")
+          print("Manual license review applied to", len(reviewed), "eligible projects")
+          PY
+          python scripts/import_wacv2023.py
+          python scripts/import_wacv2023.py
