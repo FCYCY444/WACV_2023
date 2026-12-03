@@ -1,0 +1,756 @@
+{
+  "folder": "Self-Attentive-Pooling-for-Efficient-Deep-Learning",
+  "repo": "C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning",
+  "resolved_repo": "C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning",
+  "status": "imported",
+  "upstream_commit": "7287eaea09b50673b1c273da4f93dacbacef63cf",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "1d0f766acaeedc046cf96aa8935c0a4c789c5c7f9fdaac1f4a92e3e71bbfbe7a",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 122,
+  "code_file_count": 119,
+  "source_bytes": 237521,
+  "example_file": "base/ann.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "f638490668626c01b8b3c35bce5f443195cdc984",
+      "mode": "100644",
+      "bytes": 203
+    },
+    {
+      "path": "LICENSE",
+      "sha": "5fdc72c3c1c765f385a752f85887f2f9fc4015d0",
+      "mode": "100644",
+      "bytes": 1063
+    },
+    {
+      "path": "README.md",
+      "sha": "1c533f56ce82af3cba60cf4ac0be21743b02e792",
+      "mode": "100644",
+      "bytes": 6427
+    },
+    {
+      "path": "base/ann.py",
+      "sha": "6316f76fb7f6b40336c44ae838c317dce42098f3",
+      "mode": "100644",
+      "bytes": 22312
+    },
+    {
+      "path": "base/experiments.sh",
+      "sha": "c99745aa8e346f33ec1ac3119a2eeb79425770ce",
+      "mode": "100644",
+      "bytes": 2075
+    },
+    {
+      "path": "base/models/backbones/mobilenet.py",
+      "sha": "9298d05c2df170b4561cc56a1a27893bf6de9f13",
+      "mode": "100644",
+      "bytes": 8980
+    },
+    {
+      "path": "base/models/backbones/mobilenet_v2.py",
+      "sha": "f3644e542f118d4b3b1dd6451f1fcbd9024762b5",
+      "mode": "100644",
+      "bytes": 7480
+    },
+    {
+      "path": "base/models/backbones/mobilenetv3.py",
+      "sha": "50583325cf4bf16f7ba9e4479d8eacedbbeb4e44",
+      "mode": "100644",
+      "bytes": 10097
+    },
+    {
+      "path": "base/models/backbones/resnet.py",
+      "sha": "9ba851b3497670112dbf00aff4a1588a3c1bc0ff",
+      "mode": "100644",
+      "bytes": 11440
+    },
+    {
+      "path": "base/models/backbones/resnet_v2.py",
+      "sha": "c31c77ac92d663d7602980529e0d4aea3323932b",
+      "mode": "100644",
+      "bytes": 13575
+    },
+    {
+      "path": "base/models/backbones/resnext.py",
+      "sha": "08ade1bc30e76279f30eecaa7743f6c5846e5cf3",
+      "mode": "100644",
+      "bytes": 7207
+    },
+    {
+      "path": "base/models/network.py",
+      "sha": "e2932c79b762a2f669c844032c2320b39cd85af7",
+      "mode": "100644",
+      "bytes": 20475
+    },
+    {
+      "path": "base/models/utils/deform_convs/dcnv2.py",
+      "sha": "45bf15120d276cf7612c2d674ac94c25efca20a3",
+      "mode": "100644",
+      "bytes": 5393
+    },
+    {
+      "path": "base/models/utils/deform_convs/mmcv_dcn.py",
+      "sha": "aa666dd3bbf0b967fe038f29699841ac417cd439",
+      "mode": "100644",
+      "bytes": 580
+    },
+    {
+      "path": "base/models/utils/dynamic_convs/dynamic_conv.py",
+      "sha": "70a3498c1c424d748239784889150139025b73fd",
+      "mode": "100644",
+      "bytes": 12688
+    },
+    {
+      "path": "base/models/utils/pool_models/attn_pool.py",
+      "sha": "b4b691a6d2fbf69f588a366edb5bd0e7371289a5",
+      "mode": "100644",
+      "bytes": 1869
+    },
+    {
+      "path": "base/models/utils/pool_models/common.py",
+      "sha": "f3cf768ea11d0b21a127e9e74196653110ebe4d8",
+      "mode": "100644",
+      "bytes": 3208
+    },
+    {
+      "path": "base/models/utils/pool_models/dfmixp.py",
+      "sha": "d0183d78aad9b9aceec3bf86b2d74ab437df235d",
+      "mode": "100644",
+      "bytes": 2054
+    },
+    {
+      "path": "base/models/utils/pool_models/dfmnlp.py",
+      "sha": "e69693d0955a2e5b47c0020e773df1a7f3557034",
+      "mode": "100644",
+      "bytes": 1754
+    },
+    {
+      "path": "base/models/utils/pool_models/gaussian_pool.py",
+      "sha": "417a8dec53e46f56acd1abd7dd93906fd6d32fc5",
+      "mode": "100644",
+      "bytes": 2396
+    },
+    {
+      "path": "base/models/utils/pool_models/lip.py",
+      "sha": "18b4389fdf94eaa052ea8297f5be41e169f31a23",
+      "mode": "100644",
+      "bytes": 411
+    },
+    {
+      "path": "base/models/utils/pool_models/mixp.py",
+      "sha": "d390b8254036bf56ed616a95f45250d5db233278",
+      "mode": "100644",
+      "bytes": 1544
+    },
+    {
+      "path": "base/models/utils/pool_models/nlp.py",
+      "sha": "fcece2efa8e0982840473f29f7edbdde97a3514b",
+      "mode": "100644",
+      "bytes": 1858
+    },
+    {
+      "path": "base/models/utils/pool_models/nlp_nobn1.py",
+      "sha": "0773c173478a61a012a61284cbfbe4f899d6f6c1",
+      "mode": "100644",
+      "bytes": 1819
+    },
+    {
+      "path": "base/models/utils/pool_models/nlp_nobn2.py",
+      "sha": "6166f66c2eee0eb863e6b342f995d2e393e1e3d2",
+      "mode": "100644",
+      "bytes": 1820
+    },
+    {
+      "path": "base/models/utils/pool_models/nlp_noexp.py",
+      "sha": "a4f3a6251de066076719b54a315235495dc133bd",
+      "mode": "100644",
+      "bytes": 1896
+    },
+    {
+      "path": "base/models/utils/pool_models/nlp_nope.py",
+      "sha": "0205a87e2a50ee3c49833da6a17b281db118455a",
+      "mode": "100644",
+      "bytes": 1573
+    },
+    {
+      "path": "base/models/utils/pool_models/nlp_nosigmoid.py",
+      "sha": "75ed43db1ef5a0b56bedc644c49477f521572c54",
+      "mode": "100644",
+      "bytes": 1856
+    },
+    {
+      "path": "base/models/utils/pool_models/position_encoding.py",
+      "sha": "4894fb8b3541c5589e5e60d7c65ea9759f829c12",
+      "mode": "100644",
+      "bytes": 3848
+    },
+    {
+      "path": "mmdet_dist_train.sh",
+      "sha": "8a13353a0b2ab35560ce6160fcfd2d1ff8c097e5",
+      "mode": "100644",
+      "bytes": 301
+    },
+    {
+      "path": "mmdet_repo/configs/baseline/detr.py",
+      "sha": "f5de62de087bc6a446c529e9c6af853a2022351a",
+      "mode": "100644",
+      "bytes": 5397
+    },
+    {
+      "path": "mmdet_repo/configs/baseline/faster_rcnn.py",
+      "sha": "714f845c79fd2ef3803bfc31ae417773ad10a770",
+      "mode": "100644",
+      "bytes": 4106
+    },
+    {
+      "path": "mmdet_repo/configs/baseline/faster_rcnn_2222.py",
+      "sha": "ae7bb8ac07b37a89105aeb594020f0dd29e2200c",
+      "mode": "100644",
+      "bytes": 4231
+    },
+    {
+      "path": "mmdet_repo/configs/baseline/yolov3.py",
+      "sha": "371a1d181be1f41763660d96b0db2fff02703b8d",
+      "mode": "100644",
+      "bytes": 4823
+    },
+    {
+      "path": "mmdet_repo/configs/common/coco_detection.py",
+      "sha": "6acc0957ecac0c26b73c857d185fbd96e860467d",
+      "mode": "100644",
+      "bytes": 2927
+    },
+    {
+      "path": "mmdet_repo/configs/common/runtime.py",
+      "sha": "d85e357000c3729b756cb2a5b13f685ea379c89b",
+      "mode": "100644",
+      "bytes": 367
+    },
+    {
+      "path": "mmdet_repo/configs/common/schedule.py",
+      "sha": "a5a39fca1bbc3a5e67e687a6e9573550dc2b5eba",
+      "mode": "100644",
+      "bytes": 505
+    },
+    {
+      "path": "mmdet_repo/configs/config_demo.py",
+      "sha": "cb803d7fe8748b542838f9cc2d5cd63b7ac3e4a6",
+      "mode": "100644",
+      "bytes": 3804
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/_base_.py",
+      "sha": "2df335f17a0168d809f46f8d3196085033e8b426",
+      "mode": "100644",
+      "bytes": 3809
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet18/dyresnet18.py",
+      "sha": "e8f59344b46a8c7bc459ffddf4466204462d9e1d",
+      "mode": "100644",
+      "bytes": 368
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet18/dyresnet18_dfmixp_reduced.py",
+      "sha": "c8ed674e2074689d79c29c2c56d026c3d76c532f",
+      "mode": "100644",
+      "bytes": 285
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet18/dyresnet18_dfmnlp_reduced.py",
+      "sha": "5e058a9d67f08d2103697607ef807a45f99b6114",
+      "mode": "100644",
+      "bytes": 285
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet18/dyresnet18_gaussian_pool.py",
+      "sha": "1d392452f3d9d8b1761eef3455ee5c97b988e48c",
+      "mode": "100644",
+      "bytes": 287
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet18/dyresnet18_lip.py",
+      "sha": "3136890645d1e9372a2d03d5aa75dc8c1337d11d",
+      "mode": "100644",
+      "bytes": 274
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet18/dyresnet18_mixp_reduced.py",
+      "sha": "ada8009c1f81795b3e66272c1ea0356e41c5c401",
+      "mode": "100644",
+      "bytes": 283
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet18/dyresnet18_nlp.py",
+      "sha": "98379e35c3419b0b38820ad6bb8c162561f44b45",
+      "mode": "100644",
+      "bytes": 343
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet18/dyresnet18_nlp_reduced.py",
+      "sha": "e6bd8c88403edcd27ce7abd9c5614a7254df9ee0",
+      "mode": "100644",
+      "bytes": 282
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50.py",
+      "sha": "a19a1e5d672318d13490be5c317af601a6933265",
+      "mode": "100644",
+      "bytes": 260
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_2222.py",
+      "sha": "191f6ae8fb822fcbee2336371d98f57fd1824efd",
+      "mode": "100644",
+      "bytes": 444
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_4222.py",
+      "sha": "694f78cc29f82da3b47bf2e4fdad9acf45d69cc9",
+      "mode": "100644",
+      "bytes": 448
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_gaussian_pool.py",
+      "sha": "e474afcec630f32fea337e17b8e6b2dd3960fe75",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_gaussian_pool_2222.py",
+      "sha": "228c42b63890be45fd12c965f2ddac4d887bc2aa",
+      "mode": "100644",
+      "bytes": 456
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_gaussian_pool_4222.py",
+      "sha": "0bba27e333ec1ed285f8ae20451976cf6f4d1ec5",
+      "mode": "100644",
+      "bytes": 460
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_lip.py",
+      "sha": "c8cc85a0cabea6eb667e334e559bbd773c18c44d",
+      "mode": "100644",
+      "bytes": 342
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_lip_2222.py",
+      "sha": "19bad53f400e6709a89ecd80b7982f25639a41b8",
+      "mode": "100644",
+      "bytes": 443
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_lip_4222.py",
+      "sha": "45e89fc1860430f726a6153bb83452b4292656e1",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_nlp.py",
+      "sha": "596c8f7528ce353df15517760aa4cdbcff0e222e",
+      "mode": "100644",
+      "bytes": 343
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_nlp_2222.py",
+      "sha": "11f093762c784865d6ef2a577c2fad6cabb3847d",
+      "mode": "100644",
+      "bytes": 343
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/dyresnet50/dyresnet50_nlp_4222.py",
+      "sha": "8d9499b5756a17536eadd3de25a227d8c3a8c191",
+      "mode": "100644",
+      "bytes": 343
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet18/resnet18.py",
+      "sha": "1a7857c106288259e5d107a6fe5d5de5368c6810",
+      "mode": "100644",
+      "bytes": 366
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet18/resnet18_dfmixp_reduced.py",
+      "sha": "2641c7dad5c171ec5cdfa86e45ef64234f38d34f",
+      "mode": "100644",
+      "bytes": 279
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet18/resnet18_dfmnlp_reduced.py",
+      "sha": "6b6439f522a1684044c7e9f4260f44414740e325",
+      "mode": "100644",
+      "bytes": 279
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet18/resnet18_gaussian_pool.py",
+      "sha": "d8b762d9d20bc9d8271b12f69f9090e9bd3cac5d",
+      "mode": "100644",
+      "bytes": 281
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet18/resnet18_lip.py",
+      "sha": "2ca689bfacd12fed8874742c1df54bddcd07b36d",
+      "mode": "100644",
+      "bytes": 268
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet18/resnet18_mixp_reduced.py",
+      "sha": "fa1c3451fcfe5f53c8a5835192cc1800aae9bfc9",
+      "mode": "100644",
+      "bytes": 277
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet18/resnet18_nlp.py",
+      "sha": "1e6ad1c991faeb38251211005b8099eaf9c71285",
+      "mode": "100644",
+      "bytes": 337
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet18/resnet18_nlp_reduced.py",
+      "sha": "ffbf920a65494a4d0c68f85551cc3d51b3a6925c",
+      "mode": "100644",
+      "bytes": 276
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50.py",
+      "sha": "213936b594995c8750486f9077ff96ec4e74b789",
+      "mode": "100644",
+      "bytes": 191
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_2222.py",
+      "sha": "8c95056ac9237becdd1a9db81091e801914fff97",
+      "mode": "100644",
+      "bytes": 438
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_4222.py",
+      "sha": "1158ee422b67b7f35fb30103d025569374332b22",
+      "mode": "100644",
+      "bytes": 442
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_gaussian_pool.py",
+      "sha": "093c77a4914075842b62d34a08056455354277cc",
+      "mode": "100644",
+      "bytes": 280
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_gaussian_pool_2222.py",
+      "sha": "875da5a2a98a057f3426c3343b0626b3f07f2a86",
+      "mode": "100644",
+      "bytes": 450
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_gaussian_pool_4222.py",
+      "sha": "ae97140a73cdaa6c21a7f452710a4941e083cc75",
+      "mode": "100644",
+      "bytes": 454
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_lip.py",
+      "sha": "f702ec76dc819b5957a406f1a5dc0bbdb2c8d2db",
+      "mode": "100644",
+      "bytes": 267
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_lip_2222.py",
+      "sha": "35aa8617528d5ea78a37750bb0a32534855bf8e8",
+      "mode": "100644",
+      "bytes": 437
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_lip_4222.py",
+      "sha": "50bfa66c7a8add1a1c25d4a62823c6dfbd60dc30",
+      "mode": "100644",
+      "bytes": 441
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_nlp.py",
+      "sha": "825b90c1a1d8d6f3ec74de286fca1b8872d85361",
+      "mode": "100644",
+      "bytes": 336
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_nlp_2222.py",
+      "sha": "8b4efabebc948aa2944ac7a27a64e2a1f9cb23a0",
+      "mode": "100644",
+      "bytes": 336
+    },
+    {
+      "path": "mmdet_repo/configs/network/faster_rcnn/resnet50/resnet50_nlp_4222.py",
+      "sha": "6516b67dff9f5671448dffacf9c3451b464ff3f2",
+      "mode": "100644",
+      "bytes": 336
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/_base_.py",
+      "sha": "53235a6810732c8390e030552b4ffb3a6cb05f59",
+      "mode": "100644",
+      "bytes": 5482
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/mobilenet/dfmnlp-1222121.py",
+      "sha": "af17da33f8bc278349ee1ae5f4565ff17456cf0f",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/mobilenet/dynlp-1222121.py",
+      "sha": "514045ca1aa0456d4d4c85391f4aa142ea49c3e7",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/mobilenet/gaussian_pool-1222121.py",
+      "sha": "dd33c91da8fde33b599c6564abdf14c4dc88b9aa",
+      "mode": "100644",
+      "bytes": 300
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/mobilenet/lip-1222121.py",
+      "sha": "5f2895838dc82a8622baa14fbd63c36912c7ecad",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/mobilenet/nlp-1222121.py",
+      "sha": "f3c5c8049b7cae822f7f44e9fafa1746f895cb75",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/mobilenet/skip-1222121.py",
+      "sha": "174b3efde706ae1605a55edaece8ba0f0a62049b",
+      "mode": "100644",
+      "bytes": 455
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/mobilenet/skip-2222121.py",
+      "sha": "457949e4503395cc40e9ab4d26e8006f489d4ab8",
+      "mode": "100644",
+      "bytes": 415
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/mobilenet/skip-4222121.py",
+      "sha": "d13e1bec606d38815bb7ce3aac2c0e887e98ed82",
+      "mode": "100644",
+      "bytes": 418
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/resnet18/ssd_resnet18-gaussian_pool-1222.py",
+      "sha": "bd1fcb7fdfb8b42ea6a14fa1e8c9b3e99922061a",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/resnet18/ssd_resnet18-lip-1222.py",
+      "sha": "c4b2524dd7c929db2434d1df07a940d4e90447f9",
+      "mode": "100644",
+      "bytes": 292
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/resnet18/ssd_resnet18-nlp-1222.py",
+      "sha": "12e0036863cf4f3f333c6c72533801a92ace58e1",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "mmdet_repo/configs/network/ssd/resnet18/ssd_resnet18-skip-1222.py",
+      "sha": "56e4b5758e0129093ec6509542c6898ec9d5c4a5",
+      "mode": "100644",
+      "bytes": 706
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/_base_.py",
+      "sha": "e8d422d109f406dc395a7d7d2147e81d1d8fe3ab",
+      "mode": "100644",
+      "bytes": 4857
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/mobilenet/dfmnlp-1222121.py",
+      "sha": "de7f4bf3a32db8b60171a81cf4c32886b11fb224",
+      "mode": "100644",
+      "bytes": 381
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/mobilenet/gaussian_pool-1222121.py",
+      "sha": "fd36649db23204f430ee6dac5e653a24af60d99a",
+      "mode": "100644",
+      "bytes": 303
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/mobilenet/lip-1222121.py",
+      "sha": "72dcac62ca3f241a595a9394b9e7c26db85e9487",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/mobilenet/nlp-1222121.py",
+      "sha": "03f725ccaa25040de52fdfbdc2b598973380792c",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/mobilenet/skip-1222121.py",
+      "sha": "1087f81c550be850112a62afe386c6aa77e7f86e",
+      "mode": "100644",
+      "bytes": 665
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/mobilenet/skip-2222121.py",
+      "sha": "52f4b52128f17133344db646a500c0d5695a1928",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/mobilenet/skip-4222121.py",
+      "sha": "16d99469aebb1a7536ba6a83841c4801f47db938",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/dfmnlp-1222.py",
+      "sha": "9a54b34580f41f9a4d33c4f19bdf05a221e001f9",
+      "mode": "100644",
+      "bytes": 370
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/dfmnlp-2222.py",
+      "sha": "ea71627f5c1293fd30629d7d8f498eb502d6a1bb",
+      "mode": "100644",
+      "bytes": 370
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/dfmnlp-4222.py",
+      "sha": "23ff92a085281ba18bb354e00014236fc8980b44",
+      "mode": "100644",
+      "bytes": 370
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/gaussian_pool-1222.py",
+      "sha": "c224874eb2852e49a08c8550051809cd7a564564",
+      "mode": "100644",
+      "bytes": 292
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/gaussian_pool-2222.py",
+      "sha": "6f92d0cd576d6305317a7726bfd62979d6d28540",
+      "mode": "100644",
+      "bytes": 292
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/gaussian_pool-4222.py",
+      "sha": "56f048c010c044caee66ad14b0f83f43582e4510",
+      "mode": "100644",
+      "bytes": 292
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/lip-1222.py",
+      "sha": "f27bbf9878afb410d9afb5471b7b5c4231bc55c0",
+      "mode": "100644",
+      "bytes": 282
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/lip-2222.py",
+      "sha": "ed3b301dab008ee27502079db4d9e500dd89d743",
+      "mode": "100644",
+      "bytes": 282
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/lip-4222.py",
+      "sha": "f617d969ca7616f1e44d919c836b7d3d5678b616",
+      "mode": "100644",
+      "bytes": 282
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/nlp-2222.py",
+      "sha": "2d1eef39cdf0af680ab02eb542580b3a6510b240",
+      "mode": "100644",
+      "bytes": 367
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/nlp-4222.py",
+      "sha": "d0fd6ae533fea49bcbce89695303135f6e8b2fd1",
+      "mode": "100644",
+      "bytes": 367
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/skip-1222.py",
+      "sha": "ecb4c8ff9f482e47d50a69bf6eca923fb3c70ffa",
+      "mode": "100644",
+      "bytes": 699
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/skip-2222.py",
+      "sha": "b75eecdac70d4223394b9c6c28bcf498bbdbb77b",
+      "mode": "100644",
+      "bytes": 418
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/skip-4222.py",
+      "sha": "a09838a5cad5948f23d61af1db08f689b717840d",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/yolov3-nlp_reduced0211.py",
+      "sha": "1fe3d21f32926060da583b5543cec85593dd2ca8",
+      "mode": "100644",
+      "bytes": 371
+    },
+    {
+      "path": "mmdet_repo/configs/network/yolov3/resnet18/yolov3-nlp_reduced0842.py",
+      "sha": "c3e61d363cafbafbb8932a1d2fd77b249a7aa993",
+      "mode": "100644",
+      "bytes": 371
+    },
+    {
+      "path": "mmdet_repo/mmdet_network.py",
+      "sha": "dd2f925fe95aaf1dee22e4ad5afd05e9e2896448",
+      "mode": "100644",
+      "bytes": 756
+    },
+    {
+      "path": "mmdet_repo/tools/check_weightupdate.py",
+      "sha": "309681f62c51ed04a2543e3dfacedf3ec6e0141b",
+      "mode": "100644",
+      "bytes": 590
+    },
+    {
+      "path": "mmdet_repo/tools/run_visualize.sh",
+      "sha": "27648b8aed608b81e65ed49ce9d4728e28ceb6b6",
+      "mode": "100644",
+      "bytes": 689
+    },
+    {
+      "path": "mmdet_repo/tools/visualize.py",
+      "sha": "b052dba0b6c0eae63d540e301e0501afa246090d",
+      "mode": "100644",
+      "bytes": 8076
+    },
+    {
+      "path": "mmdet_test.sh",
+      "sha": "e48b70da9a69cbe05e241a164af5f0119325ac6a",
+      "mode": "100644",
+      "bytes": 1533
+    },
+    {
+      "path": "mmdet_train.sh",
+      "sha": "e049b656e35087745f058ab1a95269b6193bda42",
+      "mode": "100644",
+      "bytes": 171
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning
+Resolved source: https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning
+Imported upstream SHA: 7287eaea09b50673b1c273da4f93dacbacef63cf
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
