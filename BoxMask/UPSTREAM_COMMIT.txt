@@ -1,0 +1,6 @@
+Original source: https://github.com/khurramHashmi/BoxMask
+Resolved source: https://github.com/khurramHashmi/BoxMask
+Imported upstream SHA: 9d54f2078f52a0ea88c1bbbbb8d1a4a408adf46c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
