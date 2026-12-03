@@ -1,0 +1,6 @@
+Original source: https://github.com/VDIGPKU/FORMULA
+Resolved source: https://github.com/VDIGPKU/FORMULA
+Imported upstream SHA: 374a92fc3669c6f1a4f28a0b3c2062309337e445
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

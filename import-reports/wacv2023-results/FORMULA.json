@@ -1,0 +1,222 @@
+{
+  "folder": "FORMULA",
+  "repo": "VDIGPKU/FORMULA",
+  "resolved_repo": "VDIGPKU/FORMULA",
+  "status": "imported",
+  "upstream_commit": "374a92fc3669c6f1a4f28a0b3c2062309337e445",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "9b71caa41e4c354603b3080f2d2b1fe513dd02b4421126b7413a778d9d054719",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 33,
+  "code_file_count": 22,
+  "source_bytes": 1447614,
+  "example_file": "__init__.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "9630fa005ab563dad8d582c125cf8e99fa1bc8ed",
+      "mode": "100644",
+      "bytes": 36
+    },
+    {
+      "path": "LICENSE",
+      "sha": "9464adc144d112ea56735e077c6ca6439a93336c",
+      "mode": "100644",
+      "bytes": 10783
+    },
+    {
+      "path": "README.md",
+      "sha": "a67769808a2f5dae75ef2444570bdbd36e613996",
+      "mode": "100644",
+      "bytes": 3266
+    },
+    {
+      "path": "__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "cluster_for_OD.py",
+      "sha": "106e01f041771111892960bd6646c7c9c7da3725",
+      "mode": "100644",
+      "bytes": 6764
+    },
+    {
+      "path": "datasets.py",
+      "sha": "358a50b24bbd58f3e351e27726abb64dfd7e2ee9",
+      "mode": "100644",
+      "bytes": 13038
+    },
+    {
+      "path": "datasets/coco_20k_filenames.txt",
+      "sha": "e2356d23f043e6e5f0c17893c801fa8bb796e70f",
+      "mode": "100644",
+      "bytes": 832314
+    },
+    {
+      "path": "dino/vision_transformer.py",
+      "sha": "178f13a0090493929da0f20af6700070c46715fa",
+      "mode": "100644",
+      "bytes": 16415
+    },
+    {
+      "path": "main_corloc_evaluation.py",
+      "sha": "a3e50f9caf7cc0821cffb31b4c5f3c4a4a4cd07a",
+      "mode": "100644",
+      "bytes": 4906
+    },
+    {
+      "path": "main_formula_LOST.py",
+      "sha": "354303c759ddf3d3127353e67f1ebf0c65797437",
+      "mode": "100644",
+      "bytes": 14403
+    },
+    {
+      "path": "main_formula_TokenCut.py",
+      "sha": "e626171de4194cb4fb893b4070f45bdad0c1c75d",
+      "mode": "100644",
+      "bytes": 13984
+    },
+    {
+      "path": "networks.py",
+      "sha": "e67658cc3afc1573c361cb61b2aca820d9189bc4",
+      "mode": "100644",
+      "bytes": 4581
+    },
+    {
+      "path": "object_discovery_FORMULA_LOST.py",
+      "sha": "4daaed73c9a9bdbdf111e392e400e6a729a4e8b0",
+      "mode": "100644",
+      "bytes": 10288
+    },
+    {
+      "path": "object_discovery_FORMULA_TokenCut.py",
+      "sha": "63cf20338e655533f4e6b2dc82f312d12b08f9a7",
+      "mode": "100644",
+      "bytes": 5118
+    },
+    {
+      "path": "pipeline.png",
+      "sha": "badf9baf12320ab59c1b7eeb77afad09db2d1bf0",
+      "mode": "100644",
+      "bytes": 409325
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "4d10176d053b9fd357326c266671ed5ae695825c",
+      "mode": "100644",
+      "bytes": 98
+    },
+    {
+      "path": "run.sh",
+      "sha": "4050f514fc360e29a2609deee87e9b31db400510",
+      "mode": "100644",
+      "bytes": 455
+    },
+    {
+      "path": "tools/configs/RN50_DINO_FRCNN_COCO20k_CAD.yaml",
+      "sha": "f5add425bf44c77c618a892a3f176599341f5385",
+      "mode": "100644",
+      "bytes": 1020
+    },
+    {
+      "path": "tools/configs/RN50_DINO_FRCNN_VOC07_CAD.yaml",
+      "sha": "5378a5fd50d66e47f06e9eefc59132f62d8e0d15",
+      "mode": "100644",
+      "bytes": 1059
+    },
+    {
+      "path": "tools/configs/RN50_DINO_FRCNN_VOC07_OD.yaml",
+      "sha": "95f932a9e1563442def4b0cc78e82e415fc70e7d",
+      "mode": "100644",
+      "bytes": 972
+    },
+    {
+      "path": "tools/configs/RN50_DINO_FRCNN_VOC12_CAD.yaml",
+      "sha": "b69368a85b5498f585b5dc23a644f77ac16a2e9a",
+      "mode": "100644",
+      "bytes": 1004
+    },
+    {
+      "path": "tools/configs/RN50_DINO_FRCNN_VOC12_OD.yaml",
+      "sha": "3adb7a2f5a2257e9ce08119a63cb0b5a999eafb8",
+      "mode": "100644",
+      "bytes": 972
+    },
+    {
+      "path": "tools/convert_pretrained_to_detectron_format.py",
+      "sha": "121f55484021899433cdb02f2092b6509850621e",
+      "mode": "100644",
+      "bytes": 2689
+    },
+    {
+      "path": "tools/evaluate_unsupervised_detection_voc.py",
+      "sha": "a95d4bc5c362a4d1623ac420f92972d81cbbd54a",
+      "mode": "100644",
+      "bytes": 13031
+    },
+    {
+      "path": "tools/prepare_coco_CAD_gt.py",
+      "sha": "3fad755986bd3fd80a13280d84a9cd57da61d52d",
+      "mode": "100644",
+      "bytes": 3111
+    },
+    {
+      "path": "tools/prepare_coco_LOST_CAD_pseudo_boxes_in_detectron2_format.py",
+      "sha": "6b2056568868159eaa46f368ec9a8f3edb87cea9",
+      "mode": "100644",
+      "bytes": 4162
+    },
+    {
+      "path": "tools/prepare_voc_LOST_CAD_pseudo_boxes_in_detectron2_format.py",
+      "sha": "aa38eedf3e49be417f88f4a87bb8b10e14b59c8b",
+      "mode": "100644",
+      "bytes": 3974
+    },
+    {
+      "path": "tools/prepare_voc_LOST_OD_pseudo_boxes_in_detectron2_format.py",
+      "sha": "031397df812a6c3c20c73f9a712fea348ad9e059",
+      "mode": "100644",
+      "bytes": 4440
+    },
+    {
+      "path": "tools/prepare_voc_data_in_coco_style.py",
+      "sha": "e0ffbb810a6b98bc4a1e9258f04b0df6d15270bf",
+      "mode": "100644",
+      "bytes": 4728
+    },
+    {
+      "path": "tools/train_net_for_LOST_CAD.py",
+      "sha": "8d7b2768d9c69f7b45e0ec52d30c17c55c7460dd",
+      "mode": "100644",
+      "bytes": 16536
+    },
+    {
+      "path": "tools/train_net_for_LOST_OD.py",
+      "sha": "d5e509076f92ece382b5539352406ff605ea0d6a",
+      "mode": "100644",
+      "bytes": 11182
+    },
+    {
+      "path": "utils.py",
+      "sha": "631e06d55cf1d243c5655cd53195416018dc9101",
+      "mode": "100644",
+      "bytes": 28075
+    },
+    {
+      "path": "visualizations.py",
+      "sha": "b3721c697849815218a4a51d45fd671ba61d8b53",
+      "mode": "100644",
+      "bytes": 4885
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
