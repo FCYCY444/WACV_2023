@@ -1,0 +1,6 @@
+Original source: https://github.com/dwardzheng/MFFN_COD
+Resolved source: https://github.com/dwardzheng/MFFN_COD
+Imported upstream SHA: b689d9b72c24aa72eeecbe24b40a254717610ed6
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
