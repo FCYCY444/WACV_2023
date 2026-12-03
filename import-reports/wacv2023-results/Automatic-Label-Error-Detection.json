@@ -1,0 +1,120 @@
+{
+  "folder": "Automatic-Label-Error-Detection",
+  "repo": "mrcoee/Automatic-Label-Error-Detection",
+  "resolved_repo": "mrcoee/Automatic-Label-Error-Detection",
+  "status": "imported",
+  "upstream_commit": "9f2278fc9b0cf7509e65de75119fa058af166234",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "16b80b5e383a0bd2293d37d0dda757dcb2d6df03e383772d7ae11d658f0219a9",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 16,
+  "code_file_count": 12,
+  "source_bytes": 5506975,
+  "example_file": "src/analyze_metrics.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "sha": "0b877673424205501ab63401bddd8ae7f3007d36",
+      "mode": "100644",
+      "bytes": 1068
+    },
+    {
+      "path": "img/0036_proposal_1.png",
+      "sha": "3f78e0ab2b70fa5ab1425abc6be82677d2f751a4",
+      "mode": "100644",
+      "bytes": 5444609
+    },
+    {
+      "path": "readme.md",
+      "sha": "a275ee7cee814c557ea550b8bc2fa33d9e133e19",
+      "mode": "100644",
+      "bytes": 4720
+    },
+    {
+      "path": "src/analyze_metrics.py",
+      "sha": "0076c2491ba89cdb54ff51b5d4957594006fa374",
+      "mode": "100644",
+      "bytes": 6746
+    },
+    {
+      "path": "src/auc.py",
+      "sha": "724d28c651714fef6784dd955494b13248353ec8",
+      "mode": "100644",
+      "bytes": 7242
+    },
+    {
+      "path": "src/config.py",
+      "sha": "8957a13069ff674f501b948fb98842002a6d523f",
+      "mode": "100644",
+      "bytes": 2413
+    },
+    {
+      "path": "src/labels.py",
+      "sha": "9a7857be437a29da6fe7c199c4a5c5fd9e76faea",
+      "mode": "100644",
+      "bytes": 15806
+    },
+    {
+      "path": "src/main.py",
+      "sha": "b7646b10a3ae31a65c3a8aa6455a3eb3a851756a",
+      "mode": "100644",
+      "bytes": 608
+    },
+    {
+      "path": "src/metric_computations.py",
+      "sha": "51fe83bcde98a322df7016b699d91ea74343e8f1",
+      "mode": "100644",
+      "bytes": 781
+    },
+    {
+      "path": "src/metrics.pyx",
+      "sha": "9f214a5fd207d5c1010649312faefd9cc7002f88",
+      "mode": "100644",
+      "bytes": 15745
+    },
+    {
+      "path": "src/prepare_data.py",
+      "sha": "406cfcaa5738128acc76c392b2df150673470626",
+      "mode": "100644",
+      "bytes": 1501
+    },
+    {
+      "path": "src/regression.py",
+      "sha": "4026e0349f76dc60c8fb69164e32d822cea363a4",
+      "mode": "100644",
+      "bytes": 385
+    },
+    {
+      "path": "src/requirements.txt",
+      "sha": "644580ca5248e53b3529155da29c3577cb01fd07",
+      "mode": "100644",
+      "bytes": 58
+    },
+    {
+      "path": "src/setup.py",
+      "sha": "0eca15d4b49eeb39747aa37df8591fbc9084147c",
+      "mode": "100644",
+      "bytes": 326
+    },
+    {
+      "path": "src/visualization.py",
+      "sha": "9d4ff6dbfde2a59d34c117d573d4ea6e35e340bf",
+      "mode": "100644",
+      "bytes": 4667
+    },
+    {
+      "path": "src/x.sh",
+      "sha": "7f0415b166447550405a1123c32974204b64fd98",
+      "mode": "100755",
+      "bytes": 300
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

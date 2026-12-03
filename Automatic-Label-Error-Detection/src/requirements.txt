@@ -1,0 +1,8 @@
+Cython
+easydict
+numba
+numpy
+Pillow
+scikit-learn
+scipy
+tqdm

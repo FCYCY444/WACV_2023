@@ -1,0 +1,6 @@
+Original source: https://github.com/mrcoee/Automatic-Label-Error-Detection
+Resolved source: https://github.com/mrcoee/Automatic-Label-Error-Detection
+Imported upstream SHA: 9f2278fc9b0cf7509e65de75119fa058af166234
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
