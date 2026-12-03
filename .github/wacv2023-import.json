@@ -18,19 +18,23 @@
       "ref": "main",
       "resolved_repo": "Blueblue4/Object-Detection-Confidence-Bias",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "License at LICENSE.txt is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
+      "license_checks": [
+        {
+          "path": "LICENSE.txt",
+          "sha": "cd899538e80e17a354799c85a6604f7442e048d6"
+        }
+      ],
+      "license_label": "MIT-0",
+      "decision": "import",
+      "license_notes": "Reviewed the pinned MIT No Attribution license. It explicitly permits copying and redistribution. Preserve the original license, copyright and source files.",
       "source_entries": {
         "冠层图": "W23-0158\n\nThe Box Size Confidence Bias Harms Your Object Detector\n\n- 检测置信度校准实现。查看校准入口、尺寸条件和配置。 [作者仓库](https://github.com/Blueblue4/Object-Detection-Confidence-Bias)\n- 查看 [calibrate.py](https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/main/calibrate.py)、[create_plots.py](https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/main/create_plots.py)、[ensemble.py](https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/main/ensemble.py)。[MIT](https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/main/LICENSE.txt)。"
       },
       "evidence_urls": [
-        "https://github.com/Blueblue4/Object-Detection-Confidence-Bias/tree/c1ee22dc916531ea00638928c2886c234687725c",
         "https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/c1ee22dc916531ea00638928c2886c234687725c/LICENSE.txt"
       ],
       "pinned_commit": "c1ee22dc916531ea00638928c2886c234687725c",
-      "audit_status": "license_requires_manual_review"
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "giuliomattolin/ConfMix",
@@ -83,9 +87,9 @@
       "resolved_repo": "cropandweed/cropandweed-dataset",
       "scope_paths": [],
       "license_checks": [],
-      "license_label": "unverified",
+      "license_label": "Dataset license (redistribution restricted; code grant unverified)",
       "decision": "link_only",
-      "license_notes": "License at LICENCE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
+      "license_notes": "Pinned LICENCE forbids redistributing the dataset or modified versions; README confirms noncommercial dataset license. No separate applicable project software redistribution grant established. Retain source link only.",
       "source_entries": {
         "冠层图": "W23-0500\n\nThe CropAndWeed Dataset: A Multi-Modal Learning Approach for Efficient Crop and Weed Manipulation\n\n- 农业数据读取与标注工具。cnw 目录用来读取标签、生成数据与可视化。作为数据工具使用。 [作者仓库](https://github.com/cropandweed/cropandweed-dataset)\n- 查看 [cnw](https://github.com/cropandweed/cropandweed-dataset/tree/main/cnw)。许可证待核查。",
         "叶面斑块": "W23-0500\n\nThe CropAndWeed Dataset: A Multi-Modal Learning Approach for Efficient Crop and Weed Manipulation\n\n- 农业数据读取与标注工具。cnw 目录用来读取标签、生成数据与可视化。作为数据工具使用。 [作者仓库](https://github.com/cropandweed/cropandweed-dataset)\n- 查看 [cnw](https://github.com/cropandweed/cropandweed-dataset/tree/main/cnw)。许可证待核查。"
@@ -306,18 +310,33 @@
       "ref": "main",
       "resolved_repo": "jinlong17/DA-Detect",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
+      "license_checks": [
+        {
+          "path": "README.md",
+          "sha": "b53d2cd0fe00e8ff23acdde1cb9acfff27369e7c"
+        },
+        {
+          "path": "LICENSE_maskrcnn_benchmark",
+          "sha": "8585e11b83ab25bea5fbe4b8230fbf909f8b296b"
+        },
+        {
+          "path": "efficientderain-master/LICENSE",
+          "sha": "b1ab16092f4a6a0bd74a9f7ebf4c1872159bdcf1"
+        }
+      ],
+      "license_label": "MIT (project README declaration; component notices retained)",
+      "decision": "import",
+      "license_notes": "The pinned author README explicitly labels the project MIT and links the MIT license. The original maskrcnn-benchmark and EfficientDeRain notices both grant MIT redistribution rights. Keep the README, license text, original authors and all third-party notices; do not relicense the upstream components.",
       "source_entries": {
         "冠层图": "W23-0296\n\nDomain Adaptive Object Detection for Autonomous Driving Under Foggy Weather\n\n- 检测域适应实现。查看训练配置中图像域、目标域和难样本安排。 [作者仓库](https://github.com/jinlong17/DA-Detect)\n- 查看 [setup.py](https://github.com/jinlong17/DA-Detect/blob/main/setup.py)、[configs](https://github.com/jinlong17/DA-Detect/tree/main/configs)、[tools](https://github.com/jinlong17/DA-Detect/tree/main/tools)。[MIT](https://github.com/jinlong17/DA-Detect/blob/main/LICENSE_maskrcnn_benchmark)。"
       },
       "evidence_urls": [
-        "https://github.com/jinlong17/DA-Detect/tree/3f1f0ff094a5ddce5cc7addc48433b5dc271389e"
+        "https://github.com/jinlong17/DA-Detect/blob/3f1f0ff094a5ddce5cc7addc48433b5dc271389e/README.md",
+        "https://github.com/jinlong17/DA-Detect/blob/3f1f0ff094a5ddce5cc7addc48433b5dc271389e/LICENSE_maskrcnn_benchmark",
+        "https://github.com/jinlong17/DA-Detect/blob/3f1f0ff094a5ddce5cc7addc48433b5dc271389e/efficientderain-master/LICENSE"
       ],
       "pinned_commit": "3f1f0ff094a5ddce5cc7addc48433b5dc271389e",
-      "audit_status": "no_root_or_scoped_license"
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "boschresearch/ISSA",
@@ -733,9 +752,9 @@
       "resolved_repo": "SLDGroup/CASCADE",
       "scope_paths": [],
       "license_checks": [],
-      "license_label": "unverified",
+      "license_label": "UT Austin Research License (redistribution restricted)",
       "decision": "link_only",
-      "license_notes": "License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
+      "license_notes": "Pinned research license section 3.1 prohibits distribution, sublicensing or other transfer of copies without separate permission. Retain source link only.",
       "source_entries": {
         "叶面斑块": "W23-0428\n\nMedical Image Segmentation via Cascaded Attention Decoding\n\n- 医学分割解码实现。查看 lib 中解码组件与不同数据集的验证入口。 [作者仓库](https://github.com/SLDGroup/CASCADE)\n- 查看 [test_ACDC.py](https://github.com/SLDGroup/CASCADE/blob/main/test_ACDC.py)、[test_polyp.py](https://github.com/SLDGroup/CASCADE/blob/main/test_polyp.py)、[test_synapse.py](https://github.com/SLDGroup/CASCADE/blob/main/test_synapse.py)。[仓库许可文件](https://github.com/SLDGroup/CASCADE/blob/main/LICENSE)。"
       },
