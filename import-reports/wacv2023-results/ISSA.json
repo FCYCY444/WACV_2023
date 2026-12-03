@@ -1,0 +1,216 @@
+{
+  "folder": "ISSA",
+  "repo": "boschresearch/ISSA",
+  "resolved_repo": "boschresearch/ISSA",
+  "status": "imported",
+  "upstream_commit": "03da56acb775bea612014b97c156550c30af23ca",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "9eefc938fd242f1edb8340ad12e1040d3be5475754957798d90ff9d0909702a5",
+  "scope_paths": [],
+  "license_label": "AGPL-3.0",
+  "source_file_count": 32,
+  "code_file_count": 16,
+  "source_bytes": 7026162,
+  "example_file": "load_config.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "763513e910f7036a1a3cdb21dce8e57da2451891",
+      "mode": "100644",
+      "bytes": 19
+    },
+    {
+      "path": "3rd-party-licenses.txt",
+      "sha": "98dcb4e265ecee9eb95c92bb94e283d529a40b67",
+      "mode": "100644",
+      "bytes": 16223
+    },
+    {
+      "path": "LICENSE",
+      "sha": "ada1a8176b23b97e70d89300c3f06c3c471bec2c",
+      "mode": "100644",
+      "bytes": 35184
+    },
+    {
+      "path": "README.md",
+      "sha": "13c5e3e44c653a84a185ba37b26f98813140f3ea",
+      "mode": "100644",
+      "bytes": 3574
+    },
+    {
+      "path": "configs/mne_training.yml",
+      "sha": "c1a1d0059bcab4a07d4a2a6432313bd2fbb8fb04",
+      "mode": "100644",
+      "bytes": 1818
+    },
+    {
+      "path": "environment.yml",
+      "sha": "9965be709d820a7367f06ceeab6d320845f3b078",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "figs/extra.png",
+      "sha": "cc44fcb632d2eb99c15c1f1ff4f69581935eacb8",
+      "mode": "100644",
+      "bytes": 3698106
+    },
+    {
+      "path": "figs/overview.png",
+      "sha": "e9a1b6194493964a038defa74f6fab01c6e3f0d5",
+      "mode": "100644",
+      "bytes": 1001564
+    },
+    {
+      "path": "figs/teaser.png",
+      "sha": "9896e91f7110746871ac701f996e148c5303fba2",
+      "mode": "100644",
+      "bytes": 1955965
+    },
+    {
+      "path": "how-to.pdf",
+      "sha": "14fc749f259e0b18fec1444d193a566f59c41a29",
+      "mode": "100644",
+      "bytes": 141052
+    },
+    {
+      "path": "load_config.py",
+      "sha": "f97c49786a5d63743d098c303b20e0388dd08361",
+      "mode": "100644",
+      "bytes": 7090
+    },
+    {
+      "path": "train_encoder.py",
+      "sha": "39c091d47d7fc9f69d2d2740554fcc0465cce3d6",
+      "mode": "100644",
+      "bytes": 20531
+    },
+    {
+      "path": "training/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "training/custom_layers.py",
+      "sha": "9c430474c67d56518f789c19c97cc7e9a1a6cd65",
+      "mode": "100644",
+      "bytes": 2101
+    },
+    {
+      "path": "training/dataset.py",
+      "sha": "70224d8f9028f5b94eee7e70d5500ea6e7611d1a",
+      "mode": "100644",
+      "bytes": 7302
+    },
+    {
+      "path": "training/discriminator_model.py",
+      "sha": "b7108ff596a59ed97415066d98f8a05aac784080",
+      "mode": "100644",
+      "bytes": 4836
+    },
+    {
+      "path": "training/encoder_model.py",
+      "sha": "86214d7919e7bc158ccf0aa96c8f56db37d3f24d",
+      "mode": "100644",
+      "bytes": 15945
+    },
+    {
+      "path": "training/loss.py",
+      "sha": "cdfaf319e7aaacb5ad623c48a1ab72c9f61875d0",
+      "mode": "100644",
+      "bytes": 17959
+    },
+    {
+      "path": "training/lpips/__init__.py",
+      "sha": "4a61c40d7c9d5544bc7ae07cb5bf2a4ffaea33d5",
+      "mode": "100644",
+      "bytes": 5978
+    },
+    {
+      "path": "training/lpips/base_model.py",
+      "sha": "81ab5728c5af883c85ad1667c45ef175c61d90ff",
+      "mode": "100644",
+      "bytes": 1576
+    },
+    {
+      "path": "training/lpips/dist_model.py",
+      "sha": "d6a93cb3a4f34d386ef9cd141aecb5317b5696a5",
+      "mode": "100644",
+      "bytes": 12184
+    },
+    {
+      "path": "training/lpips/networks_basic.py",
+      "sha": "da509ad7b07dbb5821bfb1d7b02f69f7edb5cc62",
+      "mode": "100644",
+      "bytes": 7705
+    },
+    {
+      "path": "training/lpips/pretrained_networks.py",
+      "sha": "d7d1c9aa61cc775861a11bdf1223ddd716a9011e",
+      "mode": "100644",
+      "bytes": 7969
+    },
+    {
+      "path": "training/lpips/weights/v0.0/alex.pth",
+      "sha": "256709fa4870b5420323dccd803918b725310e6c",
+      "mode": "100644",
+      "bytes": 5455
+    },
+    {
+      "path": "training/lpips/weights/v0.0/squeeze.pth",
+      "sha": "1e8faa77ceb7736c2aa86670d7d1c80fdfba0cef",
+      "mode": "100644",
+      "bytes": 10057
+    },
+    {
+      "path": "training/lpips/weights/v0.0/vgg.pth",
+      "sha": "90f4e134588da7a73a55ed074aa210afde7b35fc",
+      "mode": "100644",
+      "bytes": 6735
+    },
+    {
+      "path": "training/lpips/weights/v0.1/alex.pth",
+      "sha": "1df9dfe62abb1fc89cc7f82b4e5fe886c979708e",
+      "mode": "100644",
+      "bytes": 6009
+    },
+    {
+      "path": "training/lpips/weights/v0.1/squeeze.pth",
+      "sha": "a3bd383bc4747bb587d3c3d47c80e43eda2ab536",
+      "mode": "100644",
+      "bytes": 10811
+    },
+    {
+      "path": "training/lpips/weights/v0.1/vgg.pth",
+      "sha": "47e943cfacabf7040b4af8cf4084ab91177f1b88",
+      "mode": "100644",
+      "bytes": 7289
+    },
+    {
+      "path": "training/masking.py",
+      "sha": "84d8466bd17a77325bdb5d75c8767a836278e24b",
+      "mode": "100644",
+      "bytes": 2823
+    },
+    {
+      "path": "training/ranger.py",
+      "sha": "9d6b9d30bd875f759a80857b5d0b7497ab951996",
+      "mode": "100644",
+      "bytes": 7640
+    },
+    {
+      "path": "training/utils.py",
+      "sha": "357235172ccbf17694e5fe9f20c07b70be16fcb6",
+      "mode": "100644",
+      "bytes": 4242
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

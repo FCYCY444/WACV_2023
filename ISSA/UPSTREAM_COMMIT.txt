@@ -1,0 +1,6 @@
+Original source: https://github.com/boschresearch/ISSA
+Resolved source: https://github.com/boschresearch/ISSA
+Imported upstream SHA: 03da56acb775bea612014b97c156550c30af23ca
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
