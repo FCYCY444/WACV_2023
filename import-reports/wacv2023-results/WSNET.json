@@ -1,0 +1,150 @@
+{
+  "folder": "WSNET",
+  "repo": "subbareddy248/WSNET",
+  "resolved_repo": "subbareddy248/WSNET",
+  "status": "imported",
+  "upstream_commit": "cd407a9b877125352f95954bab3b015a8c58477c",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "883e3a3e2239a17e6086963ce799f0b101a0fb2877e67542f38fbf68cb9edbec",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 21,
+  "code_file_count": 14,
+  "source_bytes": 962096,
+  "example_file": "Code/Linknet_sota.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "Code/Linknet_sota.py",
+      "sha": "2ded863de0223d628e98edeb7cbeee5438b03b72",
+      "mode": "100644",
+      "bytes": 7760
+    },
+    {
+      "path": "Code/Medical_CNN_FPN.py",
+      "sha": "c41570a6d9b010c3f4a649a41a956f910ea4d436",
+      "mode": "100644",
+      "bytes": 9321
+    },
+    {
+      "path": "Code/Medical_CNN_FPN_local.py",
+      "sha": "c55b940992d5ca63984d97ec0bb0ac11d9dbeb38",
+      "mode": "100644",
+      "bytes": 9732
+    },
+    {
+      "path": "Code/Medical_CNN_Linknet-Local.py",
+      "sha": "561b0f579d772fd6cc19a709ba22ca16d5696b18",
+      "mode": "100644",
+      "bytes": 9727
+    },
+    {
+      "path": "Code/Medical_CNN_Linknet.py",
+      "sha": "55167673a1fbc19ed9c5f01eb590e444b76daa4c",
+      "mode": "100644",
+      "bytes": 9103
+    },
+    {
+      "path": "Code/Medical_CNN_PSPNET-Local.py",
+      "sha": "561b0f579d772fd6cc19a709ba22ca16d5696b18",
+      "mode": "100644",
+      "bytes": 9727
+    },
+    {
+      "path": "Code/Medical_CNN_PSPNET.py",
+      "sha": "1eef08f364ed2549c3a5123440c186815ba5cd04",
+      "mode": "100644",
+      "bytes": 9283
+    },
+    {
+      "path": "Code/Medical_CNN_PSPNET_local.py",
+      "sha": "262fd2239de043e7e5996d8e286fe1256e40a54a",
+      "mode": "100644",
+      "bytes": 9232
+    },
+    {
+      "path": "Code/Medical_CNN_Unet-Local.py",
+      "sha": "0010a9ae604f810bee9f141344f77beb281b4cdd",
+      "mode": "100644",
+      "bytes": 9009
+    },
+    {
+      "path": "Code/Medical_CNN_Unet.py",
+      "sha": "12267aa3b9996867b7a71065a2dd0e86afbc52e5",
+      "mode": "100644",
+      "bytes": 8776
+    },
+    {
+      "path": "Code/README.MD",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "Code/Unet_sota.py",
+      "sha": "9e2263737fab36e21b119a77ec2c3d49be2d0f4b",
+      "mode": "100644",
+      "bytes": 7680
+    },
+    {
+      "path": "Code/fnet_sota.py",
+      "sha": "0fa8be5d9d949c0eb7f2e372a477c1a5be663c6c",
+      "mode": "100644",
+      "bytes": 7804
+    },
+    {
+      "path": "Code/pspnet_new.py",
+      "sha": "1454e163a01fbdd960e53519b2c01a06e2f276ca",
+      "mode": "100644",
+      "bytes": 10774
+    },
+    {
+      "path": "Code/pspnet_sota.py",
+      "sha": "c5f1f8b8137f19e361fdeeaf5c36848ee6fadb69",
+      "mode": "100644",
+      "bytes": 7746
+    },
+    {
+      "path": "Dataset/Readme.txt",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "Dataset/wound_segmentation_ids.csv",
+      "sha": "92d9af3bba4eb46cfb75f137c9721f00f5518141",
+      "mode": "100644",
+      "bytes": 37674
+    },
+    {
+      "path": "Dataset/woundids_types.csv",
+      "sha": "826d438dd78dffcc3cdd70d38c02a93d56721742",
+      "mode": "100644",
+      "bytes": 57993
+    },
+    {
+      "path": "LICENSE",
+      "sha": "8f335d47d8a78d46ff7adf0d2948a7c73a86bc7c",
+      "mode": "100644",
+      "bytes": 1073
+    },
+    {
+      "path": "README.md",
+      "sha": "6f75260a4cb205e08ffcdeec58c1e8ddcf15930d",
+      "mode": "100644",
+      "bytes": 1509
+    },
+    {
+      "path": "wsnet.PNG",
+      "sha": "166c7c88e70241c07fb3167ab6dfa45b1855e44e",
+      "mode": "100644",
+      "bytes": 738171
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/subbareddy248/WSNET
+Resolved source: https://github.com/subbareddy248/WSNET
+Imported upstream SHA: cd407a9b877125352f95954bab3b015a8c58477c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
