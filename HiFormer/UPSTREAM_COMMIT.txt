@@ -1,0 +1,6 @@
+Original source: https://github.com/amirhossein-kz/HiFormer
+Resolved source: https://github.com/amirhossein-kz/HiFormer
+Imported upstream SHA: 6726d2845bed3c7f7e28156d90bed510b34a6f9b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

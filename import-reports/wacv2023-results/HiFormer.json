@@ -1,0 +1,150 @@
+{
+  "folder": "HiFormer",
+  "repo": "amirhossein-kz/HiFormer",
+  "resolved_repo": "amirhossein-kz/HiFormer",
+  "status": "imported",
+  "upstream_commit": "6726d2845bed3c7f7e28156d90bed510b34a6f9b",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "8e0ffe8038bd1b8e9f36f7faa61093507bbf7df2685d48096a7bb2dc8af2777d",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 21,
+  "code_file_count": 11,
+  "source_bytes": 1116824,
+  "example_file": "test.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "dc5ab8c5dce270b45e3702edb16bdd22a8844e7e",
+      "mode": "100644",
+      "bytes": 1844
+    },
+    {
+      "path": "Figures/Description",
+      "sha": "85c2f08286fe49cafd25a1a95985074252f5c73b",
+      "mode": "100644",
+      "bytes": 27
+    },
+    {
+      "path": "Figures/Model Overview.png",
+      "sha": "83c50223e4a3fcc052d8743160ce0857da18a804",
+      "mode": "100644",
+      "bytes": 268929
+    },
+    {
+      "path": "Figures/synapse.png",
+      "sha": "5e6c00b7c6bd1290941835e38b145ac338fcd3fa",
+      "mode": "100644",
+      "bytes": 371849
+    },
+    {
+      "path": "Instructions.ipynb",
+      "sha": "bb61a8288bc826523e68acd8d6e2bc3393d59899",
+      "mode": "100644",
+      "bytes": 362234
+    },
+    {
+      "path": "LICENSE",
+      "sha": "a67ac887d08421481040c1a3e1c51a05fd08f6f6",
+      "mode": "100644",
+      "bytes": 1078
+    },
+    {
+      "path": "README.md",
+      "sha": "fe4947221d8ff8fa7533bc63e459648f66a9c35d",
+      "mode": "100644",
+      "bytes": 6842
+    },
+    {
+      "path": "configs/HiFormer_configs.py",
+      "sha": "6212c805c6c76740210e1fede324d839dc84f43b",
+      "mode": "100644",
+      "bytes": 3165
+    },
+    {
+      "path": "datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "datasets/dataset_synapse.py",
+      "sha": "cd1af00327664df40a446b438ac6591f8c2eb84b",
+      "mode": "100644",
+      "bytes": 2679
+    },
+    {
+      "path": "lists/lists_Synapse/all.lst",
+      "sha": "6ef047d4b8be2ea61d1621620e420a6f3c974ec2",
+      "mode": "100644",
+      "bytes": 480
+    },
+    {
+      "path": "lists/lists_Synapse/test_vol.txt",
+      "sha": "1c4abd53044eed5457fd1f7e0cca1c99e7222593",
+      "mode": "100644",
+      "bytes": 108
+    },
+    {
+      "path": "lists/lists_Synapse/train.txt",
+      "sha": "e58616844994a95407d1f664b79cd4e4533d41b8",
+      "mode": "100644",
+      "bytes": 39798
+    },
+    {
+      "path": "models/Decoder.py",
+      "sha": "e6190ca132bfdde8a6983ff3b178b5fa85f65d72",
+      "mode": "100644",
+      "bytes": 1209
+    },
+    {
+      "path": "models/Encoder.py",
+      "sha": "13c794714a5ef9f7dd61b093cb3ed274e0ca6b43",
+      "mode": "100644",
+      "bytes": 10997
+    },
+    {
+      "path": "models/HiFormer.py",
+      "sha": "981a6277f17ed88a01b9bdd71d2e3bc7192fa8b1",
+      "mode": "100644",
+      "bytes": 1734
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "65e3ee978239255250951e92ccbf7fa4b2c548b6",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "test.py",
+      "sha": "50fc8d030fc20f98961e79f59f517f46a4dce9af",
+      "mode": "100644",
+      "bytes": 5078
+    },
+    {
+      "path": "train.py",
+      "sha": "c8b7ea345af89f1c167b1fd2e43913855ab7c4c6",
+      "mode": "100644",
+      "bytes": 3194
+    },
+    {
+      "path": "trainer.py",
+      "sha": "b83d0906775b6643a36f883751eede72dc7c21d8",
+      "mode": "100644",
+      "bytes": 8193
+    },
+    {
+      "path": "utils.py",
+      "sha": "d5501dab3d72f8f6d6526fb9480b552cd9002a34",
+      "mode": "100644",
+      "bytes": 27305
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
