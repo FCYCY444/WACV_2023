@@ -6,11 +6,11 @@
 - 核查日期：2026-12-03
 - 论文编号：W23-0500
 - 研究方向：冠层图、叶面斑块
-- 许可：unverified
+- 许可：Dataset license (redistribution restricted; code grant unverified)
 
 ## 许可说明
 
-License at LICENCE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.
+Pinned LICENCE forbids redistributing the dataset or modified versions; README confirms noncommercial dataset license. No separate applicable project software redistribution grant established. Retain source link only.
 
 核查依据：
 

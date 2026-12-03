@@ -2,9 +2,9 @@
 
 核查日期：2026-12-03。
 
-已导入 **22** 个实际源码快照；**16** 个项目仅保留来源链接；**0** 个导入失败。
+已导入 **24** 个实际源码快照；**14** 个项目仅保留来源链接；**0** 个导入失败。
 
-已复制 **3,332** 个上游文件，其中 **1,936** 个代码文件；省略 **7** 个文件或子模块项。生成的来源说明和提交记录不计入这些数字。
+已复制 **3,833** 个上游文件，其中 **2,275** 个代码文件；省略 **8** 个文件或子模块项。生成的来源说明和提交记录不计入这些数字。
 
 代码文件按源码、脚本和 notebook 扩展名统计；上游文件总数包含原有 README、许可证、配置等。
 
@@ -19,16 +19,16 @@
 
 | 项目 | 状态 | 上游文件 | 代码文件 | 固定提交 / 原因 |
 |---|---|---:|---:|---|
-| [Object-Detection-Confidence-Bias](wacv2023-results/Object-Detection-Confidence-Bias.json) | 仅链接 | 0 | 0 | License at LICENSE.txt is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
+| [Object-Detection-Confidence-Bias](wacv2023-results/Object-Detection-Confidence-Bias.json) | 已导入 | 35 | 8 | `c1ee22dc916531ea00638928c2886c234687725c` |
 | [ConfMix](wacv2023-results/ConfMix.json) | 已导入 | 105 | 41 | `f4c0ef3c385f103597537e8b4d7624601732b2b3` |
-| [cropandweed-dataset](wacv2023-results/cropandweed-dataset.json) | 仅链接 | 0 | 0 | License at LICENCE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
+| [cropandweed-dataset](wacv2023-results/cropandweed-dataset.json) | 仅链接 | 0 | 0 | Pinned LICENCE forbids redistributing the dataset or modified versions; README confirms noncommercial dataset license. No separate applicable project software redistribution grant established. Retain source link only. |
 | [online-da](wacv2023-results/online-da.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [dla-afa](wacv2023-results/dla-afa.json) | 已导入 | 86 | 62 | `e8632057f57220e098cd8e943759498278c86710` |
 | [Self-Attentive-Pooling-for-Efficient-Deep-Learning](wacv2023-results/Self-Attentive-Pooling-for-Efficient-Deep-Learning.json) | 已导入 | 122 | 119 | `7287eaea09b50673b1c273da4f93dacbacef63cf` |
 | [MIX-KD](wacv2023-results/MIX-KD.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [BoxMask](wacv2023-results/BoxMask.json) | 已导入 | 464 | 400 | `9d54f2078f52a0ea88c1bbbbb8d1a4a408adf46c` |
 | [SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation](wacv2023-results/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
-| [DA-Detect](wacv2023-results/DA-Detect.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
+| [DA-Detect](wacv2023-results/DA-Detect.json) | 已导入 | 466 | 331 | `3f1f0ff094a5ddce5cc7addc48433b5dc271389e` |
 | [ISSA](wacv2023-results/ISSA.json) | 已导入 | 32 | 16 | `03da56acb775bea612014b97c156550c30af23ca` |
 | [global-local-self-distillation](wacv2023-results/global-local-self-distillation.json) | 已导入 | 199 | 41 | `7de2526ca965124d14d901f519a9b3324df21006` |
 | [FORMULA](wacv2023-results/FORMULA.json) | 已导入 | 33 | 22 | `374a92fc3669c6f1a4f28a0b3c2062309337e445` |
@@ -41,7 +41,7 @@
 | [LAB](wacv2023-results/LAB.json) | 已导入 | 9 | 3 | `dae06852c61f1560e3b3255e77d56eb3629ae528` |
 | [SSL-LLR](wacv2023-results/SSL-LLR.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [KnowWhatToLabel](wacv2023-results/KnowWhatToLabel.json) | 已导入 | 429 | 7 | `50d188c6edfce9a515e1a61b477d4d5fbe461e4a` |
-| [CASCADE](wacv2023-results/CASCADE.json) | 仅链接 | 0 | 0 | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
+| [CASCADE](wacv2023-results/CASCADE.json) | 仅链接 | 0 | 0 | Pinned research license section 3.1 prohibits distribution, sublicensing or other transfer of copies without separate permission. Retain source link only. |
 | [Automatic-Label-Error-Detection](wacv2023-results/Automatic-Label-Error-Detection.json) | 已导入 | 16 | 12 | `9f2278fc9b0cf7509e65de75119fa058af166234` |
 | [Cut-Paste-Consistency](wacv2023-results/Cut-Paste-Consistency.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [MFFN_COD](wacv2023-results/MFFN_COD.json) | 已导入 | 107 | 54 | `b689d9b72c24aa72eeecbe24b40a254717610ed6` |

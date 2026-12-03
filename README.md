@@ -6,9 +6,9 @@
 
 ## 当前状态（2026-12-03）
 
-已导入 **22** 个实际源码快照；**16** 个项目仅保留来源链接；**0** 个导入失败。
+已导入 **24** 个实际源码快照；**14** 个项目仅保留来源链接；**0** 个导入失败。
 
-仓库已保存 **3,332** 个上游文件，其中 **1,936** 个代码文件。实际源码保存状态见下表和导入报告。
+仓库已保存 **3,833** 个上游文件，其中 **2,275** 个代码文件。实际源码保存状态见下表和导入报告。
 
 - [完整导入报告](import-reports/wacv2023-import.md)
 - [项目清单与状态 CSV](projects.csv)
@@ -17,12 +17,12 @@
 
 ## 可直接查看的源码
 
+- [Object-Detection-Confidence-Bias/calibrate.py](Object-Detection-Confidence-Bias/calibrate.py)
 - [ConfMix/detect.py](ConfMix/detect.py)
 - [dla-afa/afa/__init__.py](dla-afa/afa/__init__.py)
 - [Self-Attentive-Pooling-for-Efficient-Deep-Learning/base/ann.py](Self-Attentive-Pooling-for-Efficient-Deep-Learning/base/ann.py)
 - [BoxMask/conversion_scripts/imagenet2coco_det.py](BoxMask/conversion_scripts/imagenet2coco_det.py)
-- [ISSA/load_config.py](ISSA/load_config.py)
-- [global-local-self-distillation/main_global_local_self_distillation.py](global-local-self-distillation/main_global_local_self_distillation.py)
+- [DA-Detect/setup.py](DA-Detect/setup.py)
 
 ## 保存方式
 

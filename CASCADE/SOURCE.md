@@ -6,11 +6,11 @@
 - 核查日期：2026-12-03
 - 论文编号：W23-0428
 - 研究方向：叶面斑块
-- 许可：unverified
+- 许可：UT Austin Research License (redistribution restricted)
 
 ## 许可说明
 
-License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.
+Pinned research license section 3.1 prohibits distribution, sublicensing or other transfer of copies without separate permission. Retain source link only.
 
 核查依据：
 
