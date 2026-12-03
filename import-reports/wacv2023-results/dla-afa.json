@@ -1,0 +1,540 @@
+{
+  "folder": "dla-afa",
+  "repo": "SysCV/dla-afa",
+  "resolved_repo": "SysCV/dla-afa",
+  "status": "imported",
+  "upstream_commit": "e8632057f57220e098cd8e943759498278c86710",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "84ac9f25dd821d6e9ea46d5b00b8c37461e4c82af68f86046ff16b9f4f3121a9",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 86,
+  "code_file_count": 62,
+  "source_bytes": 4987799,
+  "example_file": "afa/__init__.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha": "24a6bae156b5b43d46cb064fdfe800bf17a4e689",
+      "mode": "100644",
+      "bytes": 1089
+    },
+    {
+      "path": ".gitignore",
+      "sha": "b336ce314514631e863ee636c81d165f01ea0a35",
+      "mode": "100644",
+      "bytes": 1420
+    },
+    {
+      "path": ".pylintrc",
+      "sha": "56fc1a86cc0d9a11e25cc60ec2b00c1685b0330c",
+      "mode": "100644",
+      "bytes": 10528
+    },
+    {
+      "path": ".vscode/README.md",
+      "sha": "aed5e808a1ec6f09c27c8f875dd9fcc504b7e972",
+      "mode": "100644",
+      "bytes": 254
+    },
+    {
+      "path": ".vscode/extensions.json",
+      "sha": "a5f3e05e4d4f863a7160d30469a95949029f9514",
+      "mode": "100644",
+      "bytes": 792
+    },
+    {
+      "path": ".vscode/settings.json",
+      "sha": "fcba1b283a1c4e298a497ff333cb700b89b38a2c",
+      "mode": "100644",
+      "bytes": 1369
+    },
+    {
+      "path": "LICENSE",
+      "sha": "295ff250e7e51367b8caf9195f622fd63ce31e9d",
+      "mode": "100644",
+      "bytes": 10759
+    },
+    {
+      "path": "README.md",
+      "sha": "4f8abe54a6819ff09130de0ddae683036b4ff83a",
+      "mode": "100644",
+      "bytes": 6679
+    },
+    {
+      "path": "afa/__init__.py",
+      "sha": "4c09793f238d5c6e95b0737bc5bcefc048a23e7f",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "afa/config.py",
+      "sha": "aff697325e52bbe795c2dd9ae9f808a9a58da4d4",
+      "mode": "100644",
+      "bytes": 182
+    },
+    {
+      "path": "afa/data/__init__.py",
+      "sha": "b6d492a821ae9b724f43c6f3874b5a61e992420b",
+      "mode": "100644",
+      "bytes": 89
+    },
+    {
+      "path": "afa/data/build.py",
+      "sha": "351182c17d1207d792be7661523a3c44858cd694",
+      "mode": "100644",
+      "bytes": 1362
+    },
+    {
+      "path": "afa/data/callbacks/__init__.py",
+      "sha": "5845e8a7190c389466447e131f2e135d194125ce",
+      "mode": "100644",
+      "bytes": 170
+    },
+    {
+      "path": "afa/data/callbacks/dumper.py",
+      "sha": "9a48dc7905106cdea1521e3b09d72f151f71455e",
+      "mode": "100644",
+      "bytes": 7828
+    },
+    {
+      "path": "afa/data/callbacks/evaluator.py",
+      "sha": "5d12a2698fe84cde776801c3bfcbfe70555584c6",
+      "mode": "100644",
+      "bytes": 11135
+    },
+    {
+      "path": "afa/data/datasets/__init__.py",
+      "sha": "23d391465ce5ff4613825fa558d6ae32efabab88",
+      "mode": "100644",
+      "bytes": 247
+    },
+    {
+      "path": "afa/data/datasets/base.py",
+      "sha": "19a0125cdc1cebaee428d6471e9aaa68228df250",
+      "mode": "100644",
+      "bytes": 10036
+    },
+    {
+      "path": "afa/data/datasets/base_edge.py",
+      "sha": "baa5ee324f2cd27f82824f1ced660c81f1f41380",
+      "mode": "100644",
+      "bytes": 2338
+    },
+    {
+      "path": "afa/data/datasets/bdd100k.py",
+      "sha": "25ed5620ac0e6c06d4a8123b47c5a75a3d021ef3",
+      "mode": "100644",
+      "bytes": 2832
+    },
+    {
+      "path": "afa/data/datasets/bsds500.py",
+      "sha": "ff2bc5bef3bc8e0e070ae6f8d15452ce13335462",
+      "mode": "100644",
+      "bytes": 3139
+    },
+    {
+      "path": "afa/data/datasets/build.py",
+      "sha": "90baa6e3a66b43b1973eae942c2dcd884dfd8c02",
+      "mode": "100644",
+      "bytes": 5630
+    },
+    {
+      "path": "afa/data/datasets/cityscapes.py",
+      "sha": "9b859e88f5ac19c2489c334987de10b68cbd364a",
+      "mode": "100644",
+      "bytes": 11365
+    },
+    {
+      "path": "afa/data/datasets/cityscapes_labels.py",
+      "sha": "08a3d19a13479bce295c1d3dd6289dbf1f048b73",
+      "mode": "100644",
+      "bytes": 8143
+    },
+    {
+      "path": "afa/data/datasets/custom.py",
+      "sha": "9bc41494747bdfa22e199daebf0516afa8bb4ac1",
+      "mode": "100644",
+      "bytes": 428
+    },
+    {
+      "path": "afa/data/datasets/mapillary.py",
+      "sha": "596be8b03891381481567fb6b2cee6986ca373a0",
+      "mode": "100644",
+      "bytes": 4396
+    },
+    {
+      "path": "afa/data/datasets/nyud.py",
+      "sha": "40a7aede1aa739926e50673f7088dafbb2a83dfc",
+      "mode": "100644",
+      "bytes": 1931
+    },
+    {
+      "path": "afa/data/module.py",
+      "sha": "d5aba60bd4ada5a7b2cf937698fa87ee995e73e2",
+      "mode": "100644",
+      "bytes": 3762
+    },
+    {
+      "path": "afa/data/sampler.py",
+      "sha": "e702a8f620082504c5f251b9875b61d237324f10",
+      "mode": "100644",
+      "bytes": 7751
+    },
+    {
+      "path": "afa/data/transforms/__init__.py",
+      "sha": "bed3fdecb2b63dbf6eb54ca66c365e787a561b0c",
+      "mode": "100644",
+      "bytes": 414
+    },
+    {
+      "path": "afa/data/transforms/joint_transforms.py",
+      "sha": "1a80dcc495bf44323de255043a0e92439ce36b80",
+      "mode": "100644",
+      "bytes": 11061
+    },
+    {
+      "path": "afa/data/transforms/transforms.py",
+      "sha": "3fb245a1dcbc939679dc379ed7fecf1db2661c59",
+      "mode": "100644",
+      "bytes": 9239
+    },
+    {
+      "path": "afa/data/uniform.py",
+      "sha": "9d3633ee375c4f0a21a3440b82063a1c23498744",
+      "mode": "100644",
+      "bytes": 11532
+    },
+    {
+      "path": "afa/model/__init__.py",
+      "sha": "913ba46f5032168876296340ede444f33167ef40",
+      "mode": "100644",
+      "bytes": 100
+    },
+    {
+      "path": "afa/model/afa_dla_ocr_seg_ssr.py",
+      "sha": "42f77a639fcfd8b873ef01625b1639e52732e17a",
+      "mode": "100644",
+      "bytes": 7684
+    },
+    {
+      "path": "afa/model/afa_dla_seg.py",
+      "sha": "0a97d543ac13232b223a4d6e73397d982c7377b8",
+      "mode": "100644",
+      "bytes": 3980
+    },
+    {
+      "path": "afa/model/afa_dla_seg_hma.py",
+      "sha": "61d1ad7348904e31efc7f7707abd4aa9f026451b",
+      "mode": "100644",
+      "bytes": 6216
+    },
+    {
+      "path": "afa/model/afa_dla_seg_ssr.py",
+      "sha": "4c592ae20b07f893574458a2e569dc7a2d880f8b",
+      "mode": "100644",
+      "bytes": 6224
+    },
+    {
+      "path": "afa/model/backbones/__init__.py",
+      "sha": "1abe6b9c9074c5353ab1a018f4df8a0276d56273",
+      "mode": "100644",
+      "bytes": 26
+    },
+    {
+      "path": "afa/model/backbones/dla.py",
+      "sha": "317ed57098b472d8ae22c5c9c9807b132938bb1f",
+      "mode": "100644",
+      "bytes": 16567
+    },
+    {
+      "path": "afa/model/build.py",
+      "sha": "9cde5f57718c8ae7ecf7a18d333a659ffc3603cb",
+      "mode": "100644",
+      "bytes": 1914
+    },
+    {
+      "path": "afa/model/dla_seg.py",
+      "sha": "b2063a39277c8e0000f163a7f70b25ffa95b0609",
+      "mode": "100644",
+      "bytes": 2664
+    },
+    {
+      "path": "afa/model/losses/__init__.py",
+      "sha": "40dc97c077c8c43e779c9fea0eb2c343ae3bc542",
+      "mode": "100644",
+      "bytes": 79
+    },
+    {
+      "path": "afa/model/losses/build.py",
+      "sha": "b04dfdd33d6699ca7c3ee0dc281326470219c2ce",
+      "mode": "100644",
+      "bytes": 566
+    },
+    {
+      "path": "afa/model/losses/cross_entropy.py",
+      "sha": "9dec880a0fc28bb1ed634f54a90360e1c9964203",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "afa/model/losses/rmi/__init__.py",
+      "sha": "1b031b9780d370ec97917ac28bf6a112e67f3d2f",
+      "mode": "100644",
+      "bytes": 69
+    },
+    {
+      "path": "afa/model/losses/rmi/rmi.py",
+      "sha": "6408e6a72de0ce6fa30bf52dee173514f7395e64",
+      "mode": "100644",
+      "bytes": 10012
+    },
+    {
+      "path": "afa/model/losses/rmi/rmi_utils.py",
+      "sha": "e7c9e4e3ecdb6f8dc076ed4ad12eebbc42930a6c",
+      "mode": "100644",
+      "bytes": 1570
+    },
+    {
+      "path": "afa/model/module.py",
+      "sha": "41d82c5fdb04b199fa9fa1b3e5b2b342dc6b4654",
+      "mode": "100644",
+      "bytes": 9478
+    },
+    {
+      "path": "afa/model/necks/__init__.py",
+      "sha": "0c90b83837c80ee0111e07ebf54700da9ad27cbe",
+      "mode": "100644",
+      "bytes": 162
+    },
+    {
+      "path": "afa/model/necks/afa_dla_up.py",
+      "sha": "3502e651483e1b5db9e6c520403d300c29f351ed",
+      "mode": "100644",
+      "bytes": 8061
+    },
+    {
+      "path": "afa/model/necks/dla_up.py",
+      "sha": "9ddcced38e30b752236c5667a0a1878636cacb19",
+      "mode": "100644",
+      "bytes": 3858
+    },
+    {
+      "path": "afa/model/necks/ocr.py",
+      "sha": "e9e211d99bb69ea22cd989e264868254ae6ec253",
+      "mode": "100644",
+      "bytes": 2501
+    },
+    {
+      "path": "afa/model/optimize/__init__.py",
+      "sha": "24a4c07ba6fb6ca62ecac6cab939807d6c49efcf",
+      "mode": "100644",
+      "bytes": 153
+    },
+    {
+      "path": "afa/model/optimize/optimizer.py",
+      "sha": "97fb6ea8b9c9b605af58ad2496a0fd02fac3a78b",
+      "mode": "100644",
+      "bytes": 754
+    },
+    {
+      "path": "afa/model/optimize/scheduler.py",
+      "sha": "39290ab0f77b438d47b450a3e2a6372f6f5f4273",
+      "mode": "100644",
+      "bytes": 1783
+    },
+    {
+      "path": "afa/model/utils/__init__.py",
+      "sha": "624877d45ab9fc6e3c80feaeed64c01eb347fd18",
+      "mode": "100644",
+      "bytes": 25
+    },
+    {
+      "path": "afa/model/utils/attn_utils.py",
+      "sha": "42211661e0b79151656cbfcc2a7399ce3c568543",
+      "mode": "100644",
+      "bytes": 4662
+    },
+    {
+      "path": "afa/model/utils/dla_utils.py",
+      "sha": "06151e3ba906ebabd6473df6936606b2e7ccb6b8",
+      "mode": "100644",
+      "bytes": 2636
+    },
+    {
+      "path": "afa/model/utils/mynn.py",
+      "sha": "e6935fb15143b0fe95d21fcad073a95cb6892633",
+      "mode": "100644",
+      "bytes": 1164
+    },
+    {
+      "path": "afa/model/utils/ocr_utils.py",
+      "sha": "66854e8ded6fa698c80bd0fae7099ce0549651c1",
+      "mode": "100644",
+      "bytes": 6749
+    },
+    {
+      "path": "afa/model/utils/ops.py",
+      "sha": "aa68cda6cfcde3e5e7d3efd4dc0095c69970b4c7",
+      "mode": "100644",
+      "bytes": 1301
+    },
+    {
+      "path": "afa/model/utils/seg_fix.py",
+      "sha": "6f900ad8ddeef0b29c995e9abddc665893201f63",
+      "mode": "100644",
+      "bytes": 2649
+    },
+    {
+      "path": "afa/model/utils/trnval_utils.py",
+      "sha": "5568ecc7b26ebc0bac3a65af2796bfdc4e6a5ac8",
+      "mode": "100644",
+      "bytes": 3585
+    },
+    {
+      "path": "afa/trainer.py",
+      "sha": "07faedede5e78bbac94aa11d5969868698edccc2",
+      "mode": "100644",
+      "bytes": 2880
+    },
+    {
+      "path": "afa/utils/__init__.py",
+      "sha": "6e040ca58d90d681ec2a225de6ce90e8961b4805",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "afa/utils/logger.py",
+      "sha": "132f45311d5747354e733d779464620a4540a768",
+      "mode": "100644",
+      "bytes": 8464
+    },
+    {
+      "path": "afa/utils/misc.py",
+      "sha": "c65a17204483f59503759d8128df30f6800774c5",
+      "mode": "100644",
+      "bytes": 2366
+    },
+    {
+      "path": "afa/utils/opt.py",
+      "sha": "578fc9bc57e2ecaa19cb8f020b8b1f78c3ef3e6b",
+      "mode": "100644",
+      "bytes": 8843
+    },
+    {
+      "path": "afa/utils/structures.py",
+      "sha": "40d0d7e94f7bea8752fb358f52e19ee76b19c0c8",
+      "mode": "100644",
+      "bytes": 390
+    },
+    {
+      "path": "configs/bdd100k/afa_dla_up_ocr_ssr_dla169.yaml",
+      "sha": "e2990bf2b03335956e3b50780bb049bac32c643a",
+      "mode": "100644",
+      "bytes": 535
+    },
+    {
+      "path": "configs/bsds/afa_dla_up_dla34.yaml",
+      "sha": "002b23a94637356745a66495b2e700b1beca4d00",
+      "mode": "100644",
+      "bytes": 480
+    },
+    {
+      "path": "configs/bsds/afa_dla_up_dla34_pascal.yaml",
+      "sha": "a47988f9af89ebc5d98b28b5085305906c320296",
+      "mode": "100644",
+      "bytes": 513
+    },
+    {
+      "path": "configs/cityscapes/afa_dla_up_ocr_ssr_dla102x.yaml",
+      "sha": "0dd58f3369992fd1a7f363d2e85079e131c6a815",
+      "mode": "100644",
+      "bytes": 572
+    },
+    {
+      "path": "configs/cityscapes/afa_dla_up_ocr_ssr_dla102x_cv_3.yaml",
+      "sha": "1d5ce9df9b131b0f28005059ad0c7f7af50bcfd2",
+      "mode": "100644",
+      "bytes": 557
+    },
+    {
+      "path": "configs/nyud/afa_dla_up_dla34.yaml",
+      "sha": "80c34355752aec61d3b7ca26076e97b8111ef953",
+      "mode": "100644",
+      "bytes": 478
+    },
+    {
+      "path": "configs/nyud/afa_dla_up_dla34_hha.yaml",
+      "sha": "08c994565b8db07e0ed5eefd154de8e26de33d78",
+      "mode": "100644",
+      "bytes": 480
+    },
+    {
+      "path": "mypy.ini",
+      "sha": "ba50e377dfae0bd6f86aae92fd95ab8457b71353",
+      "mode": "100644",
+      "bytes": 812
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "2e9a6c347deca864579da7087c8abcfb24062a95",
+      "mode": "100644",
+      "bytes": 133
+    },
+    {
+      "path": "readme/GETTING_STARTED.md",
+      "sha": "3ca3f2258abaefb86994e6b46e8fd4b33a77a3f6",
+      "mode": "100644",
+      "bytes": 4547
+    },
+    {
+      "path": "readme/INSTALL.md",
+      "sha": "d71b5662f4b2752b20b712a7f085fea617bb02e9",
+      "mode": "100644",
+      "bytes": 1929
+    },
+    {
+      "path": "readme/PREPARE_DATASETS.md",
+      "sha": "9b720672a58f609a562c613f111931f708fd9934",
+      "mode": "100644",
+      "bytes": 5394
+    },
+    {
+      "path": "readme/src/Overview.png",
+      "sha": "a2ab46ffc0ba24a9dda334ba2f77ff59af375100",
+      "mode": "100644",
+      "bytes": 1526250
+    },
+    {
+      "path": "readme/src/bdd100k.png",
+      "sha": "fe23a41cc193a264513e2e4c8885852c0408d96a",
+      "mode": "100644",
+      "bytes": 1110615
+    },
+    {
+      "path": "readme/src/cityscapes.png",
+      "sha": "ec91637c73aaa0d27edb85983a5c3981e6175d35",
+      "mode": "100644",
+      "bytes": 2054850
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "ad54218ca9b35ad4278370d881dbdaa1ffad2518",
+      "mode": "100644",
+      "bytes": 421
+    },
+    {
+      "path": "scripts/lint.sh",
+      "sha": "0793f2df4543060a74086b314383cc253d2f5f36",
+      "mode": "100644",
+      "bytes": 154
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

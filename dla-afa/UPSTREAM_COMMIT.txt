@@ -1,0 +1,6 @@
+Original source: https://github.com/SysCV/dla-afa
+Resolved source: https://github.com/SysCV/dla-afa
+Imported upstream SHA: e8632057f57220e098cd8e943759498278c86710
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
