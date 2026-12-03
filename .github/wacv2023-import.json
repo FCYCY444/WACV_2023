@@ -21,10 +21,16 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "License at LICENSE.txt is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
       "source_entries": {
         "冠层图": "W23-0158\n\nThe Box Size Confidence Bias Harms Your Object Detector\n\n- 检测置信度校准实现。查看校准入口、尺寸条件和配置。 [作者仓库](https://github.com/Blueblue4/Object-Detection-Confidence-Bias)\n- 查看 [calibrate.py](https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/main/calibrate.py)、[create_plots.py](https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/main/create_plots.py)、[ensemble.py](https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/main/ensemble.py)。[MIT](https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/main/LICENSE.txt)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/Blueblue4/Object-Detection-Confidence-Bias/tree/c1ee22dc916531ea00638928c2886c234687725c",
+        "https://github.com/Blueblue4/Object-Detection-Confidence-Bias/blob/c1ee22dc916531ea00638928c2886c234687725c/LICENSE.txt"
+      ],
+      "pinned_commit": "c1ee22dc916531ea00638928c2886c234687725c",
+      "audit_status": "license_requires_manual_review"
     },
     {
       "repo": "giuliomattolin/ConfMix",
@@ -41,13 +47,24 @@
       "ref": "master",
       "resolved_repo": "giuliomattolin/ConfMix",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "92b370f0e0e1b91cf8baf5d0f78c56a9824c39f1"
+        }
+      ],
+      "license_label": "GPL-3.0",
+      "decision": "import",
+      "license_notes": "Verified ConfMix GPL-3.0 text; preserve license and copyright notices and comply with corresponding-source obligations. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0341\n\nConfMix: Unsupervised Domain Adaptation for Object Detection via Confidence-Based Mixing\n\n- 检测半监督训练实现。看区域混合、伪框不确定性和 UDA 入口。 [作者仓库](https://github.com/giuliomattolin/ConfMix)\n- 查看 [train.py](https://github.com/giuliomattolin/ConfMix/blob/master/train.py)、[uda_train.py](https://github.com/giuliomattolin/ConfMix/blob/master/uda_train.py)、[detect.py](https://github.com/giuliomattolin/ConfMix/blob/master/detect.py)。[GPL-3.0](https://github.com/giuliomattolin/ConfMix/blob/master/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/giuliomattolin/ConfMix/tree/f4c0ef3c385f103597537e8b4d7624601732b2b3",
+        "https://github.com/giuliomattolin/ConfMix/blob/f4c0ef3c385f103597537e8b4d7624601732b2b3/LICENSE"
+      ],
+      "pinned_commit": "f4c0ef3c385f103597537e8b4d7624601732b2b3",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "cropandweed/cropandweed-dataset",
@@ -68,11 +85,17 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "License at LICENCE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
       "source_entries": {
         "冠层图": "W23-0500\n\nThe CropAndWeed Dataset: A Multi-Modal Learning Approach for Efficient Crop and Weed Manipulation\n\n- 农业数据读取与标注工具。cnw 目录用来读取标签、生成数据与可视化。作为数据工具使用。 [作者仓库](https://github.com/cropandweed/cropandweed-dataset)\n- 查看 [cnw](https://github.com/cropandweed/cropandweed-dataset/tree/main/cnw)。许可证待核查。",
         "叶面斑块": "W23-0500\n\nThe CropAndWeed Dataset: A Multi-Modal Learning Approach for Efficient Crop and Weed Manipulation\n\n- 农业数据读取与标注工具。cnw 目录用来读取标签、生成数据与可视化。作为数据工具使用。 [作者仓库](https://github.com/cropandweed/cropandweed-dataset)\n- 查看 [cnw](https://github.com/cropandweed/cropandweed-dataset/tree/main/cnw)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/cropandweed/cropandweed-dataset/tree/e471c47971af431f4fb8d7463f6b4c9e2b3b35fa",
+        "https://github.com/cropandweed/cropandweed-dataset/blob/e471c47971af431f4fb8d7463f6b4c9e2b3b35fa/LICENCE"
+      ],
+      "pinned_commit": "e471c47971af431f4fb8d7463f6b4c9e2b3b35fa",
+      "audit_status": "license_requires_manual_review"
     },
     {
       "repo": "Vibashan/online-da",
@@ -92,10 +115,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "冠层图": "W23-0550\n\nTowards Online Domain Adaptive Object Detection\n\n- 在线检测域适应实现。原链接跳转到 online-da。查看配置和记忆采样。 [作者仓库](https://github.com/Vibashan/online-da)\n- 查看 [setup.py](https://github.com/Vibashan/online-da/blob/main/setup.py)、[configs](https://github.com/Vibashan/online-da/tree/main/configs)、[detectron2](https://github.com/Vibashan/online-da/tree/main/detectron2)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/Vibashan/online-da/tree/ecc7584a8e3e96c9bc2af4bac18c40a2ce45bf01"
+      ],
+      "pinned_commit": "ecc7584a8e3e96c9bc2af4bac18c40a2ce45bf01",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "SysCV/dla-afa",
@@ -113,14 +141,25 @@
       "ref": "main",
       "resolved_repo": "SysCV/dla-afa",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "295ff250e7e51367b8caf9195f622fd63ce31e9d"
+        }
+      ],
+      "license_label": "Apache-2.0",
+      "decision": "import",
+      "license_notes": "Retain the original license, copyright and NOTICE files; preserve third-party license exceptions. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0587\n\nDense Prediction With Attentive Feature Aggregation\n\n- 稠密预测与边界实现。看 AFA 配置、边界复现和训练脚本。 [作者仓库](https://github.com/SysCV/dla-afa)\n- 查看 [configs](https://github.com/SysCV/dla-afa/tree/main/configs)、[scripts](https://github.com/SysCV/dla-afa/tree/main/scripts)。[Apache-2.0](https://github.com/SysCV/dla-afa/blob/main/LICENSE)。",
         "叶面斑块": "W23-0587\n\nDense Prediction With Attentive Feature Aggregation\n\n- 稠密预测与边界实现。看 AFA 配置、边界复现和训练脚本。 [作者仓库](https://github.com/SysCV/dla-afa)\n- 查看 [configs](https://github.com/SysCV/dla-afa/tree/main/configs)、[scripts](https://github.com/SysCV/dla-afa/tree/main/scripts)。[Apache-2.0](https://github.com/SysCV/dla-afa/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/SysCV/dla-afa/tree/e8632057f57220e098cd8e943759498278c86710",
+        "https://github.com/SysCV/dla-afa/blob/e8632057f57220e098cd8e943759498278c86710/LICENSE"
+      ],
+      "pinned_commit": "e8632057f57220e098cd8e943759498278c86710",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning",
@@ -138,14 +177,25 @@
       "ref": "main",
       "resolved_repo": "C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "5fdc72c3c1c765f385a752f85887f2f9fc4015d0"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0078\n\nSelf-Attentive Pooling for Efficient Deep Learning\n\n- 池化模块与检测适配。保留其当前仓库名，查看 MMDetection 脚本和通用池化实现。 [作者仓库](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning)\n- 查看 [mmdet_dist_train.sh](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/main/mmdet_dist_train.sh)、[mmdet_test.sh](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/main/mmdet_test.sh)、[mmdet_train.sh](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/main/mmdet_train.sh)。[MIT](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/main/LICENSE)。",
         "叶面斑块": "W23-0078\n\nSelf-Attentive Pooling for Efficient Deep Learning\n\n- 池化模块与检测适配。保留其当前仓库名，查看 MMDetection 脚本和通用池化实现。 [作者仓库](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning)\n- 查看 [mmdet_dist_train.sh](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/main/mmdet_dist_train.sh)、[mmdet_test.sh](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/main/mmdet_test.sh)、[mmdet_train.sh](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/main/mmdet_train.sh)。[MIT](https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/tree/7287eaea09b50673b1c273da4f93dacbacef63cf",
+        "https://github.com/C-Fun/Self-Attentive-Pooling-for-Efficient-Deep-Learning/blob/7287eaea09b50673b1c273da4f93dacbacef63cf/LICENSE"
+      ],
+      "pinned_commit": "7287eaea09b50673b1c273da4f93dacbacef63cf",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "hchoi71/MIX-KD",
@@ -166,11 +216,16 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "冠层图": "W23-0092\n\nUnderstanding the Role of Mixup in Knowledge Distillation: An Empirical Study\n\n- 蒸馏训练实现。查看教师学生训练入口和混合权重对应的损失。 [作者仓库](https://github.com/hchoi71/MIX-KD)\n- 查看 [train_student_MIXSTD.py](https://github.com/hchoi71/MIX-KD/blob/main/train_student_MIXSTD.py)、[distiller_zoo](https://github.com/hchoi71/MIX-KD/tree/main/distiller_zoo)、[models](https://github.com/hchoi71/MIX-KD/tree/main/models)。许可证待核查。",
         "叶面斑块": "W23-0092\n\nUnderstanding the Role of Mixup in Knowledge Distillation: An Empirical Study\n\n- 蒸馏训练实现。查看教师学生训练入口和混合权重对应的损失。 [作者仓库](https://github.com/hchoi71/MIX-KD)\n- 查看 [train_student_MIXSTD.py](https://github.com/hchoi71/MIX-KD/blob/main/train_student_MIXSTD.py)、[distiller_zoo](https://github.com/hchoi71/MIX-KD/tree/main/distiller_zoo)、[models](https://github.com/hchoi71/MIX-KD/tree/main/models)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/hchoi71/MIX-KD/tree/6e8c149bd5f405c33d1874eef793c7aed0588fd0"
+      ],
+      "pinned_commit": "6e8c149bd5f405c33d1874eef793c7aed0588fd0",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "khurramHashmi/BoxMask",
@@ -187,13 +242,24 @@
       "ref": "main",
       "resolved_repo": "khurramHashmi/BoxMask",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "license_label": "Apache-2.0",
+      "decision": "import",
+      "license_notes": "Retain the original license, copyright and NOTICE files; preserve third-party license exceptions. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0182\n\nBoxMask: Revisiting Bounding Box Supervision for Video Object Detection\n\n- 视频检测训练实现。查看框监督分割分支配置和训练入口。 [作者仓库](https://github.com/khurramHashmi/BoxMask)\n- 查看 [configs](https://github.com/khurramHashmi/BoxMask/tree/main/configs)、[conversion_scripts](https://github.com/khurramHashmi/BoxMask/tree/main/conversion_scripts)、[tools](https://github.com/khurramHashmi/BoxMask/tree/main/tools)。[Apache-2.0](https://github.com/khurramHashmi/BoxMask/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/khurramHashmi/BoxMask/tree/9d54f2078f52a0ea88c1bbbbb8d1a4a408adf46c",
+        "https://github.com/khurramHashmi/BoxMask/blob/9d54f2078f52a0ea88c1bbbbb8d1a4a408adf46c/LICENSE"
+      ],
+      "pinned_commit": "9d54f2078f52a0ea88c1bbbbb8d1a4a408adf46c",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation",
@@ -214,11 +280,16 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "冠层图": "W23-0262\n\nSALAD: Source-Free Active Label-Agnostic Domain Adaptation for Classification, Segmentation and Detection\n\n- 主动域适应实现。查看选样脚本、分割评估入口和权重迁移。 [作者仓库](https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation)\n- 查看 [train.py](https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation/blob/main/train.py)、[al_sampler.py](https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation/blob/main/al_sampler.py)、[eval_segmentation.py](https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation/blob/main/eval_segmentation.py)。许可证待核查。",
         "叶面斑块": "W23-0262\n\nSALAD: Source-Free Active Label-Agnostic Domain Adaptation for Classification, Segmentation and Detection\n\n- 主动域适应实现。查看选样脚本、分割评估入口和权重迁移。 [作者仓库](https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation)\n- 查看 [train.py](https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation/blob/main/train.py)、[al_sampler.py](https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation/blob/main/al_sampler.py)、[eval_segmentation.py](https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation/blob/main/eval_segmentation.py)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/divyakraman/SALAD_SourcefreeActiveLabelAgnosticDomainAdaptation/tree/65f9898d53090abd3bdd05cab950392b715f8077"
+      ],
+      "pinned_commit": "65f9898d53090abd3bdd05cab950392b715f8077",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "jinlong17/DA-Detect",
@@ -238,10 +309,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "冠层图": "W23-0296\n\nDomain Adaptive Object Detection for Autonomous Driving Under Foggy Weather\n\n- 检测域适应实现。查看训练配置中图像域、目标域和难样本安排。 [作者仓库](https://github.com/jinlong17/DA-Detect)\n- 查看 [setup.py](https://github.com/jinlong17/DA-Detect/blob/main/setup.py)、[configs](https://github.com/jinlong17/DA-Detect/tree/main/configs)、[tools](https://github.com/jinlong17/DA-Detect/tree/main/tools)。[MIT](https://github.com/jinlong17/DA-Detect/blob/main/LICENSE_maskrcnn_benchmark)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/jinlong17/DA-Detect/tree/3f1f0ff094a5ddce5cc7addc48433b5dc271389e"
+      ],
+      "pinned_commit": "3f1f0ff094a5ddce5cc7addc48433b5dc271389e",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "boschresearch/ISSA",
@@ -259,14 +335,25 @@
       "ref": "main",
       "resolved_repo": "boschresearch/ISSA",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "ada1a8176b23b97e70d89300c3f06c3c471bec2c"
+        }
+      ],
+      "license_label": "AGPL-3.0",
+      "decision": "import",
+      "license_notes": "Verified ISSA AGPL-3.0 text; preserve license and copyright notices and comply with source distribution and network-use obligations. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0299\n\nIntra-Source Style Augmentation for Improved Domain Generalization\n\n- 风格增强实现。查看掩蔽噪声编码器训练与配置。 [作者仓库](https://github.com/boschresearch/ISSA)\n- 查看 [train_encoder.py](https://github.com/boschresearch/ISSA/blob/main/train_encoder.py)、[load_config.py](https://github.com/boschresearch/ISSA/blob/main/load_config.py)、[configs](https://github.com/boschresearch/ISSA/tree/main/configs)。[仓库许可文件](https://github.com/boschresearch/ISSA/blob/main/LICENSE)。",
         "叶面斑块": "W23-0299\n\nIntra-Source Style Augmentation for Improved Domain Generalization\n\n- 风格增强实现。查看掩蔽噪声编码器训练与配置。 [作者仓库](https://github.com/boschresearch/ISSA)\n- 查看 [train_encoder.py](https://github.com/boschresearch/ISSA/blob/main/train_encoder.py)、[load_config.py](https://github.com/boschresearch/ISSA/blob/main/load_config.py)、[configs](https://github.com/boschresearch/ISSA/tree/main/configs)。[仓库许可文件](https://github.com/boschresearch/ISSA/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/boschresearch/ISSA/tree/03da56acb775bea612014b97c156550c30af23ca",
+        "https://github.com/boschresearch/ISSA/blob/03da56acb775bea612014b97c156550c30af23ca/LICENSE"
+      ],
+      "pinned_commit": "03da56acb775bea612014b97c156550c30af23ca",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "tileb1/global-local-self-distillation",
@@ -284,14 +371,25 @@
       "ref": "main",
       "resolved_repo": "tileb1/global-local-self-distillation",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "29050b3cf49d8e782bc5cc8d867a2650152f2665"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0280\n\nGlobal-Local Self-Distillation for Visual Representation Learning\n\n- 自蒸馏预训练实现。查看整图和局部裁片对应的目标函数。 [作者仓库](https://github.com/tileb1/global-local-self-distillation)\n- 查看 [main_global_local_self_distillation.py](https://github.com/tileb1/global-local-self-distillation/blob/main/main_global_local_self_distillation.py)、[utils.py](https://github.com/tileb1/global-local-self-distillation/blob/main/utils.py)、[config](https://github.com/tileb1/global-local-self-distillation/tree/main/config)。[MIT](https://github.com/tileb1/global-local-self-distillation/blob/main/LICENSE)。",
         "叶面斑块": "W23-0280\n\nGlobal-Local Self-Distillation for Visual Representation Learning\n\n- 自蒸馏预训练实现。查看整图和局部裁片对应的目标函数。 [作者仓库](https://github.com/tileb1/global-local-self-distillation)\n- 查看 [main_global_local_self_distillation.py](https://github.com/tileb1/global-local-self-distillation/blob/main/main_global_local_self_distillation.py)、[utils.py](https://github.com/tileb1/global-local-self-distillation/blob/main/utils.py)、[config](https://github.com/tileb1/global-local-self-distillation/tree/main/config)。[MIT](https://github.com/tileb1/global-local-self-distillation/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/tileb1/global-local-self-distillation/tree/7de2526ca965124d14d901f519a9b3324df21006",
+        "https://github.com/tileb1/global-local-self-distillation/blob/7de2526ca965124d14d901f519a9b3324df21006/LICENSE"
+      ],
+      "pinned_commit": "7de2526ca965124d14d901f519a9b3324df21006",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "VDIGPKU/FORMULA",
@@ -308,13 +406,24 @@
       "ref": "main",
       "resolved_repo": "VDIGPKU/FORMULA",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "9464adc144d112ea56735e077c6ca6439a93336c"
+        }
+      ],
+      "license_label": "Apache-2.0",
+      "decision": "import",
+      "license_notes": "Retain the original license, copyright and NOTICE files; preserve third-party license exceptions. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0306\n\nForeground Guidance and Multi-Layer Feature Fusion for Unsupervised Object Discovery With Transformers\n\n- 候选区域发现实现。查看前景引导、多层权重和伪框生成。 [作者仓库](https://github.com/VDIGPKU/FORMULA)\n- 查看 [networks.py](https://github.com/VDIGPKU/FORMULA/blob/main/networks.py)、[run.sh](https://github.com/VDIGPKU/FORMULA/blob/main/run.sh)、[__init__.py](https://github.com/VDIGPKU/FORMULA/blob/main/__init__.py)。[Apache-2.0](https://github.com/VDIGPKU/FORMULA/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/VDIGPKU/FORMULA/tree/374a92fc3669c6f1a4f28a0b3c2062309337e445",
+        "https://github.com/VDIGPKU/FORMULA/blob/374a92fc3669c6f1a4f28a0b3c2062309337e445/LICENSE"
+      ],
+      "pinned_commit": "374a92fc3669c6f1a4f28a0b3c2062309337e445",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "apple-aiml-research/learning-compressible-subspaces",
@@ -332,14 +441,25 @@
       "ref": "master",
       "resolved_repo": "apple-aiml-research/learning-compressible-subspaces",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "b7048f7a4a9f24c30d128676193d326294b422db"
+        }
+      ],
+      "license_label": "Apple software license",
+      "decision": "import",
+      "license_notes": "Original license expressly permits source redistribution; preserve full original notice, conditions and disclaimer; do not imply Apple endorsement. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0383\n\nLCS: Learning Compressible Subspaces for Efficient, Adaptive, Real-Time Network Compression at Inference Time\n\n- 网络压缩实验实现。原链接跳转到 apple-aiml-research。查可压缩子空间、剪枝设置和训练档。 [作者仓库](https://github.com/apple-aiml-research/learning-compressible-subspaces)\n- 查看 [get_training_params.py](https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/master/get_training_params.py)、[model_logging.py](https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/master/model_logging.py)、[setup.sh](https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/master/setup.sh)。[仓库许可文件](https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/master/LICENSE)。",
         "叶面斑块": "W23-0383\n\nLCS: Learning Compressible Subspaces for Efficient, Adaptive, Real-Time Network Compression at Inference Time\n\n- 网络压缩实验实现。原链接跳转到 apple-aiml-research。查可压缩子空间、剪枝设置和训练档。 [作者仓库](https://github.com/apple-aiml-research/learning-compressible-subspaces)\n- 查看 [get_training_params.py](https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/master/get_training_params.py)、[model_logging.py](https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/master/model_logging.py)、[setup.sh](https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/master/setup.sh)。[仓库许可文件](https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/master/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/apple-aiml-research/learning-compressible-subspaces/tree/e6d3924368faccbdfd3d89c4a4735dba947275c9",
+        "https://github.com/apple-aiml-research/learning-compressible-subspaces/blob/e6d3924368faccbdfd3d89c4a4735dba947275c9/LICENSE"
+      ],
+      "pinned_commit": "e6d3924368faccbdfd3d89c4a4735dba947275c9",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "tobiasriedlinger/gradient-metrics-od",
@@ -359,10 +479,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "冠层图": "W23-0439\n\nGradient-Based Quantification of Epistemic Uncertainty for Deep Object Detectors\n\n- 检测不确定性实现。含 YOLOv3 等检测器与指标聚合目录。仓库说明没有模型权重。 [作者仓库](https://github.com/tobiasriedlinger/gradient-metrics-od)\n- 查看 [uncertainty_aggregation](https://github.com/tobiasriedlinger/gradient-metrics-od/tree/main/uncertainty_aggregation)、[yolov3-torch](https://github.com/tobiasriedlinger/gradient-metrics-od/tree/main/yolov3-torch)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/tobiasriedlinger/gradient-metrics-od/tree/71989a8c9651f5854712fa9f9009d9b655d2e3a2"
+      ],
+      "pinned_commit": "71989a8c9651f5854712fa9f9009d9b655d2e3a2",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "pavelsuma/raml",
@@ -382,10 +507,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "冠层图": "W23-0504\n\nLarge-to-Small Image Resolution Asymmetry in Deep Metric Learning\n\n- 跨分辨率蒸馏实现。查看训练入口和多分辨率教师、学生处理。 [作者仓库](https://github.com/pavelsuma/raml)\n- 查看 [modelhelpers.py](https://github.com/pavelsuma/raml/blob/master/modelhelpers.py)、[test.py](https://github.com/pavelsuma/raml/blob/master/test.py)、[train.py](https://github.com/pavelsuma/raml/blob/master/train.py)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/pavelsuma/raml/tree/ea0f00f8c41cd3802d0a4634252b210a6869da58"
+      ],
+      "pinned_commit": "ea0f00f8c41cd3802d0a4634252b210a6869da58",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "Yu-Zhewen/SVD-NAS",
@@ -406,11 +536,16 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "冠层图": "W23-0606\n\nSVD-NAS: Coupling Low-Rank Approximation and Neural Architecture Search\n\n- 卷积低秩结构搜索实现。查看搜索主程序和低秩蒸馏入口。 [作者仓库](https://github.com/Yu-Zhewen/SVD-NAS)\n- 查看 [distilled_data.py](https://github.com/Yu-Zhewen/SVD-NAS/blob/main/distilled_data.py)、[kd_low_rank.py](https://github.com/Yu-Zhewen/SVD-NAS/blob/main/kd_low_rank.py)、[svd_nas_main.py](https://github.com/Yu-Zhewen/SVD-NAS/blob/main/svd_nas_main.py)。许可证待核查。",
         "叶面斑块": "W23-0606\n\nSVD-NAS: Coupling Low-Rank Approximation and Neural Architecture Search\n\n- 卷积低秩结构搜索实现。查看搜索主程序和低秩蒸馏入口。 [作者仓库](https://github.com/Yu-Zhewen/SVD-NAS)\n- 查看 [distilled_data.py](https://github.com/Yu-Zhewen/SVD-NAS/blob/main/distilled_data.py)、[kd_low_rank.py](https://github.com/Yu-Zhewen/SVD-NAS/blob/main/kd_low_rank.py)、[svd_nas_main.py](https://github.com/Yu-Zhewen/SVD-NAS/blob/main/svd_nas_main.py)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/Yu-Zhewen/SVD-NAS/tree/15e2087ec7da900686d7ef35eaf1f8567bbf8f0c"
+      ],
+      "pinned_commit": "15e2087ec7da900686d7ef35eaf1f8567bbf8f0c",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "stegmuel/ScoreNet",
@@ -428,14 +563,25 @@
       "ref": "main",
       "resolved_repo": "stegmuel/ScoreNet",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "license_label": "Apache-2.0",
+      "decision": "import",
+      "license_notes": "Retain the original license, copyright and NOTICE files; preserve third-party license exceptions. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0499\n\nScoreNet: Learning Non-Uniform Attention and Augmentation for Transformer-Based Histopathological Image Classification\n\n- 区域推荐训练实现。查看 ScoreNet 入口和局部区域选择流程。 [作者仓库](https://github.com/stegmuel/ScoreNet)\n- 查看 [main_scorenet.py](https://github.com/stegmuel/ScoreNet/blob/main/main_scorenet.py)。[Apache-2.0](https://github.com/stegmuel/ScoreNet/blob/main/LICENSE)。",
         "叶面斑块": "W23-0499\n\nScoreNet: Learning Non-Uniform Attention and Augmentation for Transformer-Based Histopathological Image Classification\n\n- 区域推荐训练实现。查看 ScoreNet 入口和局部区域选择流程。 [作者仓库](https://github.com/stegmuel/ScoreNet)\n- 查看 [main_scorenet.py](https://github.com/stegmuel/ScoreNet/blob/main/main_scorenet.py)。[Apache-2.0](https://github.com/stegmuel/ScoreNet/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/stegmuel/ScoreNet/tree/625a23edd2783caaa0edb61d68945ac1bbfa3bd5",
+        "https://github.com/stegmuel/ScoreNet/blob/625a23edd2783caaa0edb61d68945ac1bbfa3bd5/LICENSE"
+      ],
+      "pinned_commit": "625a23edd2783caaa0edb61d68945ac1bbfa3bd5",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "hagiss/SDSSL",
@@ -453,14 +599,25 @@
       "ref": "master",
       "resolved_repo": "hagiss/SDSSL",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "cad43213602892aadc2290cca7afa74cc9f6af64"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0217\n\nSelf-Distilled Self-Supervised Representation Learning\n\n- 自蒸馏预训练实现。包含 BYOL、MoCo、SimCLR 训练入口。 [作者仓库](https://github.com/hagiss/SDSSL)\n- 查看 [pl_train_byol.py](https://github.com/hagiss/SDSSL/blob/master/pl_train_byol.py)、[pl_train_moco.py](https://github.com/hagiss/SDSSL/blob/master/pl_train_moco.py)、[pl_train_simclr.py](https://github.com/hagiss/SDSSL/blob/master/pl_train_simclr.py)。[MIT](https://github.com/hagiss/SDSSL/blob/master/LICENSE)。",
         "叶面斑块": "W23-0217\n\nSelf-Distilled Self-Supervised Representation Learning\n\n- 自蒸馏预训练实现。包含 BYOL、MoCo、SimCLR 训练入口。 [作者仓库](https://github.com/hagiss/SDSSL)\n- 查看 [pl_train_byol.py](https://github.com/hagiss/SDSSL/blob/master/pl_train_byol.py)、[pl_train_moco.py](https://github.com/hagiss/SDSSL/blob/master/pl_train_moco.py)、[pl_train_simclr.py](https://github.com/hagiss/SDSSL/blob/master/pl_train_simclr.py)。[MIT](https://github.com/hagiss/SDSSL/blob/master/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/hagiss/SDSSL/tree/bbd34fab1b898a381a11566b915fa1e16158842b",
+        "https://github.com/hagiss/SDSSL/blob/bbd34fab1b898a381a11566b915fa1e16158842b/LICENSE"
+      ],
+      "pinned_commit": "bbd34fab1b898a381a11566b915fa1e16158842b",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "sfalkena/LAB",
@@ -477,13 +634,24 @@
       "ref": "main",
       "resolved_repo": "sfalkena/LAB",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "license_label": "Apache-2.0",
+      "decision": "import",
+      "license_notes": "Retain the original license, copyright and NOTICE files; preserve third-party license exceptions. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "冠层图": "W23-0138\n\nLAB: Learnable Activation Binarizer for Binary Neural Networks\n\n- 二值模块与子模块依赖。根目录给安装脚本及绑定的实现子模块，单独下载 ZIP 时要补对应子模块内容。 [作者仓库](https://github.com/sfalkena/LAB)\n- 查看 [.gitmodules](https://github.com/sfalkena/LAB/blob/main/.gitmodules)、[install_requirements.sh](https://github.com/sfalkena/LAB/blob/main/install_requirements.sh)。[Apache-2.0](https://github.com/sfalkena/LAB/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/sfalkena/LAB/tree/dae06852c61f1560e3b3255e77d56eb3629ae528",
+        "https://github.com/sfalkena/LAB/blob/dae06852c61f1560e3b3255e77d56eb3629ae528/LICENSE"
+      ],
+      "pinned_commit": "dae06852c61f1560e3b3255e77d56eb3629ae528",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "sameerIISc/SSL-LLR",
@@ -504,11 +672,16 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "冠层图": "W23-0334\n\nSemi-Supervised Learning for Low-Light Image Restoration Through Quality Assisted Pseudo-Labeling\n\n- 低光恢复实现。查质量评估、伪标签筛选和增强入口。 [作者仓库](https://github.com/sameerIISc/SSL-LLR)\n- 查看 [io_functions.py](https://github.com/sameerIISc/SSL-LLR/blob/main/io_functions.py)、[main_code.py](https://github.com/sameerIISc/SSL-LLR/blob/main/main_code.py)、[Train](https://github.com/sameerIISc/SSL-LLR/tree/main/Train)。许可证待核查。",
         "叶面斑块": "W23-0334\n\nSemi-Supervised Learning for Low-Light Image Restoration Through Quality Assisted Pseudo-Labeling\n\n- 低光恢复实现。查质量评估、伪标签筛选和增强入口。 [作者仓库](https://github.com/sameerIISc/SSL-LLR)\n- 查看 [io_functions.py](https://github.com/sameerIISc/SSL-LLR/blob/main/io_functions.py)、[main_code.py](https://github.com/sameerIISc/SSL-LLR/blob/main/main_code.py)、[Train](https://github.com/sameerIISc/SSL-LLR/tree/main/Train)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/sameerIISc/SSL-LLR/tree/e3138171cb2e66c8c6eb0d8214583e3ecba38884"
+      ],
+      "pinned_commit": "e3138171cb2e66c8c6eb0d8214583e3ecba38884",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "Yussef93/KnowWhatToLabel",
@@ -525,13 +698,24 @@
       "ref": "main",
       "resolved_repo": "Yussef93/KnowWhatToLabel",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "f5f2660cf5ccaf9abfc556c80e042393fb79e521"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0104\n\nKnowing What To Label for Few Shot Microscopy Image Cell Segmentation\n\n- 主动选样分割实现。查看预处理和样本打分实现。 [作者仓库](https://github.com/Yussef93/KnowWhatToLabel)\n- 查看 [preprocessing.py](https://github.com/Yussef93/KnowWhatToLabel/blob/main/preprocessing.py)、[WorkSpace.py](https://github.com/Yussef93/KnowWhatToLabel/blob/main/WorkSpace.py)、[Code](https://github.com/Yussef93/KnowWhatToLabel/tree/main/Code)。[MIT](https://github.com/Yussef93/KnowWhatToLabel/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/Yussef93/KnowWhatToLabel/tree/50d188c6edfce9a515e1a61b477d4d5fbe461e4a",
+        "https://github.com/Yussef93/KnowWhatToLabel/blob/50d188c6edfce9a515e1a61b477d4d5fbe461e4a/LICENSE"
+      ],
+      "pinned_commit": "50d188c6edfce9a515e1a61b477d4d5fbe461e4a",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "SLDGroup/CASCADE",
@@ -551,10 +735,16 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
       "source_entries": {
         "叶面斑块": "W23-0428\n\nMedical Image Segmentation via Cascaded Attention Decoding\n\n- 医学分割解码实现。查看 lib 中解码组件与不同数据集的验证入口。 [作者仓库](https://github.com/SLDGroup/CASCADE)\n- 查看 [test_ACDC.py](https://github.com/SLDGroup/CASCADE/blob/main/test_ACDC.py)、[test_polyp.py](https://github.com/SLDGroup/CASCADE/blob/main/test_polyp.py)、[test_synapse.py](https://github.com/SLDGroup/CASCADE/blob/main/test_synapse.py)。[仓库许可文件](https://github.com/SLDGroup/CASCADE/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/SLDGroup/CASCADE/tree/d3f050ad6337ef1d8213367eefb5e141bcf2ce75",
+        "https://github.com/SLDGroup/CASCADE/blob/d3f050ad6337ef1d8213367eefb5e141bcf2ce75/LICENSE"
+      ],
+      "pinned_commit": "d3f050ad6337ef1d8213367eefb5e141bcf2ce75",
+      "audit_status": "license_requires_manual_review"
     },
     {
       "repo": "mrcoee/Automatic-Label-Error-Detection",
@@ -571,13 +761,24 @@
       "ref": "master",
       "resolved_repo": "mrcoee/Automatic-Label-Error-Detection",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE.md",
+          "sha": "0b877673424205501ab63401bddd8ae7f3007d36"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0445\n\nAutomated Detection of Label Errors in Semantic Segmentation Datasets via Deep Learning and Uncertainty Quantification\n\n- 掩膜标注检查实现。查 src 中连通域置信度和标注差异比较。 [作者仓库](https://github.com/mrcoee/Automatic-Label-Error-Detection)\n- 查看 [src](https://github.com/mrcoee/Automatic-Label-Error-Detection/tree/master/src)。[MIT](https://github.com/mrcoee/Automatic-Label-Error-Detection/blob/master/LICENSE.md)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/mrcoee/Automatic-Label-Error-Detection/tree/9f2278fc9b0cf7509e65de75119fa058af166234",
+        "https://github.com/mrcoee/Automatic-Label-Error-Detection/blob/9f2278fc9b0cf7509e65de75119fa058af166234/LICENSE.md"
+      ],
+      "pinned_commit": "9f2278fc9b0cf7509e65de75119fa058af166234",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "BPYap/Cut-Paste-Consistency",
@@ -597,10 +798,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "叶面斑块": "W23-0596\n\nCut-Paste Consistency Learning for Semi-Supervised Lesion Segmentation\n\n- 半监督病灶分割实现。看训练入口与背景一致性损失。 [作者仓库](https://github.com/BPYap/Cut-Paste-Consistency)\n- 查看 [setup.py](https://github.com/BPYap/Cut-Paste-Consistency/blob/main/setup.py)、[main.py](https://github.com/BPYap/Cut-Paste-Consistency/blob/main/main.py)、[script](https://github.com/BPYap/Cut-Paste-Consistency/tree/main/script)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/BPYap/Cut-Paste-Consistency/tree/b5a1003b18b9c1033c4d70fb2c9fcabe791ebbc4"
+      ],
+      "pinned_commit": "b5a1003b18b9c1033c4d70fb2c9fcabe791ebbc4",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "dwardzheng/MFFN_COD",
@@ -617,13 +823,24 @@
       "ref": "main",
       "resolved_repo": "dwardzheng/MFFN_COD",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "13043522327ad0289c7aa0db347abe5c3f484515"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0627\n\nMFFN: Multi-View Feature Fusion Network for Camouflaged Object Detection\n\n- 伪装分割实现。查看多视图融合配置和推理入口。 [作者仓库](https://github.com/dwardzheng/MFFN_COD)\n- 查看 [test.py](https://github.com/dwardzheng/MFFN_COD/blob/main/test.py)、[test.sh](https://github.com/dwardzheng/MFFN_COD/blob/main/test.sh)、[main.py](https://github.com/dwardzheng/MFFN_COD/blob/main/main.py)。[MIT](https://github.com/dwardzheng/MFFN_COD/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/dwardzheng/MFFN_COD/tree/b689d9b72c24aa72eeecbe24b40a254717610ed6",
+        "https://github.com/dwardzheng/MFFN_COD/blob/b689d9b72c24aa72eeecbe24b40a254717610ed6/LICENSE"
+      ],
+      "pinned_commit": "b689d9b72c24aa72eeecbe24b40a254717610ed6",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "cbmi-group/SCTS",
@@ -640,13 +857,24 @@
       "ref": "main",
       "resolved_repo": "cbmi-group/SCTS",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "1217763cfdba34ae9da0d4fe2b3bcc4e04ede772"
+        }
+      ],
+      "license_label": "Apache-2.0",
+      "decision": "import",
+      "license_notes": "Retain the original license, copyright and NOTICE files; preserve third-party license exceptions. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0632\n\nSCTS: Instance Segmentation of Single Cells Using a Transformer-Based Semantic-Aware Model and Space-Filling Augmentation\n\n- 细胞实例分割实现。查看数据增强、边界分支和配置。 [作者仓库](https://github.com/cbmi-group/SCTS)\n- 查看 [configs](https://github.com/cbmi-group/SCTS/tree/main/configs)、[data_procee](https://github.com/cbmi-group/SCTS/tree/main/data_procee)、[tools](https://github.com/cbmi-group/SCTS/tree/main/tools)。[Apache-2.0](https://github.com/cbmi-group/SCTS/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/cbmi-group/SCTS/tree/174a276fceecc63be2a846dc926ecd9212ccedb2",
+        "https://github.com/cbmi-group/SCTS/blob/174a276fceecc63be2a846dc926ecd9212ccedb2/LICENSE"
+      ],
+      "pinned_commit": "174a276fceecc63be2a846dc926ecd9212ccedb2",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "sharat29ag/contextual_class",
@@ -666,10 +894,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "叶面斑块": "W23-0009\n\nReducing Annotation Effort by Identifying and Labeling Contextually Diverse Classes for Semantic Segmentation Under Domain Shift\n\n- 主动标注实现。查看基于语境的选类、选样脚本和度量。 [作者仓库](https://github.com/sharat29ag/contextual_class)\n- 查看 [anchor_based_annotation.py](https://github.com/sharat29ag/contextual_class/blob/main/anchor_based_annotation.py)、[create_anchors.py](https://github.com/sharat29ag/contextual_class/blob/main/create_anchors.py)、[metrics.py](https://github.com/sharat29ag/contextual_class/blob/main/metrics.py)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/sharat29ag/contextual_class/tree/a3b0080ba86d236f3c9635eb59f078ee546cf7d6"
+      ],
+      "pinned_commit": "a3b0080ba86d236f3c9635eb59f078ee546cf7d6",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "brdav/refign",
@@ -686,13 +919,24 @@
       "ref": "main",
       "resolved_repo": "brdav/refign",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "9af1eb0080e0579215fac471a66a71ff72524bca"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0053\n\nRefign: Align and Refine for Adaptation of Semantic Segmentation to Adverse Conditions\n\n- 分割域适应实现。优先读对齐、置信度细化和训练配置。 [作者仓库](https://github.com/brdav/refign)\n- 查看 [setup.py](https://github.com/brdav/refign/blob/main/setup.py)、[configs](https://github.com/brdav/refign/tree/main/configs)、[data_modules](https://github.com/brdav/refign/tree/main/data_modules)。[MIT](https://github.com/brdav/refign/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/brdav/refign/tree/4efc6a8db31a8624068612e85b21fd841ba8bfd0",
+        "https://github.com/brdav/refign/blob/4efc6a8db31a8624068612e85b21fd841ba8bfd0/LICENSE"
+      ],
+      "pinned_commit": "4efc6a8db31a8624068612e85b21fd841ba8bfd0",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "DdeGeus/PanopticFCN-IBS",
@@ -709,13 +953,24 @@
       "ref": "master",
       "resolved_repo": "DdeGeus/PanopticFCN-IBS",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "license_label": "Apache-2.0",
+      "decision": "import",
+      "license_notes": "Retain the original license, copyright and NOTICE files; preserve third-party license exceptions. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0105\n\nIntra-Batch Supervision for Panoptic Segmentation on High-Resolution Images\n\n- 全景分割实例。此仓库为 PanopticFCN 加 IBS 的公开实现，查裁片与批内训练。 [作者仓库](https://github.com/DdeGeus/PanopticFCN-IBS)\n- 查看 [train.py](https://github.com/DdeGeus/PanopticFCN-IBS/blob/master/train.py)、[configs](https://github.com/DdeGeus/PanopticFCN-IBS/tree/master/configs)。[Apache-2.0](https://github.com/DdeGeus/PanopticFCN-IBS/blob/master/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/DdeGeus/PanopticFCN-IBS/tree/5b5e14e6b692e28d5fb160f8deda8923fe187548",
+        "https://github.com/DdeGeus/PanopticFCN-IBS/blob/5b5e14e6b692e28d5fb160f8deda8923fe187548/LICENSE"
+      ],
+      "pinned_commit": "5b5e14e6b692e28d5fb160f8deda8923fe187548",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "amirhossein-kz/HiFormer",
@@ -732,13 +987,24 @@
       "ref": "main",
       "resolved_repo": "amirhossein-kz/HiFormer",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "a67ac887d08421481040c1a3e1c51a05fd08f6f6"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0185\n\nHiFormer: Hierarchical Multi-Scale Representations Using Transformers for Medical Image Segmentation\n\n- 分割实现。查看模型和融合配置，可先抽出 DLF。 [作者仓库](https://github.com/amirhossein-kz/HiFormer)\n- 查看 [test.py](https://github.com/amirhossein-kz/HiFormer/blob/main/test.py)、[train.py](https://github.com/amirhossein-kz/HiFormer/blob/main/train.py)、[trainer.py](https://github.com/amirhossein-kz/HiFormer/blob/main/trainer.py)。[MIT](https://github.com/amirhossein-kz/HiFormer/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/amirhossein-kz/HiFormer/tree/6726d2845bed3c7f7e28156d90bed510b34a6f9b",
+        "https://github.com/amirhossein-kz/HiFormer/blob/6726d2845bed3c7f7e28156d90bed510b34a6f9b/LICENSE"
+      ],
+      "pinned_commit": "6726d2845bed3c7f7e28156d90bed510b34a6f9b",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "subbareddy248/WSNET",
@@ -755,13 +1021,24 @@
       "ref": "main",
       "resolved_repo": "subbareddy248/WSNET",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "8f335d47d8a78d46ff7adf0d2948a7c73a86bc7c"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0385\n\nWSNet: Towards an Effective Method for Wound Image Segmentation\n\n- 分割基线与数据链接。查 Code 目录和 WOUNDSEG 说明。 [作者仓库](https://github.com/subbareddy248/WSNET)\n- 查看 [Code](https://github.com/subbareddy248/WSNET/tree/main/Code)。[MIT](https://github.com/subbareddy248/WSNET/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/subbareddy248/WSNET/tree/cd407a9b877125352f95954bab3b015a8c58477c",
+        "https://github.com/subbareddy248/WSNET/blob/cd407a9b877125352f95954bab3b015a8c58477c/LICENSE"
+      ],
+      "pinned_commit": "cd407a9b877125352f95954bab3b015a8c58477c",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "boschresearch/one-shot-synthesis",
@@ -778,13 +1055,24 @@
       "ref": "master",
       "resolved_repo": "boschresearch/one-shot-synthesis",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52"
+        }
+      ],
+      "license_label": "AGPL-3.0",
+      "decision": "import",
+      "license_notes": "Verified exact AGPL-3.0 text; preserve license and copyright notices and comply with source distribution and network-use obligations. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0509\n\nOne-Shot Synthesis of Images and Segmentation Masks\n\n- 图与掩膜生成实现。查看训练、测试和可控样本生成。 [作者仓库](https://github.com/boschresearch/one-shot-synthesis)\n- 查看 [test.py](https://github.com/boschresearch/one-shot-synthesis/blob/master/test.py)、[train.py](https://github.com/boschresearch/one-shot-synthesis/blob/master/train.py)、[config.py](https://github.com/boschresearch/one-shot-synthesis/blob/master/config.py)。[仓库许可文件](https://github.com/boschresearch/one-shot-synthesis/blob/master/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/boschresearch/one-shot-synthesis/tree/1f980de1909e27848fa48c54f16cd8d8e2fd3fac",
+        "https://github.com/boschresearch/one-shot-synthesis/blob/1f980de1909e27848fa48c54f16cd8d8e2fd3fac/LICENSE"
+      ],
+      "pinned_commit": "1f980de1909e27848fa48c54f16cd8d8e2fd3fac",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "Thanos-DB/FullyConvolutionalTransformer",
@@ -804,10 +1092,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "叶面斑块": "W23-0529\n\nThe Fully Convolutional Transformer for Medical Image Segmentation\n\n- 分割模型实现。作者分别公开 PyTorch 和 TensorFlow 实现。 [作者仓库](https://github.com/Thanos-DB/FullyConvolutionalTransformer)\n- 查看 [PyTorch](https://github.com/Thanos-DB/FullyConvolutionalTransformer/tree/main/PyTorch)、[TensorFlow](https://github.com/Thanos-DB/FullyConvolutionalTransformer/tree/main/TensorFlow)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/Thanos-DB/FullyConvolutionalTransformer/tree/3e174ee03e0d2fae1ef46c93ddfce8419380da6a"
+      ],
+      "pinned_commit": "3e174ee03e0d2fae1ef46c93ddfce8419380da6a",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "Mael-zys/CoaST",
@@ -827,10 +1120,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "叶面斑块": "W23-0612\n\nCooperative Self-Training for Multi-Target Adaptive Semantic Segmentation\n\n- 多目标域自训练实现。查风格化和跨域伪掩膜校正。 [作者仓库](https://github.com/Mael-zys/CoaST)\n- 查看 [parser_train.py](https://github.com/Mael-zys/CoaST/blob/main/parser_train.py)、[test.py](https://github.com/Mael-zys/CoaST/blob/main/test.py)、[train.py](https://github.com/Mael-zys/CoaST/blob/main/train.py)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/Mael-zys/CoaST/tree/4ff51a35862db5ceeb7870def55f45e25dea6332"
+      ],
+      "pinned_commit": "4ff51a35862db5ceeb7870def55f45e25dea6332",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "astra-vision/DenseMTL",
@@ -847,13 +1145,24 @@
       "ref": "main",
       "resolved_repo": "astra-vision/DenseMTL",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "f49a4e16e68b128803cc2dcea614603632b04eac"
+        }
+      ],
+      "license_label": "Apache-2.0",
+      "decision": "import",
+      "license_notes": "Retain the original license, copyright and NOTICE files; preserve third-party license exceptions. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0321\n\nCross-Task Attention Mechanism for Dense Multi-Task Learning\n\n- 多任务稠密预测实现。原链接跳转到 astra-vision。查跨任务注意模块和训练入口。 [作者仓库](https://github.com/astra-vision/DenseMTL)\n- 查看 [main.py](https://github.com/astra-vision/DenseMTL/blob/main/main.py)、[configs](https://github.com/astra-vision/DenseMTL/tree/main/configs)、[loss](https://github.com/astra-vision/DenseMTL/tree/main/loss)。[Apache-2.0](https://github.com/astra-vision/DenseMTL/blob/main/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/astra-vision/DenseMTL/tree/288425088f497fc9a5a22727bff1124ff857bd0f",
+        "https://github.com/astra-vision/DenseMTL/blob/288425088f497fc9a5a22727bff1124ff857bd0f/LICENSE"
+      ],
+      "pinned_commit": "288425088f497fc9a5a22727bff1124ff857bd0f",
+      "audit_status": "redistribution_grant_identified"
     },
     {
       "repo": "marco-rudolph/ast",
@@ -873,10 +1182,15 @@
       "license_checks": [],
       "license_label": "unverified",
       "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_notes": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
       "source_entries": {
         "叶面斑块": "W23-0446\n\nAsymmetric Student-Teacher Networks for Industrial Anomaly Detection\n\n- 异常分割实现。可核对教师和学生的不同结构与训练步骤。 [作者仓库](https://github.com/marco-rudolph/ast)\n- 查看 [model.py](https://github.com/marco-rudolph/ast/blob/main/model.py)、[train_student.py](https://github.com/marco-rudolph/ast/blob/main/train_student.py)、[train_teacher.py](https://github.com/marco-rudolph/ast/blob/main/train_teacher.py)。许可证待核查。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/marco-rudolph/ast/tree/8c243ad9adac68e874f87edc6618aa5ea2827228"
+      ],
+      "pinned_commit": "8c243ad9adac68e874f87edc6618aa5ea2827228",
+      "audit_status": "no_root_or_scoped_license"
     },
     {
       "repo": "gmum/proto-segmentation",
@@ -893,13 +1207,24 @@
       "ref": "master",
       "resolved_repo": "gmum/proto-segmentation",
       "scope_paths": [],
-      "license_checks": [],
-      "license_label": "unverified",
-      "decision": "link_only",
-      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "0959ed6ea02ebb7b8dc768f6b9c9585233b3cbe6"
+        }
+      ],
+      "license_label": "MIT",
+      "decision": "import",
+      "license_notes": "Retain original copyright and permission notice. This is a noncommercial research reference archive; all upstream licenses and third-party notices remain applicable.",
       "source_entries": {
         "叶面斑块": "W23-0451\n\nProtoSeg: Interpretable Semantic Segmentation With Prototypical Parts\n\n- 原型解释实现。查原型模型、分割适配和剪枝可视化。 [作者仓库](https://github.com/gmum/proto-segmentation)\n- 查看 [densenet_features.py](https://github.com/gmum/proto-segmentation/blob/master/densenet_features.py)、[model.py](https://github.com/gmum/proto-segmentation/blob/master/model.py)、[prune.py](https://github.com/gmum/proto-segmentation/blob/master/prune.py)。[MIT](https://github.com/gmum/proto-segmentation/blob/master/LICENSE)。"
-      }
+      },
+      "evidence_urls": [
+        "https://github.com/gmum/proto-segmentation/tree/395dc563a3d29f4649423e236fbc37e4438101c2",
+        "https://github.com/gmum/proto-segmentation/blob/395dc563a3d29f4649423e236fbc37e4438101c2/LICENSE"
+      ],
+      "pinned_commit": "395dc563a3d29f4649423e236fbc37e4438101c2",
+      "audit_status": "redistribution_grant_identified"
     }
   ]
 }
