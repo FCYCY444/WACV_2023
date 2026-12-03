@@ -1,0 +1,6 @@
+Original source: https://github.com/stegmuel/ScoreNet
+Resolved source: https://github.com/stegmuel/ScoreNet
+Imported upstream SHA: 625a23edd2783caaa0edb61d68945ac1bbfa3bd5
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

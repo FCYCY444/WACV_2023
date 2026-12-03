@@ -1,0 +1,156 @@
+{
+  "folder": "ScoreNet",
+  "repo": "stegmuel/ScoreNet",
+  "resolved_repo": "stegmuel/ScoreNet",
+  "status": "imported",
+  "upstream_commit": "625a23edd2783caaa0edb61d68945ac1bbfa3bd5",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "660c9c4a9281ea94738ab8b1304d0bd367fb4d77a5873eae53d503ffc84c6f26",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 22,
+  "code_file_count": 18,
+  "source_bytes": 127959,
+  "example_file": "main_scorenet.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "b6e47617de110dea7ca47e087ff1347cc2646eda",
+      "mode": "100644",
+      "bytes": 1799
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "9f1203904579a8be5291877ab6e428f3e1aeae29",
+      "mode": "100644",
+      "bytes": 2044
+    },
+    {
+      "path": "logs/log.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "main_scorenet.py",
+      "sha": "66a07576ff84bafa6f23cee5fce0483744df79e6",
+      "mode": "100644",
+      "bytes": 7217
+    },
+    {
+      "path": "source/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "source/datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "source/datasets/bach_base_dataset.py",
+      "sha": "b78f7ab00fda77c7a88a38ea3ad09d33b37279c4",
+      "mode": "100644",
+      "bytes": 5068
+    },
+    {
+      "path": "source/datasets/base_dataset.py",
+      "sha": "548a25280aefd489b0923b3f685a7c43f36c1012",
+      "mode": "100644",
+      "bytes": 2947
+    },
+    {
+      "path": "source/datasets/bracs_base_dataset.py",
+      "sha": "ada538509631f3edd30ca7f702165a1fc4963ad9",
+      "mode": "100644",
+      "bytes": 5259
+    },
+    {
+      "path": "source/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "source/models/scorenet.py",
+      "sha": "c2e99a1d03dcea65d767748195449f19dd8a6e85",
+      "mode": "100644",
+      "bytes": 4826
+    },
+    {
+      "path": "source/models/vision_transformers_peg.py",
+      "sha": "541423c20c77011260bad2cb622e76c257b3e89b",
+      "mode": "100644",
+      "bytes": 14429
+    },
+    {
+      "path": "source/patch_selection/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "source/patch_selection/perturbed_topk.py",
+      "sha": "8419c816c191c48a063faba9fd45d21551550a08",
+      "mode": "100644",
+      "bytes": 2618
+    },
+    {
+      "path": "source/trainers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "source/trainers/scorenet_trainer_fast.py",
+      "sha": "18b9a840bc2eac3d118043985d9b53064f60e7f3",
+      "mode": "100644",
+      "bytes": 21968
+    },
+    {
+      "path": "source/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "source/utils/constants.py",
+      "sha": "2c12d0ae2ba79047dcdbbe13abb4bf68c6342f08",
+      "mode": "100644",
+      "bytes": 922
+    },
+    {
+      "path": "source/utils/dino_utils.py",
+      "sha": "d0486b85e18c321946850dc86fb759bf48fcc421",
+      "mode": "100644",
+      "bytes": 27005
+    },
+    {
+      "path": "source/utils/positional_encoding.py",
+      "sha": "0303aa9bb0d35688aa983de1f62f819258368da9",
+      "mode": "100644",
+      "bytes": 2692
+    },
+    {
+      "path": "source/utils/utils.py",
+      "sha": "75dc622bf3ed672be64aba75c720f4eaef45e929",
+      "mode": "100644",
+      "bytes": 17808
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
