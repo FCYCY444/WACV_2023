@@ -1,0 +1,6 @@
+Original source: https://github.com/jinlong17/DA-Detect
+Resolved source: https://github.com/jinlong17/DA-Detect
+Imported upstream SHA: 3f1f0ff094a5ddce5cc7addc48433b5dc271389e
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

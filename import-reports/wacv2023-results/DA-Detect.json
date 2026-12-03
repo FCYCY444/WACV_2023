@@ -1,13 +1,2827 @@
 {
   "folder": "DA-Detect",
   "repo": "jinlong17/DA-Detect",
-  "status": "link_only",
   "resolved_repo": "jinlong17/DA-Detect",
+  "status": "imported",
+  "upstream_commit": "3f1f0ff094a5ddce5cc7addc48433b5dc271389e",
+  "ref": "main",
   "checked_on": "2026-12-03",
-  "license_label": "unverified",
-  "reason": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
-  "source_file_count": 0,
-  "code_file_count": 0,
-  "omitted": [],
+  "manifest_fingerprint": "ab90ade9287f6aef9a5d32b670dbdc13bf851c33eefdf9c586157e95c3d325de",
+  "scope_paths": [],
+  "license_label": "MIT (project README declaration; component notices retained)",
+  "source_file_count": 466,
+  "code_file_count": 331,
+  "source_bytes": 18623932,
+  "example_file": "setup.py",
+  "omitted": [
+    {
+      "path": "inference/kitti_cocostyle/bbox.json",
+      "sha": "1ecdf61487ecb0e223dbb3980e6d5172752fed20",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "7f598ba9f296609d85ce71aae18da70018e7ebad",
+      "mode": "100644",
+      "bytes": 340
+    },
+    {
+      "path": ".vscode/settings.json",
+      "sha": "7124dfa957e7383a189c92c6c0df91c837a4339f",
+      "mode": "100644",
+      "bytes": 114
+    },
+    {
+      "path": "ABSTRACTIONS.md",
+      "sha": "cdb3c428722418cdc2bb9af5018cefa454338e7d",
+      "mode": "100644",
+      "bytes": 2654
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "sha": "0f7ad8bfc173eac554f0b6ef7c684861e8014bbe",
+      "mode": "100644",
+      "bytes": 244
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "fc14cd3c73f6952be905f17e15a9a909a4561bb8",
+      "mode": "100644",
+      "bytes": 1641
+    },
+    {
+      "path": "INSTALL.md",
+      "sha": "c7dab73f2018be4046ff9cf53eb987c5f2b3599d",
+      "mode": "100644",
+      "bytes": 2255
+    },
+    {
+      "path": "LICENSE_maskrcnn_benchmark",
+      "sha": "8585e11b83ab25bea5fbe4b8230fbf909f8b296b",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "MODEL_ZOO.md",
+      "sha": "a88546734a5916c7b38ba763c6820d17c0b3da59",
+      "mode": "100644",
+      "bytes": 4221
+    },
+    {
+      "path": "README.md",
+      "sha": "b53d2cd0fe00e8ff23acdde1cb9acfff27369e7c",
+      "mode": "100644",
+      "bytes": 10382
+    },
+    {
+      "path": "TROUBLESHOOTING.md",
+      "sha": "63a8b598b96a643cbd11ed84bbc06dc747683d67",
+      "mode": "100644",
+      "bytes": 2938
+    },
+    {
+      "path": "WEIGHT",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "configs/caffe2/e2e_faster_rcnn_R_101_FPN_1x_caffe2.yaml",
+      "sha": "e129ac88557a88edefc6c06d77325d31832e7109",
+      "mode": "100644",
+      "bytes": 681
+    },
+    {
+      "path": "configs/caffe2/e2e_faster_rcnn_R_50_C4_1x_caffe2.yaml",
+      "sha": "393defe7ff12f8e07fe56d53431577241611ee9d",
+      "mode": "100644",
+      "bytes": 166
+    },
+    {
+      "path": "configs/caffe2/e2e_faster_rcnn_R_50_FPN_1x_caffe2.yaml",
+      "sha": "180d737a63d819f4623dda75668cc9b8f5fbb915",
+      "mode": "100644",
+      "bytes": 679
+    },
+    {
+      "path": "configs/caffe2/e2e_faster_rcnn_X_101_32x8d_FPN_1x_caffe2.yaml",
+      "sha": "166a2ea0e4a5eda8d1f882d4a70207e3bd3f94a0",
+      "mode": "100644",
+      "bytes": 765
+    },
+    {
+      "path": "configs/caffe2/e2e_keypoint_rcnn_R_50_FPN_1x_caffe2.yaml",
+      "sha": "06ae54d88eccf3f6da625e9f2e7ca36188308f08",
+      "mode": "100644",
+      "bytes": 1231
+    },
+    {
+      "path": "configs/caffe2/e2e_mask_rcnn_R_101_FPN_1x_caffe2.yaml",
+      "sha": "57da8e8cced6cea4eb955d95278dd59069afff9a",
+      "mode": "100644",
+      "bytes": 965
+    },
+    {
+      "path": "configs/caffe2/e2e_mask_rcnn_R_50_C4_1x_caffe2.yaml",
+      "sha": "d1d0572f8a1fcd1f32579ac3b7eefe364c802226",
+      "mode": "100644",
+      "bytes": 272
+    },
+    {
+      "path": "configs/caffe2/e2e_mask_rcnn_R_50_FPN_1x_caffe2.yaml",
+      "sha": "f0e675df577d27607727295c3c4f26c1296ef093",
+      "mode": "100644",
+      "bytes": 963
+    },
+    {
+      "path": "configs/caffe2/e2e_mask_rcnn_X-152-32x8d-FPN-IN5k_1.44x_caffe2.yaml",
+      "sha": "2f8cb1b9b6477a6add09859b8e3652054b1ae90f",
+      "mode": "100644",
+      "bytes": 1057
+    },
+    {
+      "path": "configs/caffe2/e2e_mask_rcnn_X_101_32x8d_FPN_1x_caffe2.yaml",
+      "sha": "c97b9407381543a8d5c906cb49c62048abba6699",
+      "mode": "100644",
+      "bytes": 1049
+    },
+    {
+      "path": "configs/cityscapes/README.md",
+      "sha": "b8595f79ce8d9a05e90cce13f2be3035dccb9fed",
+      "mode": "100644",
+      "bytes": 6171
+    },
+    {
+      "path": "configs/cityscapes/e2e_faster_rcnn_R_50_FPN_1x_cocostyle.yaml",
+      "sha": "1df9538774406ae0dc7b56544764b2a6e4f7d3f6",
+      "mode": "100755",
+      "bytes": 844
+    },
+    {
+      "path": "configs/cityscapes/e2e_mask_rcnn_R_50_FPN_1x_cocostyle.yaml",
+      "sha": "fcaccaa94d3f4a78e996140d1feb46489c37f6b3",
+      "mode": "100755",
+      "bytes": 1130
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_da_faster_rcnn_R_50_C4_cityscapes_to_foggy_cityscapes.yaml",
+      "sha": "593932ff22d8c9e0777fe3719423b4146c2b5a2b",
+      "mode": "100644",
+      "bytes": 1333
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_da_faster_rcnn_R_50_C4_cityscapes_to_kitti.yaml",
+      "sha": "78586b2c534a123b537db6bca489fae66a40bbc4",
+      "mode": "100644",
+      "bytes": 784
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_da_faster_rcnn_R_50_C4_kitti_to_cityscapes.yaml",
+      "sha": "0ced3574926026d6c2ff377f32fde7e7d093f0e4",
+      "mode": "100644",
+      "bytes": 782
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_da_faster_rcnn_R_50_C4_sim10k.yaml",
+      "sha": "76558139e5b09a2e4db5f7f4c2c7cfd37f344da3",
+      "mode": "100644",
+      "bytes": 784
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_faster_rcnn_R_50_C4_cityscapes_to_foggy_cityscapes.yml",
+      "sha": "a5f0c0b1acd5db1d7114a91e8be3c42798de13d4",
+      "mode": "100644",
+      "bytes": 897
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_triplet_da_faster_rcnn_R_50_C4_cityscapes_to_foggy_cityscapes.yaml",
+      "sha": "24bb227c00cffc2c72c45da32e5a25a95ab2bd59",
+      "mode": "100644",
+      "bytes": 2386
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_triplet_da_faster_rcnn_R_50_C4_cityscapes_to_kitti.yaml",
+      "sha": "175b1a11b5746f46c60b02984ce51afdff63606f",
+      "mode": "100644",
+      "bytes": 960
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_triplet_da_faster_rcnn_R_50_FPN_cityscapes_to_foggy_cityscapes.yaml",
+      "sha": "328cbbf0ec028748556d630f1d018467783b126b",
+      "mode": "100644",
+      "bytes": 2079
+    },
+    {
+      "path": "configs/da_faster_rcnn/e2e_triplet_da_faster_rcnn_R_50_FPN_cityscapes_to_kitti.yaml",
+      "sha": "5ab4c4e354d7ad1e7ddb0f8dd3b42029a088aa71",
+      "mode": "100644",
+      "bytes": 1707
+    },
+    {
+      "path": "configs/dcn/README.md",
+      "sha": "2c3a0784ee4e8e702781f62dc8c38dcf30a26de4",
+      "mode": "100644",
+      "bytes": 1090
+    },
+    {
+      "path": "configs/dcn/e2e_faster_rcnn_dconv_R_50_FPN_1x.yaml",
+      "sha": "25c037592f703d3fb4208cae1753559c43f9e1ec",
+      "mode": "100644",
+      "bytes": 1079
+    },
+    {
+      "path": "configs/dcn/e2e_faster_rcnn_mdconv_R_50_FPN_1x.yaml",
+      "sha": "6bc04212ccca8f2e932d35670e0f92a818782cb1",
+      "mode": "100644",
+      "bytes": 1078
+    },
+    {
+      "path": "configs/dcn/e2e_mask_rcnn_dconv_R_50_FPN_1x.yaml",
+      "sha": "5cffe5c57046c3168a0c76de7494ba5fe3b8aafb",
+      "mode": "100644",
+      "bytes": 1366
+    },
+    {
+      "path": "configs/dcn/e2e_mask_rcnn_mdconv_R_50_FPN_1x.yaml",
+      "sha": "9921adfa567a3d14b0b116bc58697c23c5402e1b",
+      "mode": "100644",
+      "bytes": 1364
+    },
+    {
+      "path": "configs/e2e_faster_rcnn_R_101_FPN_1x.yaml",
+      "sha": "45b07e06da3cca9a55856f567fbb3b2dd73df44b",
+      "mode": "100644",
+      "bytes": 799
+    },
+    {
+      "path": "configs/e2e_faster_rcnn_R_50_C4_1x.yaml",
+      "sha": "5cec224a0b78f431fd3268a8e397408a2ff0126d",
+      "mode": "100644",
+      "bytes": 373
+    },
+    {
+      "path": "configs/e2e_faster_rcnn_R_50_FPN_1x.yaml",
+      "sha": "267a12c13c7dcf479312ec2eb603abd5bee11f77",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "configs/e2e_faster_rcnn_X_101_32x8d_FPN_1x.yaml",
+      "sha": "9338c8767623648967ad18871e7cccd5289fac9a",
+      "mode": "100644",
+      "bytes": 914
+    },
+    {
+      "path": "configs/e2e_faster_rcnn_fbnet.yaml",
+      "sha": "bc0ba35fc6257315466eabd544e87ae1cf7aa629",
+      "mode": "100755",
+      "bytes": 1041
+    },
+    {
+      "path": "configs/e2e_faster_rcnn_fbnet_600.yaml",
+      "sha": "9d0381ef60c9d673674c6507055f1c2860e20d80",
+      "mode": "100755",
+      "bytes": 1044
+    },
+    {
+      "path": "configs/e2e_faster_rcnn_fbnet_chamv1a_600.yaml",
+      "sha": "91e282778b241140ff862f500873a6e45a1eb275",
+      "mode": "100755",
+      "bytes": 1047
+    },
+    {
+      "path": "configs/e2e_keypoint_rcnn_R_50_FPN_1x.yaml",
+      "sha": "fb0dc3385c66211f8ffa40afed43c97dcd530dfc",
+      "mode": "100644",
+      "bytes": 1200
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_R_101_FPN_1x.yaml",
+      "sha": "c2da8f3775e6700792dd4305fe48ac60d39746c7",
+      "mode": "100644",
+      "bytes": 1085
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_R_50_C4_1x.yaml",
+      "sha": "bfcd25866f8bc062acb5fe26e2df0209e4172e39",
+      "mode": "100644",
+      "bytes": 481
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_R_50_FPN_1x.yaml",
+      "sha": "176e66069ec9482b88f615178dc71f48e4674be6",
+      "mode": "100644",
+      "bytes": 1083
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_R_50_FPN_1x_periodically_testing.yaml",
+      "sha": "03ddc5058401edf22a893d3b39c7a1e10d001777",
+      "mode": "100644",
+      "bytes": 1123
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_X_101_32x8d_FPN_1x.yaml",
+      "sha": "4204419be1f548b8003ea06abf5690fcfc52badc",
+      "mode": "100644",
+      "bytes": 1200
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_fbnet.yaml",
+      "sha": "308bdad728d4199908e64801635fb37309981171",
+      "mode": "100755",
+      "bytes": 1271
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_fbnet_600.yaml",
+      "sha": "8ec0c2f8a1c35cfae8eb7fe1dd5a99da50bfbeee",
+      "mode": "100755",
+      "bytes": 1274
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_fbnet_xirb16d_dsmask.yaml",
+      "sha": "18c9297113d865d0eb5e8493a6c2aea76d5f6ed2",
+      "mode": "100755",
+      "bytes": 1279
+    },
+    {
+      "path": "configs/e2e_mask_rcnn_fbnet_xirb16d_dsmask_600.yaml",
+      "sha": "5bf0308506969f337e767175788ef6e7d88ab593",
+      "mode": "100755",
+      "bytes": 1281
+    },
+    {
+      "path": "configs/gn_baselines/README.md",
+      "sha": "2d799d76ceac8367c6deb8bd456685b965a7c4bf",
+      "mode": "100644",
+      "bytes": 804
+    },
+    {
+      "path": "configs/gn_baselines/e2e_faster_rcnn_R_50_FPN_1x_gn.yaml",
+      "sha": "e8f3ca7f55b4fe8ee2515eb74afe3edc1408bae8",
+      "mode": "100644",
+      "bytes": 1193
+    },
+    {
+      "path": "configs/gn_baselines/e2e_faster_rcnn_R_50_FPN_Xconv1fc_1x_gn.yaml",
+      "sha": "d25b434303288224f54148b7d231fb71928a22cb",
+      "mode": "100644",
+      "bytes": 1244
+    },
+    {
+      "path": "configs/gn_baselines/e2e_mask_rcnn_R_50_FPN_1x_gn.yaml",
+      "sha": "e59c8b9a48db8674c44a884e46943d08570ac1d6",
+      "mode": "100644",
+      "bytes": 1556
+    },
+    {
+      "path": "configs/gn_baselines/e2e_mask_rcnn_R_50_FPN_Xconv1fc_1x_gn.yaml",
+      "sha": "f3bba2f580f2b5287f6933f636cda8fdeb0f3b54",
+      "mode": "100644",
+      "bytes": 1608
+    },
+    {
+      "path": "configs/gn_baselines/scratch_e2e_faster_rcnn_R_50_FPN_3x_gn.yaml",
+      "sha": "a13049f5826ae89168906b618de4507abfb7215b",
+      "mode": "100644",
+      "bytes": 1225
+    },
+    {
+      "path": "configs/gn_baselines/scratch_e2e_faster_rcnn_R_50_FPN_Xconv1fc_3x_gn.yaml",
+      "sha": "d04feddf57f9bd8e1e4a25d02a11983c1612f258",
+      "mode": "100644",
+      "bytes": 1277
+    },
+    {
+      "path": "configs/gn_baselines/scratch_e2e_mask_rcnn_R_50_FPN_3x_gn.yaml",
+      "sha": "c8eae5e0daf07a4abfb365612876e5041194eb2e",
+      "mode": "100644",
+      "bytes": 1590
+    },
+    {
+      "path": "configs/gn_baselines/scratch_e2e_mask_rcnn_R_50_FPN_Xconv1fc_3x_gn.yaml",
+      "sha": "db8233790ec681bb55a1a6186fdd4793c012944d",
+      "mode": "100644",
+      "bytes": 1641
+    },
+    {
+      "path": "configs/pascal_voc/e2e_faster_rcnn_R_50_C4_1x_1_gpu_voc.yaml",
+      "sha": "77dea5b45e9f7ac7516acff3f8820018565c5399",
+      "mode": "100644",
+      "bytes": 442
+    },
+    {
+      "path": "configs/pascal_voc/e2e_faster_rcnn_R_50_C4_1x_4_gpu_voc.yaml",
+      "sha": "a8fb663a43cf48d0e041b26fd87bb4d270a8a1a4",
+      "mode": "100644",
+      "bytes": 442
+    },
+    {
+      "path": "configs/pascal_voc/e2e_mask_rcnn_R_50_FPN_1x_cocostyle.yaml",
+      "sha": "e6f29e88d703e040d231a3ff982ed03bf2f12b6c",
+      "mode": "100755",
+      "bytes": 1083
+    },
+    {
+      "path": "configs/quick_schedules/e2e_faster_rcnn_R_50_C4_quick.yaml",
+      "sha": "6a8d3457b8113ed19d721d2e232bd31123b5224f",
+      "mode": "100644",
+      "bytes": 503
+    },
+    {
+      "path": "configs/quick_schedules/e2e_faster_rcnn_R_50_FPN_quick.yaml",
+      "sha": "cd1a6fcb84cb95d201ea216a3322ba1e00ac19f7",
+      "mode": "100644",
+      "bytes": 936
+    },
+    {
+      "path": "configs/quick_schedules/e2e_faster_rcnn_X_101_32x8d_FPN_quick.yaml",
+      "sha": "c14b9b28d244c901d6a20a7cd4d6edee40c4a3ca",
+      "mode": "100644",
+      "bytes": 1031
+    },
+    {
+      "path": "configs/quick_schedules/e2e_keypoint_rcnn_R_50_FPN_quick.yaml",
+      "sha": "1139c430300a1c266794e6a5a7bc6603f212457a",
+      "mode": "100644",
+      "bytes": 1296
+    },
+    {
+      "path": "configs/quick_schedules/e2e_mask_rcnn_R_50_C4_quick.yaml",
+      "sha": "277447e846ec387768f4f0d861381a93ee85aa1d",
+      "mode": "100644",
+      "bytes": 611
+    },
+    {
+      "path": "configs/quick_schedules/e2e_mask_rcnn_R_50_FPN_quick.yaml",
+      "sha": "08360bb0b7e29a7451d468adb61183ce486d3f8c",
+      "mode": "100644",
+      "bytes": 1222
+    },
+    {
+      "path": "configs/quick_schedules/e2e_mask_rcnn_X_101_32x8d_FPN_quick.yaml",
+      "sha": "6f8660500ac5d18a65ef3d1bf47c7219f001d86b",
+      "mode": "100644",
+      "bytes": 1317
+    },
+    {
+      "path": "configs/quick_schedules/rpn_R_50_C4_quick.yaml",
+      "sha": "8a2475076278dd7bd3370c73213802581add581d",
+      "mode": "100644",
+      "bytes": 478
+    },
+    {
+      "path": "configs/quick_schedules/rpn_R_50_FPN_quick.yaml",
+      "sha": "3e6dc204373f8693e0f92c560fed54048bbd02c1",
+      "mode": "100644",
+      "bytes": 663
+    },
+    {
+      "path": "configs/retinanet/retinanet_R-101-FPN_1x.yaml",
+      "sha": "5edbf9884caed673d09487e75568c3df226c4def",
+      "mode": "100644",
+      "bytes": 1183
+    },
+    {
+      "path": "configs/retinanet/retinanet_R-101-FPN_P5_1x.yaml",
+      "sha": "5467cafca3ca6f211b6cbb6ce9c52028ed0236e5",
+      "mode": "100644",
+      "bytes": 1201
+    },
+    {
+      "path": "configs/retinanet/retinanet_R-50-FPN_1x.yaml",
+      "sha": "e60b3610aa8a5430c06b6c987e6ef828e65dd443",
+      "mode": "100644",
+      "bytes": 1180
+    },
+    {
+      "path": "configs/retinanet/retinanet_R-50-FPN_1x_quick.yaml",
+      "sha": "64e88ec9d7bcf3b9b80924c6ca6aea96e3a1bf0d",
+      "mode": "100644",
+      "bytes": 1125
+    },
+    {
+      "path": "configs/retinanet/retinanet_R-50-FPN_P5_1x.yaml",
+      "sha": "53097b122f250c5bfd1d96f9a53fa441cd059b94",
+      "mode": "100644",
+      "bytes": 1198
+    },
+    {
+      "path": "configs/retinanet/retinanet_X_101_32x8d_FPN_1x.yaml",
+      "sha": "b343aa546850a911c718b9b970bc8783243c781f",
+      "mode": "100644",
+      "bytes": 1277
+    },
+    {
+      "path": "configs/rpn_R_101_FPN_1x.yaml",
+      "sha": "001160750d8b9d64e2371a186ae9ca93852bf3f6",
+      "mode": "100644",
+      "bytes": 556
+    },
+    {
+      "path": "configs/rpn_R_50_C4_1x.yaml",
+      "sha": "443df0c3cb863ad0b6a809c84ae7b762cdba28ca",
+      "mode": "100644",
+      "bytes": 369
+    },
+    {
+      "path": "configs/rpn_R_50_FPN_1x.yaml",
+      "sha": "5141a0d46f9067e06e3503e3ce749c4931264c8a",
+      "mode": "100644",
+      "bytes": 554
+    },
+    {
+      "path": "configs/rpn_X_101_32x8d_FPN_1x.yaml",
+      "sha": "998036df1dbf122ced810d5a275fc4f0b14ee3bc",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "configs/test_time_aug/e2e_mask_rcnn_R_50_FPN_1x.yaml",
+      "sha": "d1e4a75b606985779164bd825a9de1b56be8205c",
+      "mode": "100644",
+      "bytes": 1254
+    },
+    {
+      "path": "demo/Mask_R-CNN_demo.ipynb",
+      "sha": "0d975eab7fd645f3721220a74ab2e89a8359451e",
+      "mode": "100644",
+      "bytes": 2476995
+    },
+    {
+      "path": "demo/README.md",
+      "sha": "393a064b0d9b31bac80e1874cbafdcd4d4790f9c",
+      "mode": "100644",
+      "bytes": 1484
+    },
+    {
+      "path": "demo/demo_e2e_mask_rcnn_R_50_FPN_1x.png",
+      "sha": "406351186fd7660e23f09f1e3f7c4aef658d9b02",
+      "mode": "100644",
+      "bytes": 920219
+    },
+    {
+      "path": "demo/demo_e2e_mask_rcnn_X_101_32x8d_FPN_1x.png",
+      "sha": "3e679f54b5bd4eb7b3d7cfc2054c4df074adaab3",
+      "mode": "100644",
+      "bytes": 915528
+    },
+    {
+      "path": "demo/draw_detection.py",
+      "sha": "25d2acded78a3242c7b5a02364bfe9b39b194d61",
+      "mode": "100644",
+      "bytes": 2323
+    },
+    {
+      "path": "demo/panoptic_segmentation_shapes_dataset_demo.ipynb",
+      "sha": "6703fe38a9cc44273051b5b1d4a85f66a56be5c8",
+      "mode": "100644",
+      "bytes": 214693
+    },
+    {
+      "path": "demo/predictor.py",
+      "sha": "4c59b48da5d218c7e241f38896b7bb50acd742d0",
+      "mode": "100644",
+      "bytes": 15436
+    },
+    {
+      "path": "demo/shapes_dataset_demo.ipynb",
+      "sha": "977f123c0f046df1b21c0fd3819c97d84de9e97d",
+      "mode": "100644",
+      "bytes": 314411
+    },
+    {
+      "path": "demo/shapes_pruning.ipynb",
+      "sha": "ce143da1508e5da17f2e59196d69b477fb37c1a0",
+      "mode": "100644",
+      "bytes": 171866
+    },
+    {
+      "path": "demo/webcam.py",
+      "sha": "5cd6a4c44ebb0ca1f0ba27da9a9bb033f96a54ca",
+      "mode": "100644",
+      "bytes": 2329
+    },
+    {
+      "path": "docker/Dockerfile",
+      "sha": "39b508258a0748785c7cc2f33f09c11b6cafaa43",
+      "mode": "100644",
+      "bytes": 1615
+    },
+    {
+      "path": "docker/docker-jupyter/Dockerfile",
+      "sha": "323727195e44bb60c7e80d0c6f5e4c6bb13154a9",
+      "mode": "100644",
+      "bytes": 1880
+    },
+    {
+      "path": "docker/docker-jupyter/jupyter_notebook_config.py",
+      "sha": "bd5494812303bee0471d0d7d0a4d259da6fbed4e",
+      "mode": "100644",
+      "bytes": 498
+    },
+    {
+      "path": "efficientderain-master/.DS_Store",
+      "sha": "ec0edbe207d2ec8daf91b4e63e174f5192133904",
+      "mode": "100755",
+      "bytes": 6148
+    },
+    {
+      "path": "efficientderain-master/LICENSE",
+      "sha": "b1ab16092f4a6a0bd74a9f7ebf4c1872159bdcf1",
+      "mode": "100755",
+      "bytes": 1065
+    },
+    {
+      "path": "efficientderain-master/README.md",
+      "sha": "7b599b39954006bdbdf9419ea4e3c5b9a702f702",
+      "mode": "100755",
+      "bytes": 3989
+    },
+    {
+      "path": "efficientderain-master/augment_and_mix.py",
+      "sha": "cca9ab6079736f071f23c6193c1ace647bf275f6",
+      "mode": "100755",
+      "bytes": 2836
+    },
+    {
+      "path": "efficientderain-master/augmentations.py",
+      "sha": "bf0d4015fc1ef68662d99e4d9df2134632055a01",
+      "mode": "100755",
+      "bytes": 5550
+    },
+    {
+      "path": "efficientderain-master/dataset.py",
+      "sha": "704164bcdcbb4ce744f6bdc84dd56f5cbbf15990",
+      "mode": "100755",
+      "bytes": 16269
+    },
+    {
+      "path": "efficientderain-master/generate_rainy_cityscape.py",
+      "sha": "e4a1242102acff1834e5c19b719c74f4db52d69a",
+      "mode": "100755",
+      "bytes": 7322
+    },
+    {
+      "path": "efficientderain-master/models/v3_SPA/.DS_Store",
+      "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "mode": "100755",
+      "bytes": 6148
+    },
+    {
+      "path": "efficientderain-master/models/v4_SPA/.DS_Store",
+      "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "mode": "100755",
+      "bytes": 6148
+    },
+    {
+      "path": "efficientderain-master/network.py",
+      "sha": "2893f07d88e82e4b50a4582cd44ef31e4d948d59",
+      "mode": "100755",
+      "bytes": 14451
+    },
+    {
+      "path": "efficientderain-master/pytorch_ssim/.DS_Store",
+      "sha": "5b5d01a0c430beb136b5439d2925b8de0657fde4",
+      "mode": "100755",
+      "bytes": 8196
+    },
+    {
+      "path": "efficientderain-master/pytorch_ssim/__init__.py",
+      "sha": "738e8038942e85592aa7c88070fc6e83e9f9c776",
+      "mode": "100755",
+      "bytes": 2635
+    },
+    {
+      "path": "efficientderain-master/rainy_mask.py",
+      "sha": "915170dd9f4e2be9e9fc7e9c6b6bb727ce47a6e9",
+      "mode": "100644",
+      "bytes": 11057
+    },
+    {
+      "path": "efficientderain-master/result2test.py",
+      "sha": "2c898ab23ca6a7e402ee81ec177c8e3ec33f2695",
+      "mode": "100755",
+      "bytes": 875
+    },
+    {
+      "path": "efficientderain-master/results/.DS_Store",
+      "sha": "09f8d694a49f1a5c9443bf2cc782bdb7531c8ba0",
+      "mode": "100755",
+      "bytes": 6148
+    },
+    {
+      "path": "efficientderain-master/results/data/DERAIN.xlsx",
+      "sha": "2bbb3354f64c86eaf2a9f1b278a807d07ee40f28",
+      "mode": "100755",
+      "bytes": 12709
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_efderain_0.gif",
+      "sha": "db992c2d7fcb6b45d099746568d2a7145678e0c5",
+      "mode": "100755",
+      "bytes": 82229
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_efderain_1.gif",
+      "sha": "9902407b3ab7543f861e0997918a9b28318d0eb5",
+      "mode": "100755",
+      "bytes": 106664
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_rcdnet_0.gif",
+      "sha": "575a5af1a69704c13694ac688b0a70d11498c0cc",
+      "mode": "100755",
+      "bytes": 86325
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_rcdnet_1.gif",
+      "sha": "7aa47e6e721befd617766a0818b14d819785ff0b",
+      "mode": "100755",
+      "bytes": 106664
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_v1_0.gif",
+      "sha": "c00138666dacd1f1995a0368bf6e83e6e421770e",
+      "mode": "100755",
+      "bytes": 79226
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_v1_1.gif",
+      "sha": "ded4ee237b2abafe2d4cd98decab8d01263746f0",
+      "mode": "100755",
+      "bytes": 89435
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_v2_0.gif",
+      "sha": "154d2866afff774fb029f554a4d237d9602d396f",
+      "mode": "100755",
+      "bytes": 75130
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_v2_1.gif",
+      "sha": "27bd9f292423c74c7fb0fe43f56097f2920ec36b",
+      "mode": "100755",
+      "bytes": 89435
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_v3_0.gif",
+      "sha": "5ccaa2756a68af33b4c5f745ad6c869c57cfb760",
+      "mode": "100755",
+      "bytes": 75130
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_v3_1.gif",
+      "sha": "857ef2eafe47b82dbc78f6e77e80780f3fd3d9d8",
+      "mode": "100755",
+      "bytes": 89435
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_v4_0.gif",
+      "sha": "3fc3f86d1a629f802dde7e1eae971580550fa821",
+      "mode": "100755",
+      "bytes": 75130
+    },
+    {
+      "path": "efficientderain-master/results/gt_vs_v4_1.gif",
+      "sha": "76e383dbc4d039593ca3b4f08b7769ede720dbb9",
+      "mode": "100755",
+      "bytes": 89435
+    },
+    {
+      "path": "efficientderain-master/results/input_vs_gt_0.gif",
+      "sha": "14e3a87d19cef7874edf030c141321e02fea0e76",
+      "mode": "100755",
+      "bytes": 106805
+    },
+    {
+      "path": "efficientderain-master/results/input_vs_gt_1.gif",
+      "sha": "6e0aad82fa947b30cc973eb737d0599a3e8ad79a",
+      "mode": "100755",
+      "bytes": 118952
+    },
+    {
+      "path": "efficientderain-master/results/psnr_ssim-time.png",
+      "sha": "9459982e0476497c7aa487e7c1ba2d01a813f830",
+      "mode": "100755",
+      "bytes": 341239
+    },
+    {
+      "path": "efficientderain-master/results/structure.png",
+      "sha": "fefcbbde49be24e8cf3fd2cf7119e93f1a502370",
+      "mode": "100755",
+      "bytes": 708424
+    },
+    {
+      "path": "efficientderain-master/results/table-ssim_psnr.png",
+      "sha": "a2e0927347ab116e29ffe6af012d67d5d7c6c6e9",
+      "mode": "100755",
+      "bytes": 52849
+    },
+    {
+      "path": "efficientderain-master/test.py",
+      "sha": "b28b04f643122b019e912540f228c8ed20be9eeb",
+      "mode": "100755",
+      "bytes": 3
+    },
+    {
+      "path": "efficientderain-master/test.sh",
+      "sha": "be51994542f4ebe6cb41f1edd798788656143915",
+      "mode": "100755",
+      "bytes": 220
+    },
+    {
+      "path": "efficientderain-master/train.py",
+      "sha": "010e584c3e331f55e2afcb1eedc6cee78641be87",
+      "mode": "100755",
+      "bytes": 5747
+    },
+    {
+      "path": "efficientderain-master/train.sh",
+      "sha": "6996d5fa26f6e434bc4962a37a0dd0f5d57628c9",
+      "mode": "100755",
+      "bytes": 443
+    },
+    {
+      "path": "efficientderain-master/trainer.py",
+      "sha": "7c5850ff24dfb26f1396c8f9b4707739b868cad5",
+      "mode": "100755",
+      "bytes": 10867
+    },
+    {
+      "path": "efficientderain-master/utils.py",
+      "sha": "626012bb03a1b2f1054fa765fcc6b5962813ed86",
+      "mode": "100755",
+      "bytes": 9653
+    },
+    {
+      "path": "efficientderain-master/validation.py",
+      "sha": "0e4525a9342a35d9a165c5f2fb9f1ad5e4033a8d",
+      "mode": "100755",
+      "bytes": 6922
+    },
+    {
+      "path": "image/DA_faster_rcnn.pdf",
+      "sha": "75b532e419e4ce3e06849e69519fb7175abbf5eb",
+      "mode": "100644",
+      "bytes": 219296
+    },
+    {
+      "path": "image/DA_faster_rcnn.png",
+      "sha": "6b0cc9de760d1ec00121465c7a33b140472eda7e",
+      "mode": "100644",
+      "bytes": 312014
+    },
+    {
+      "path": "image/fea-map_mask_0.png",
+      "sha": "2c591b9de4be174707b008bd9f1160519217ce69",
+      "mode": "100644",
+      "bytes": 146596
+    },
+    {
+      "path": "image/fea-map_mask_1.png",
+      "sha": "e764f5e566d7a29439d318c4241896c64a16fffd",
+      "mode": "100644",
+      "bytes": 144400
+    },
+    {
+      "path": "image/grl_loss.png",
+      "sha": "f165d315a726f293b00c463bfed3d944787c82c4",
+      "mode": "100644",
+      "bytes": 41297
+    },
+    {
+      "path": "image/grl_loss1.png",
+      "sha": "150b9413939499ed8339572eb3e4a9d68839b9a7",
+      "mode": "100644",
+      "bytes": 39932
+    },
+    {
+      "path": "image/img0.png",
+      "sha": "5ea30633f56ac9f0ba2ccbf9683f2961933442c9",
+      "mode": "100644",
+      "bytes": 292
+    },
+    {
+      "path": "image/img1.png",
+      "sha": "e86c8b4796974d711ca22507fd77bd58c434741b",
+      "mode": "100644",
+      "bytes": 278
+    },
+    {
+      "path": "image/mask+img_featrue0.png",
+      "sha": "a88cc0e0e59f887d8d0e1bf4f13d4e38ff21c7ab",
+      "mode": "100644",
+      "bytes": 136
+    },
+    {
+      "path": "image/mask+img_featrue1.png",
+      "sha": "bd262fb5c95caf855f613061ef9c4444623a66c2",
+      "mode": "100644",
+      "bytes": 132
+    },
+    {
+      "path": "image/mutiy.png",
+      "sha": "f25cc6b9109f01f311c44b9c6ea167580d3025c1",
+      "mode": "100644",
+      "bytes": 19499
+    },
+    {
+      "path": "inference/foggy_cityscapes_fine_instanceonly_seg_val_cocostyle/bbox.json",
+      "sha": "85b4caf64f6e1a1a8986d764443d89427442a5bf",
+      "mode": "100644",
+      "bytes": 4504842
+    },
+    {
+      "path": "inference/rainy_cityscapes_fine_instanceonly_seg_val_cocostyle/bbox.json",
+      "sha": "859f8a202688a397034f073555f2a7ceeeded0da",
+      "mode": "100644",
+      "bytes": 4142007
+    },
+    {
+      "path": "maskrcnn_benchmark/__init__.py",
+      "sha": "5c7f19c6c00a4ac3f2f2bc66f892e44bcbd72612",
+      "mode": "100644",
+      "bytes": 72
+    },
+    {
+      "path": "maskrcnn_benchmark/config/__init__.py",
+      "sha": "22a15023b1b06dad1f8c36924cdbb96bf1f5dc8d",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "maskrcnn_benchmark/config/defaults.py",
+      "sha": "a31dd6691925105ec45e6746f7495bfc0a87213b",
+      "mode": "100644",
+      "bytes": 16556
+    },
+    {
+      "path": "maskrcnn_benchmark/config/paths_catalog.py",
+      "sha": "3d3de25dcb8ae827c753a018436604c35c17226b",
+      "mode": "100644",
+      "bytes": 14802
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/ROIAlign.h",
+      "sha": "3907deab2a750a9f83f0f3ef38fee279c1445c61",
+      "mode": "100644",
+      "bytes": 1654
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/ROIPool.h",
+      "sha": "200fd7390b4629747f0ea9e16c0823ac5f099ac1",
+      "mode": "100644",
+      "bytes": 1630
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/SigmoidFocalLoss.h",
+      "sha": "308861e44774dffd89b3f5ebff7cc6c5491fe3a5",
+      "mode": "100644",
+      "bytes": 1043
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cpu/ROIAlign_cpu.cpp",
+      "sha": "d35aedf27ea581b9241d44b87dcca2e901b5064e",
+      "mode": "100644",
+      "bytes": 7939
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cpu/nms_cpu.cpp",
+      "sha": "1153dea04f032c67c41bd0d2a285376a72c5a595",
+      "mode": "100644",
+      "bytes": 2461
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cpu/vision.h",
+      "sha": "92611253616c16efdbed66318da9930b233ae09c",
+      "mode": "100644",
+      "bytes": 594
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/ROIAlign_cuda.cu",
+      "sha": "1142fb37597141122ee63161d0abd7beac510a74",
+      "mode": "100644",
+      "bytes": 12327
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/ROIPool_cuda.cu",
+      "sha": "8f072ffc2bd6de310f0d92c8c513dd9cfcc80dbc",
+      "mode": "100644",
+      "bytes": 7855
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/SigmoidFocalLoss_cuda.cu",
+      "sha": "7d40767bbb690eb8e55397bca83af636c7e0531c",
+      "mode": "100644",
+      "bytes": 5716
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/deform_conv_cuda.cu",
+      "sha": "087adfe9feb631c05d2872967394b218af946abf",
+      "mode": "100644",
+      "bytes": 28715
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/deform_conv_kernel_cuda.cu",
+      "sha": "b4f8813b431dbd67fcfab634b21e942135a10fbd",
+      "mode": "100644",
+      "bytes": 42362
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/deform_pool_cuda.cu",
+      "sha": "0be4cb866a95f338e486cdf08e80d901cdee7e88",
+      "mode": "100644",
+      "bytes": 3704
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/deform_pool_kernel_cuda.cu",
+      "sha": "127899ec68006e8b0d5c6a7fb420b34449e0b31c",
+      "mode": "100644",
+      "bytes": 16026
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/nms.cu",
+      "sha": "833d8523a5809d99a1078a144a384c864a9d8df9",
+      "mode": "100644",
+      "bytes": 4850
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/cuda/vision.h",
+      "sha": "6d9f8871f7dff884da9b56200c77d84541c2535e",
+      "mode": "100644",
+      "bytes": 2628
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/deform_conv.h",
+      "sha": "a5930e390518c67d1a618d8be3f3eb11a2a964c0",
+      "mode": "100644",
+      "bytes": 4445
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/deform_pool.h",
+      "sha": "234223809bad726a8ecf71697b9281e75eec5288",
+      "mode": "100644",
+      "bytes": 1770
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/nms.h",
+      "sha": "312fed4a7cb7c1bc6c2345b5e5d678cc6c1a7141",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "maskrcnn_benchmark/csrc/vision.cpp",
+      "sha": "8234f43b1de8fd43fc9ec18c10909fa723652df1",
+      "mode": "100644",
+      "bytes": 723
+    },
+    {
+      "path": "maskrcnn_benchmark/data/README.md",
+      "sha": "7d6e127ad382c34dfaf3fda3eb7b2989e54b6842",
+      "mode": "100644",
+      "bytes": 2727
+    },
+    {
+      "path": "maskrcnn_benchmark/data/__init__.py",
+      "sha": "1daf4bb7b45b5d2a99875876c9a021b5af2ba44b",
+      "mode": "100644",
+      "bytes": 281
+    },
+    {
+      "path": "maskrcnn_benchmark/data/build.py",
+      "sha": "a9564041189912747b9f0f417bcc61f32c062625",
+      "mode": "100644",
+      "bytes": 15648
+    },
+    {
+      "path": "maskrcnn_benchmark/data/collate_batch.py",
+      "sha": "f74cf2f072a871db9f65c5265a7800efb9061da0",
+      "mode": "100644",
+      "bytes": 1817
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/__init__.py",
+      "sha": "647afa477090292671e58ef03735586cd50dd3d4",
+      "mode": "100644",
+      "bytes": 428
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/abstract.py",
+      "sha": "c4794346971327894626fa240f0df1e604afa3a4",
+      "mode": "100644",
+      "bytes": 2309
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/coco.py",
+      "sha": "8abbcada294eea9b288be9ccf3a6b7051a8fab41",
+      "mode": "100644",
+      "bytes": 7947
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/concat_dataset.py",
+      "sha": "e5e087c42036f27132ca2c6e1d5252af5fee4a97",
+      "mode": "100644",
+      "bytes": 766
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/evaluation/__init__.py",
+      "sha": "add2ba70561bfd84c87615b0ce2032c91f8360f1",
+      "mode": "100644",
+      "bytes": 1001
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/evaluation/coco/__init__.py",
+      "sha": "dece9380a2cccb0ad05b143d35470b5007029314",
+      "mode": "100644",
+      "bytes": 494
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/evaluation/coco/coco_eval.py",
+      "sha": "fc4978eb0d34c162aae3b1edcf4d2e0f3c9cfa6a",
+      "mode": "100644",
+      "bytes": 14435
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/evaluation/voc/__init__.py",
+      "sha": "1dde6413aac50810e8c8de2d4c183bddc6363e00",
+      "mode": "100644",
+      "bytes": 505
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/evaluation/voc/voc_eval.py",
+      "sha": "f8b0c1084e8fa866ee9b1043bf4bc9fdd4383669",
+      "mode": "100644",
+      "bytes": 8153
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/list_dataset.py",
+      "sha": "9058d35b3d4279048732074f4a8dbb6edd4c9ed0",
+      "mode": "100644",
+      "bytes": 943
+    },
+    {
+      "path": "maskrcnn_benchmark/data/datasets/voc.py",
+      "sha": "459985bd12a47ffe5a246cbf8e00b7930b991a1c",
+      "mode": "100644",
+      "bytes": 4121
+    },
+    {
+      "path": "maskrcnn_benchmark/data/samplers/__init__.py",
+      "sha": "27982cbe68c6173a911e700273f25973acbf04bd",
+      "mode": "100644",
+      "bytes": 328
+    },
+    {
+      "path": "maskrcnn_benchmark/data/samplers/distributed.py",
+      "sha": "27a280f9ac767e299f996c8c0e1ba4c37a4f2759",
+      "mode": "100644",
+      "bytes": 2569
+    },
+    {
+      "path": "maskrcnn_benchmark/data/samplers/grouped_batch_sampler.py",
+      "sha": "d72e2f0265e1016e7bbac67590075fda2bc28a55",
+      "mode": "100644",
+      "bytes": 4845
+    },
+    {
+      "path": "maskrcnn_benchmark/data/samplers/iteration_based_batch_sampler.py",
+      "sha": "93452b64696dc9b2cd2a347b8051729864bf9510",
+      "mode": "100644",
+      "bytes": 1164
+    },
+    {
+      "path": "maskrcnn_benchmark/data/transforms/__init__.py",
+      "sha": "000129717bab774e300464745aa5cbf747f82749",
+      "mode": "100644",
+      "bytes": 284
+    },
+    {
+      "path": "maskrcnn_benchmark/data/transforms/build.py",
+      "sha": "8645d4df4d230e05728121577c5091c76872f350",
+      "mode": "100644",
+      "bytes": 807
+    },
+    {
+      "path": "maskrcnn_benchmark/data/transforms/transforms.py",
+      "sha": "2b0d8ff583c554e527dc6ba08e237c7fad3c5d81",
+      "mode": "100644",
+      "bytes": 2741
+    },
+    {
+      "path": "maskrcnn_benchmark/engine/__init__.py",
+      "sha": "5c7f19c6c00a4ac3f2f2bc66f892e44bcbd72612",
+      "mode": "100644",
+      "bytes": 72
+    },
+    {
+      "path": "maskrcnn_benchmark/engine/bbox_aug.py",
+      "sha": "4444165381d17a526c0d02f3a6f733d70bbeb622",
+      "mode": "100644",
+      "bytes": 4440
+    },
+    {
+      "path": "maskrcnn_benchmark/engine/inference.py",
+      "sha": "a43257d2ecd6788a349490d7199750b4b3a88577",
+      "mode": "100644",
+      "bytes": 3973
+    },
+    {
+      "path": "maskrcnn_benchmark/engine/trainer.py",
+      "sha": "0d792462aaeb2d33578ed8c0c7c39ba15adb72d5",
+      "mode": "100644",
+      "bytes": 12373
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/__init__.py",
+      "sha": "b5675b3b46da732baab132b47b8791dfa8d37e12",
+      "mode": "100644",
+      "bytes": 816
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/_utils.py",
+      "sha": "3dabc127b221d67eae7587ab4905416fa5fcf121",
+      "mode": "100644",
+      "bytes": 1165
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/batch_norm.py",
+      "sha": "903607ac3895947d1aa6d6c4766624af0e97bc71",
+      "mode": "100644",
+      "bytes": 799
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/consistency_loss.py",
+      "sha": "6c34aac39bc4d21faecab820019c8f3d19563d9b",
+      "mode": "100644",
+      "bytes": 1187
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/dcn/__init__.py",
+      "sha": "bb5af25d45fd8b80a347566ecef1f9cf77d3da48",
+      "mode": "100644",
+      "bytes": 101
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/dcn/deform_conv_func.py",
+      "sha": "388bacf12d860c4d056dde0076400209802bb4e1",
+      "mode": "100644",
+      "bytes": 8309
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/dcn/deform_conv_module.py",
+      "sha": "e6b58c8407978e020821436398c6faaf1f10940f",
+      "mode": "100644",
+      "bytes": 5802
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/dcn/deform_pool_func.py",
+      "sha": "e083b002ec13fda353b98f513fce96911eab0c75",
+      "mode": "100644",
+      "bytes": 2595
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/dcn/deform_pool_module.py",
+      "sha": "bab6c2604da89430f759c67c3659b6d9f474ed04",
+      "mode": "100644",
+      "bytes": 6307
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/gradient_scalar_layer.py",
+      "sha": "329029e05d1c0de5fc8fac194ad66d273f6bfe9b",
+      "mode": "100644",
+      "bytes": 775
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/misc.py",
+      "sha": "61f66100322ea9665ed73edddd5ad097dd6484e6",
+      "mode": "100644",
+      "bytes": 3241
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/nms.py",
+      "sha": "1e80b555045d85e509c917f940ee9bc62738fee7",
+      "mode": "100644",
+      "bytes": 216
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/roi_align.py",
+      "sha": "170c8f18696aed19c4b9533a51933264530a1530",
+      "mode": "100644",
+      "bytes": 2110
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/roi_pool.py",
+      "sha": "c0e42756ee6fcd779387255391a30079a28f5e60",
+      "mode": "100644",
+      "bytes": 1855
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/sigmoid_focal_loss.py",
+      "sha": "c42b4d69900e6222d972ee1296648eae97fec511",
+      "mode": "100644",
+      "bytes": 2342
+    },
+    {
+      "path": "maskrcnn_benchmark/layers/smooth_l1_loss.py",
+      "sha": "9c4664bb47b731eb087aa777d6f9a4b28fddd03a",
+      "mode": "100644",
+      "bytes": 481
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/backbone/__init__.py",
+      "sha": "4b3da17b811a3a3efda7f40a9af9ada24ffe2be7",
+      "mode": "100644",
+      "bytes": 109
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/backbone/backbone.py",
+      "sha": "8e4851354c1a1dc53f29aa4969bf990bb3fa3880",
+      "mode": "100644",
+      "bytes": 2599
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/backbone/fbnet.py",
+      "sha": "0d8cf1522f61dd77c4c8617a1555a004509e4352",
+      "mode": "100755",
+      "bytes": 7845
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/backbone/fbnet_builder.py",
+      "sha": "112a04074c31307d9080e0bf61115f79d4a9e0d4",
+      "mode": "100755",
+      "bytes": 24964
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/backbone/fbnet_modeldef.py",
+      "sha": "fb1c96b3a4dbe735682ae81361ee0efed75cbb25",
+      "mode": "100755",
+      "bytes": 5985
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/backbone/fpn.py",
+      "sha": "edf4d04b7012ce68a5db816df11ffae1b70cb83a",
+      "mode": "100644",
+      "bytes": 3939
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/backbone/resnet.py",
+      "sha": "33d718778039987a96facf186e1512df6289731c",
+      "mode": "100644",
+      "bytes": 12772
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/balanced_positive_negative_sampler.py",
+      "sha": "b9837e6439c035d9474d52513e5a9a215774a7ad",
+      "mode": "100644",
+      "bytes": 2868
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/box_coder.py",
+      "sha": "46a4acb3247003da2e6e24a4d28deb86de7d7aae",
+      "mode": "100644",
+      "bytes": 3367
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/da_heads/da_head_copy.py",
+      "sha": "59844a750918f9eb9a48c83bb3da5bde4844b8d2",
+      "mode": "100644",
+      "bytes": 16949
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/da_heads/da_heads.py",
+      "sha": "7fd72ccdc4ba64910a3a306c01d7d29fedfc9808",
+      "mode": "100644",
+      "bytes": 19543
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/da_heads/da_heads_fpn.py",
+      "sha": "abaa4f4f65069e448425ba4ea42708d3bfb3d3d4",
+      "mode": "100644",
+      "bytes": 11309
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/da_heads/loss.py",
+      "sha": "975a03a7770c4e6334d7e439c67c82272e8f5d72",
+      "mode": "100644",
+      "bytes": 8740
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/detector/__init__.py",
+      "sha": "ff421e281e16e6623bab2551b242ea003d1f2166",
+      "mode": "100644",
+      "bytes": 117
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/detector/attention.py",
+      "sha": "526e55ea4f5371013539392927dc7e14f02da754",
+      "mode": "100644",
+      "bytes": 3096
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/detector/detectors.py",
+      "sha": "af2100cac15830cd60be5911aa15d0d7c9309a17",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/detector/generalized_rcnn.py",
+      "sha": "346945a80e79279e94538feddc7a36c9265a0cdc",
+      "mode": "100644",
+      "bytes": 6315
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/make_layers.py",
+      "sha": "74e56b0e2b25111604e2858ab12a1e7ffc8dcf6a",
+      "mode": "100644",
+      "bytes": 3576
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/matcher.py",
+      "sha": "35ec5f1fe819526055c10607f05d47ac88277de6",
+      "mode": "100644",
+      "bytes": 5129
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/poolers.py",
+      "sha": "bf0f4b8a6f1a23ad9609234ce52762ffb7175c78",
+      "mode": "100644",
+      "bytes": 4195
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/registry.py",
+      "sha": "51904cbbd3b6dd4c0d32a098eeacfa6f5becfc77",
+      "mode": "100644",
+      "bytes": 246
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/box_head/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/box_head/box_head.py",
+      "sha": "788c72404b3e627042ea89192051551d958324b2",
+      "mode": "100644",
+      "bytes": 5216
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/box_head/inference.py",
+      "sha": "35afa2b662c9720bf17b46b112e4c9a2bf1963d2",
+      "mode": "100644",
+      "bytes": 10880
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/box_head/loss.py",
+      "sha": "5cfb3c18b4fda2d619960fb44d4b052a1787e11a",
+      "mode": "100644",
+      "bytes": 9479
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/box_head/roi_box_feature_extractors.py",
+      "sha": "3dea50c24f07f2e030f68edeec3a67ed0c07764d",
+      "mode": "100644",
+      "bytes": 5279
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/box_head/roi_box_predictors.py",
+      "sha": "d308684370c06cfaa4732ec64620542759777f98",
+      "mode": "100644",
+      "bytes": 2320
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/keypoint_head/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/keypoint_head/inference.py",
+      "sha": "1f6fe2be3efb883ebd7fe86ccfd00377f1e55c5c",
+      "mode": "100644",
+      "bytes": 4468
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/keypoint_head/keypoint_head.py",
+      "sha": "04efc226fba5f38973dada54592bc61f84d98da0",
+      "mode": "100644",
+      "bytes": 1955
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/keypoint_head/loss.py",
+      "sha": "5c0c7ac397b96804d18b5cbb032c7d544ed8f1e6",
+      "mode": "100644",
+      "bytes": 7103
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/keypoint_head/roi_keypoint_feature_extractors.py",
+      "sha": "56147d8561965fc5bdfc746e4494921f6798d949",
+      "mode": "100644",
+      "bytes": 1796
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/keypoint_head/roi_keypoint_predictors.py",
+      "sha": "276a83992b596372d36636f57981ac314f6073c8",
+      "mode": "100644",
+      "bytes": 1214
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/mask_head/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/mask_head/inference.py",
+      "sha": "8eab678cd38eae75e19c168a5fbcf6afaccb41ed",
+      "mode": "100644",
+      "bytes": 6540
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/mask_head/loss.py",
+      "sha": "36dcaa3252a2b07f3e3b0ee391ab0a91a5ed816a",
+      "mode": "100644",
+      "bytes": 5547
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/mask_head/mask_head.py",
+      "sha": "e28b1907a09ef73e4d879aa07cfedd64c16190ab",
+      "mode": "100644",
+      "bytes": 3024
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/mask_head/roi_mask_feature_extractors.py",
+      "sha": "6a2d7e8b0604daa258512c99f8eab4439dd0c8ad",
+      "mode": "100644",
+      "bytes": 2372
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/mask_head/roi_mask_predictors.py",
+      "sha": "c24962f9f9e8f6466cab171c62a81b419f92a4d9",
+      "mode": "100644",
+      "bytes": 1609
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/roi_heads/roi_heads.py",
+      "sha": "071bbc07411f0ea47609312863c218d1ba12efb7",
+      "mode": "100644",
+      "bytes": 3802
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/__init__.py",
+      "sha": "b01f30cfddd8ed97d5a39f55641fbc929297d885",
+      "mode": "100644",
+      "bytes": 101
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/anchor_generator.py",
+      "sha": "d4dfb78aa94e90319011f2b64b74ba81c55eab65",
+      "mode": "100644",
+      "bytes": 9998
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/inference.py",
+      "sha": "ea2ec70b86347ad3e733f5d8a5ad1e877b99f91c",
+      "mode": "100644",
+      "bytes": 7648
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/loss.py",
+      "sha": "0f80b34bcf88f459162f1c6113a3b2f8fd90881b",
+      "mode": "100644",
+      "bytes": 6261
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/retinanet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/retinanet/inference.py",
+      "sha": "09c17adfc2565871632cffecd51738a2cbd9acb2",
+      "mode": "100644",
+      "bytes": 6923
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/retinanet/loss.py",
+      "sha": "080e2153ba59e90e620f30a5adc5426a1551e4e8",
+      "mode": "100644",
+      "bytes": 3484
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/retinanet/retinanet.py",
+      "sha": "e4f17897cd97a2b54cbdaa914e8e0f6d78afdf1c",
+      "mode": "100644",
+      "bytes": 5290
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/rpn.py",
+      "sha": "9664659d0599da6d5d548b18a78ba5b587cf18c3",
+      "mode": "100644",
+      "bytes": 5809
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/rpn/utils.py",
+      "sha": "5ed722e28c82332c85908a1e1918102a418ad73e",
+      "mode": "100644",
+      "bytes": 1855
+    },
+    {
+      "path": "maskrcnn_benchmark/modeling/utils.py",
+      "sha": "5b1d79a812ab3db034cf817583281c006b11b90a",
+      "mode": "100644",
+      "bytes": 400
+    },
+    {
+      "path": "maskrcnn_benchmark/solver/__init__.py",
+      "sha": "75f40530cccb6b989d33193de92a6c26a07cf751",
+      "mode": "100644",
+      "bytes": 187
+    },
+    {
+      "path": "maskrcnn_benchmark/solver/build.py",
+      "sha": "865a4ec8d1b3d996b0618e3b2b77bd1b44acfa96",
+      "mode": "100644",
+      "bytes": 976
+    },
+    {
+      "path": "maskrcnn_benchmark/solver/lr_scheduler.py",
+      "sha": "d7d45b6c6f98e66a5da5b8b84a50258a517bb1e4",
+      "mode": "100644",
+      "bytes": 1817
+    },
+    {
+      "path": "maskrcnn_benchmark/structures/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "maskrcnn_benchmark/structures/bounding_box.py",
+      "sha": "798ae6d1c5dc0ca06d657ca290fd22d24e9858d1",
+      "mode": "100644",
+      "bytes": 9645
+    },
+    {
+      "path": "maskrcnn_benchmark/structures/boxlist_ops.py",
+      "sha": "68722ce4fb1f4e9a91ca86494a0a6dd02452c9df",
+      "mode": "100644",
+      "bytes": 3671
+    },
+    {
+      "path": "maskrcnn_benchmark/structures/image_list.py",
+      "sha": "1f7421065fffea50a1b7bfbc1b2d8d534e421c71",
+      "mode": "100644",
+      "bytes": 3328
+    },
+    {
+      "path": "maskrcnn_benchmark/structures/keypoint.py",
+      "sha": "a6881f72f4f757855105638f2f7a9fca81760bb7",
+      "mode": "100644",
+      "bytes": 6555
+    },
+    {
+      "path": "maskrcnn_benchmark/structures/segmentation_mask.py",
+      "sha": "c8f9f4e5d363e0b32b1692e2de67a32ace6808d5",
+      "mode": "100644",
+      "bytes": 6987
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/README.md",
+      "sha": "9765b24a730b77556104187ac3ef5439ab0859fd",
+      "mode": "100644",
+      "bytes": 175
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/c2_model_loading.py",
+      "sha": "8d779ed10ddc7a39b94cffe20f511b603f374714",
+      "mode": "100644",
+      "bytes": 7115
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/checkpoint.py",
+      "sha": "a91e85771714750ead80404cbf037326353bf40b",
+      "mode": "100644",
+      "bytes": 4892
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/collect_env.py",
+      "sha": "2d0641dda61c9950cb54d0552106246248e571ef",
+      "mode": "100644",
+      "bytes": 338
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/comm.py",
+      "sha": "46d7c55ce04b4180def3909cd0989c21e544085f",
+      "mode": "100644",
+      "bytes": 3370
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/cv2_util.py",
+      "sha": "0bbc0fb2d08337bfd8242cbedd514a41d8d7353f",
+      "mode": "100644",
+      "bytes": 640
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/env.py",
+      "sha": "1c7db32e41ec266ead9734f90d0173b4feff61ef",
+      "mode": "100644",
+      "bytes": 1249
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/imports.py",
+      "sha": "55e353de192b274b3a570bc345e8d89c38c9b0af",
+      "mode": "100644",
+      "bytes": 996
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/logger.py",
+      "sha": "13847a3a76b481e132190ee0757b3539fb8981ae",
+      "mode": "100644",
+      "bytes": 783
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/metric_logger.py",
+      "sha": "1a5a1fe6fab19869971eda15bca7e7c2140d4b38",
+      "mode": "100644",
+      "bytes": 4046
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/miscellaneous.py",
+      "sha": "db9a8b3679ceea2a5cd2b807421793bbbd3d3677",
+      "mode": "100644",
+      "bytes": 228
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/model_serialization.py",
+      "sha": "e48bf9a025fdc80df5a5c2086a534d2eb2fefff1",
+      "mode": "100644",
+      "bytes": 4085
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/model_zoo.py",
+      "sha": "581c8c0f41ec297cfae5b0459a1c2c490e9f790e",
+      "mode": "100644",
+      "bytes": 3046
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/registry.py",
+      "sha": "c3204e14148fe3341307c5d24ba9154c07449511",
+      "mode": "100644",
+      "bytes": 1385
+    },
+    {
+      "path": "maskrcnn_benchmark/utils/timer.py",
+      "sha": "935af1a30811abd81de29afd2cfec6cf6880cc5e",
+      "mode": "100755",
+      "bytes": 1127
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "a67b697bd543bc0648f92a63535180d18e870985",
+      "mode": "100644",
+      "bytes": 34
+    },
+    {
+      "path": "setup.py",
+      "sha": "bfb6845e5f60e510269ae2e283b028f96eab0a37",
+      "mode": "100644",
+      "bytes": 2043
+    },
+    {
+      "path": "tests/checkpoint.py",
+      "sha": "82004fb77e57d21cddff929ca0137b416a4af8b5",
+      "mode": "100644",
+      "bytes": 4645
+    },
+    {
+      "path": "tests/env_tests/env.py",
+      "sha": "26a974abfdd3ebda62e7281216e28d09b2ef8a8f",
+      "mode": "100755",
+      "bytes": 390
+    },
+    {
+      "path": "tests/test_backbones.py",
+      "sha": "2ee91695ce89e35a940dc65a06a64a5aaa05f261",
+      "mode": "100755",
+      "bytes": 1914
+    },
+    {
+      "path": "tests/test_box_coder.py",
+      "sha": "ce39923a1a9cd1d3e22203e1b0b9c355a54dd09e",
+      "mode": "100755",
+      "bytes": 3112
+    },
+    {
+      "path": "tests/test_configs.py",
+      "sha": "8d6350bef3811fdfbd803edbc780436f9cab735b",
+      "mode": "100755",
+      "bytes": 604
+    },
+    {
+      "path": "tests/test_data_samplers.py",
+      "sha": "96338e1763ccad078da78f0ad49521005d023a97",
+      "mode": "100644",
+      "bytes": 5532
+    },
+    {
+      "path": "tests/test_detectors.py",
+      "sha": "5f9f7bfa27a5aa1e063e98b47c158d74a2b06ba1",
+      "mode": "100644",
+      "bytes": 4223
+    },
+    {
+      "path": "tests/test_fbnet.py",
+      "sha": "55eaabccc6ca0920060b547924b8c5b5063bb8f5",
+      "mode": "100755",
+      "bytes": 2845
+    },
+    {
+      "path": "tests/test_feature_extractors.py",
+      "sha": "e14388bfb0af9c6c71c4d538cabd01497d7d5209",
+      "mode": "100755",
+      "bytes": 3070
+    },
+    {
+      "path": "tests/test_metric_logger.py",
+      "sha": "a5b884c908103f4cbdf364b94f4894083cff420b",
+      "mode": "100644",
+      "bytes": 789
+    },
+    {
+      "path": "tests/test_nms.py",
+      "sha": "1ed7dfd2f258b0ec759480d6b6fb54bad70cfd22",
+      "mode": "100755",
+      "bytes": 7612
+    },
+    {
+      "path": "tests/test_predictors.py",
+      "sha": "b22c2524630ce937141c56238808450ac7efa307",
+      "mode": "100755",
+      "bytes": 3214
+    },
+    {
+      "path": "tests/test_rpn_heads.py",
+      "sha": "6cf3b34f630f81904e9e0d5fa0a4a1984f3e9471",
+      "mode": "100755",
+      "bytes": 1992
+    },
+    {
+      "path": "tests/test_segmentation_mask.py",
+      "sha": "3f70ed551e7feb2179715498653eaf8e6cd312ed",
+      "mode": "100644",
+      "bytes": 2414
+    },
+    {
+      "path": "tests/utils.py",
+      "sha": "454923e8aa05d59caaf4931715b711cdcb0b2691",
+      "mode": "100755",
+      "bytes": 887
+    },
+    {
+      "path": "tools/cityscapes/convert_cityscapes_to_caronly_coco.py",
+      "sha": "a3d4958bcea2ddbc83cb2e5b440e7f429faf77a4",
+      "mode": "100644",
+      "bytes": 7590
+    },
+    {
+      "path": "tools/cityscapes/convert_cityscapes_to_coco.py",
+      "sha": "f352b0365694cfff69556cccbd98cbbd2c162fb9",
+      "mode": "100644",
+      "bytes": 10166
+    },
+    {
+      "path": "tools/cityscapes/convert_foggy_cityscapes_to_coco.py",
+      "sha": "2b51748bbbc916fb526edbe88ccd2ca990d63390",
+      "mode": "100644",
+      "bytes": 8025
+    },
+    {
+      "path": "tools/cityscapes/instances2dict_with_polygons.py",
+      "sha": "9a640863332cf1a51333f4a9900cee13dc1239e2",
+      "mode": "100644",
+      "bytes": 2645
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/__init__.py",
+      "sha": "5c7f19c6c00a4ac3f2f2bc66f892e44bcbd72612",
+      "mode": "100755",
+      "bytes": 72
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/config/__init__.py",
+      "sha": "22a15023b1b06dad1f8c36924cdbb96bf1f5dc8d",
+      "mode": "100755",
+      "bytes": 104
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/config/defaults.py",
+      "sha": "fe83ae467bd61320b57d6573c89716f9bb683e31",
+      "mode": "100755",
+      "bytes": 17827
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/config/paths_catalog.py",
+      "sha": "efaf2735f2af56d86ce6aa0f70c8b7cc6bd90671",
+      "mode": "100755",
+      "bytes": 9738
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/ROIAlign.h",
+      "sha": "3907deab2a750a9f83f0f3ef38fee279c1445c61",
+      "mode": "100755",
+      "bytes": 1654
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/ROIPool.h",
+      "sha": "200fd7390b4629747f0ea9e16c0823ac5f099ac1",
+      "mode": "100755",
+      "bytes": 1630
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/SigmoidFocalLoss.h",
+      "sha": "308861e44774dffd89b3f5ebff7cc6c5491fe3a5",
+      "mode": "100755",
+      "bytes": 1043
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cpu/ROIAlign_cpu.cpp",
+      "sha": "d531da623997781b599a2702cdf2ec04be583bac",
+      "mode": "100755",
+      "bytes": 7941
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cpu/nms_cpu.cpp",
+      "sha": "1153dea04f032c67c41bd0d2a285376a72c5a595",
+      "mode": "100755",
+      "bytes": 2461
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cpu/vision.h",
+      "sha": "92611253616c16efdbed66318da9930b233ae09c",
+      "mode": "100755",
+      "bytes": 594
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/ROIAlign_cuda.cu",
+      "sha": "1142fb37597141122ee63161d0abd7beac510a74",
+      "mode": "100755",
+      "bytes": 12327
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/ROIPool_cuda.cu",
+      "sha": "8f072ffc2bd6de310f0d92c8c513dd9cfcc80dbc",
+      "mode": "100755",
+      "bytes": 7855
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/SigmoidFocalLoss_cuda.cu",
+      "sha": "456a5f2354ed6ab14f439ab6b3f5f8d21aff24f5",
+      "mode": "100755",
+      "bytes": 5731
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/deform_conv_cuda.cu",
+      "sha": "74f7d339900fd77f2bd63e8a8481cab372ba9e1c",
+      "mode": "100755",
+      "bytes": 28652
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/deform_conv_kernel_cuda.cu",
+      "sha": "b4f8813b431dbd67fcfab634b21e942135a10fbd",
+      "mode": "100755",
+      "bytes": 42362
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/deform_pool_cuda.cu",
+      "sha": "71f305af96037cd545b4feed501deb7ec285f574",
+      "mode": "100755",
+      "bytes": 3695
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/deform_pool_kernel_cuda.cu",
+      "sha": "127899ec68006e8b0d5c6a7fb420b34449e0b31c",
+      "mode": "100755",
+      "bytes": 16026
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/nms.cu",
+      "sha": "833d8523a5809d99a1078a144a384c864a9d8df9",
+      "mode": "100755",
+      "bytes": 4850
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/cuda/vision.h",
+      "sha": "32d3c695605eb7c36aec01740075f4d0e76a75ef",
+      "mode": "100755",
+      "bytes": 5586
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/deform_conv.h",
+      "sha": "a5930e390518c67d1a618d8be3f3eb11a2a964c0",
+      "mode": "100755",
+      "bytes": 4445
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/deform_pool.h",
+      "sha": "234223809bad726a8ecf71697b9281e75eec5288",
+      "mode": "100755",
+      "bytes": 1770
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/nms.h",
+      "sha": "312fed4a7cb7c1bc6c2345b5e5d678cc6c1a7141",
+      "mode": "100755",
+      "bytes": 716
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/csrc/vision.cpp",
+      "sha": "30971995d4aafa3bbd4f1cb00138098c139163f6",
+      "mode": "100755",
+      "bytes": 1500
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/README.md",
+      "sha": "8ae85e0567cbe71ef1f1df4137cbf549240065d2",
+      "mode": "100755",
+      "bytes": 2763
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/__init__.py",
+      "sha": "2ba1e52473f97615cc41f82aef279fff4d194527",
+      "mode": "100755",
+      "bytes": 108
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/build.py",
+      "sha": "090e631422fa24a9a3db21dba85c68070699de66",
+      "mode": "100755",
+      "bytes": 7156
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/collate_batch.py",
+      "sha": "56571f18c8f039dc53e464f1158fccd5adf1d571",
+      "mode": "100755",
+      "bytes": 942
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/__init__.py",
+      "sha": "eefa7cac130d1da9513ab23c7a8e1d7cec6b9c4b",
+      "mode": "100755",
+      "bytes": 386
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/abstract.py",
+      "sha": "c4794346971327894626fa240f0df1e604afa3a4",
+      "mode": "100755",
+      "bytes": 2309
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/cityscapes.py",
+      "sha": "f5b97841c00637e78e6fc841f1fdfc5161ac34e0",
+      "mode": "100755",
+      "bytes": 7644
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/coco.py",
+      "sha": "cc10f29d17e301ef94a7e53bf0f683478d1752ed",
+      "mode": "100755",
+      "bytes": 3783
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/concat_dataset.py",
+      "sha": "e5e087c42036f27132ca2c6e1d5252af5fee4a97",
+      "mode": "100755",
+      "bytes": 766
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/__init__.py",
+      "sha": "249643ec2c408d86441520b2a8cbe8520b42a86d",
+      "mode": "100755",
+      "bytes": 1155
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/cityscapes/__init__.py",
+      "sha": "34428cd2846e6c50fed6d11c32201948eebec7ad",
+      "mode": "100755",
+      "bytes": 522
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/cityscapes/cityscapes_eval.py",
+      "sha": "8100462fa2395dab46ef004fbcc4ae59bc878979",
+      "mode": "100755",
+      "bytes": 3502
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/cityscapes/eval_instances.py",
+      "sha": "6090edeafe1ed621110637de08f24007577c4738",
+      "mode": "100755",
+      "bytes": 37178
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/coco/__init__.py",
+      "sha": "4cb5b63672c3f745b56518bf924f877e4e178b60",
+      "mode": "100755",
+      "bytes": 1397
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/coco/abs_to_coco.py",
+      "sha": "ebfbc1266f54d6ecfa08795282ae648bfe07da3c",
+      "mode": "100755",
+      "bytes": 6795
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/coco/coco_eval.py",
+      "sha": "a8fdc280e9d421cf9eac3af58947421fd4102a51",
+      "mode": "100755",
+      "bytes": 14055
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/coco/coco_eval_wrapper.py",
+      "sha": "e3720675a11ba1a3963f920d2fd7563c0063a8e1",
+      "mode": "100755",
+      "bytes": 1507
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/voc/__init__.py",
+      "sha": "1dde6413aac50810e8c8de2d4c183bddc6363e00",
+      "mode": "100755",
+      "bytes": 505
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/evaluation/voc/voc_eval.py",
+      "sha": "6937109026bc643e919d36580b57803458b79ac6",
+      "mode": "100755",
+      "bytes": 8099
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/list_dataset.py",
+      "sha": "9058d35b3d4279048732074f4a8dbb6edd4c9ed0",
+      "mode": "100755",
+      "bytes": 943
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/datasets/voc.py",
+      "sha": "ab4075ec52b69325227c1f1a2e2809a35ba7dbc5",
+      "mode": "100755",
+      "bytes": 4168
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/samplers/__init__.py",
+      "sha": "27982cbe68c6173a911e700273f25973acbf04bd",
+      "mode": "100755",
+      "bytes": 328
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/samplers/distributed.py",
+      "sha": "27a280f9ac767e299f996c8c0e1ba4c37a4f2759",
+      "mode": "100755",
+      "bytes": 2569
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/samplers/grouped_batch_sampler.py",
+      "sha": "d72e2f0265e1016e7bbac67590075fda2bc28a55",
+      "mode": "100755",
+      "bytes": 4845
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/samplers/iteration_based_batch_sampler.py",
+      "sha": "93452b64696dc9b2cd2a347b8051729864bf9510",
+      "mode": "100755",
+      "bytes": 1164
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/transforms/__init__.py",
+      "sha": "000129717bab774e300464745aa5cbf747f82749",
+      "mode": "100755",
+      "bytes": 284
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/transforms/build.py",
+      "sha": "098da11d4870805bd5196295ed2ba8ebcffe37d2",
+      "mode": "100755",
+      "bytes": 1410
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/data/transforms/transforms.py",
+      "sha": "2d37dc72f2072fbde535056fd72203d7ea0de17e",
+      "mode": "100755",
+      "bytes": 3477
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/engine/__init__.py",
+      "sha": "5c7f19c6c00a4ac3f2f2bc66f892e44bcbd72612",
+      "mode": "100755",
+      "bytes": 72
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/engine/bbox_aug.py",
+      "sha": "4444165381d17a526c0d02f3a6f733d70bbeb622",
+      "mode": "100755",
+      "bytes": 4440
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/engine/inference.py",
+      "sha": "6bb5cacb7eb66600ee86cf48d7cc2a503f216fa8",
+      "mode": "100755",
+      "bytes": 4037
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/engine/trainer.py",
+      "sha": "5d9cae7444d3f02ba712413aad0b1c56b7e3c104",
+      "mode": "100755",
+      "bytes": 7050
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/__init__.py",
+      "sha": "0e1ccc513a8274e151107e4a09f4a0bd0f12bc9d",
+      "mode": "100755",
+      "bytes": 1327
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/_utils.py",
+      "sha": "3dabc127b221d67eae7587ab4905416fa5fcf121",
+      "mode": "100755",
+      "bytes": 1165
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/batch_norm.py",
+      "sha": "3762e49e860fe321130c8c05b9333566a558147d",
+      "mode": "100755",
+      "bytes": 1094
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/dcn/__init__.py",
+      "sha": "bb5af25d45fd8b80a347566ecef1f9cf77d3da48",
+      "mode": "100755",
+      "bytes": 101
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/dcn/deform_conv_func.py",
+      "sha": "388bacf12d860c4d056dde0076400209802bb4e1",
+      "mode": "100755",
+      "bytes": 8309
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/dcn/deform_conv_module.py",
+      "sha": "e6b58c8407978e020821436398c6faaf1f10940f",
+      "mode": "100755",
+      "bytes": 5802
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/dcn/deform_pool_func.py",
+      "sha": "e083b002ec13fda353b98f513fce96911eab0c75",
+      "mode": "100755",
+      "bytes": 2595
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/dcn/deform_pool_module.py",
+      "sha": "bab6c2604da89430f759c67c3659b6d9f474ed04",
+      "mode": "100755",
+      "bytes": 6307
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/misc.py",
+      "sha": "8711324199e32bac9092df44bf855fbdb884db53",
+      "mode": "100755",
+      "bytes": 6661
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/nms.py",
+      "sha": "813d30173940053affca587efc2dbb7938bd7406",
+      "mode": "100755",
+      "bytes": 486
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/roi_align.py",
+      "sha": "ec797ed25598dde1af4d5243101b15b3a7d9cf0c",
+      "mode": "100755",
+      "bytes": 2154
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/roi_pool.py",
+      "sha": "5863390764b182962d6e2bd27c52282f8a3dd82b",
+      "mode": "100755",
+      "bytes": 1900
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/sigmoid_focal_loss.py",
+      "sha": "22b8018dfb3814f4d4ec25b957ea89cc46422d06",
+      "mode": "100755",
+      "bytes": 2300
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/layers/smooth_l1_loss.py",
+      "sha": "9c4664bb47b731eb087aa777d6f9a4b28fddd03a",
+      "mode": "100755",
+      "bytes": 481
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/backbone/__init__.py",
+      "sha": "537ebe56e683f4c665bb9b60fed9a1811645d8e5",
+      "mode": "100755",
+      "bytes": 129
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/backbone/backbone.py",
+      "sha": "6033d6fe0e2561d09c129952f6e325d0f3fda782",
+      "mode": "100755",
+      "bytes": 2759
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/backbone/fbnet.py",
+      "sha": "0d8cf1522f61dd77c4c8617a1555a004509e4352",
+      "mode": "100755",
+      "bytes": 7845
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/backbone/fbnet_builder.py",
+      "sha": "112a04074c31307d9080e0bf61115f79d4a9e0d4",
+      "mode": "100755",
+      "bytes": 24964
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/backbone/fbnet_modeldef.py",
+      "sha": "fb1c96b3a4dbe735682ae81361ee0efed75cbb25",
+      "mode": "100755",
+      "bytes": 5985
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/backbone/fpn.py",
+      "sha": "edf4d04b7012ce68a5db816df11ffae1b70cb83a",
+      "mode": "100755",
+      "bytes": 3939
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/backbone/resnet.py",
+      "sha": "3fd2d41e7ca3c8ae4615fdf87334a76ef535b621",
+      "mode": "100755",
+      "bytes": 14182
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/balanced_positive_negative_sampler.py",
+      "sha": "52a332d41f06ceb1262e5de59f1e2ef112d92c87",
+      "mode": "100755",
+      "bytes": 2716
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/box_coder.py",
+      "sha": "46a4acb3247003da2e6e24a4d28deb86de7d7aae",
+      "mode": "100755",
+      "bytes": 3367
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/detector/__init__.py",
+      "sha": "ff421e281e16e6623bab2551b242ea003d1f2166",
+      "mode": "100755",
+      "bytes": 117
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/detector/detectors.py",
+      "sha": "af2100cac15830cd60be5911aa15d0d7c9309a17",
+      "mode": "100755",
+      "bytes": 324
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/detector/generalized_rcnn.py",
+      "sha": "38dfd3af2a0d1a77423054c3d05a85af93fcfb02",
+      "mode": "100755",
+      "bytes": 2231
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/make_layers.py",
+      "sha": "049aee6d13ae9d9c17440655cbde0a09a6e21918",
+      "mode": "100755",
+      "bytes": 3557
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/matcher.py",
+      "sha": "35ec5f1fe819526055c10607f05d47ac88277de6",
+      "mode": "100755",
+      "bytes": 5129
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/poolers.py",
+      "sha": "519440e79c39bb54a3a5a8969923b765ceae8c9a",
+      "mode": "100755",
+      "bytes": 4561
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/registry.py",
+      "sha": "e14fb118c458d0ba97d2a699be3004c6bdd3913c",
+      "mode": "100755",
+      "bytes": 400
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/box_head/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/box_head/box_head.py",
+      "sha": "14fdfd87cbbab07888089837719f16311ef95e82",
+      "mode": "100755",
+      "bytes": 2957
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/box_head/inference.py",
+      "sha": "818d7b4fd48de5c713d7cad6f9910c096cb2434e",
+      "mode": "100755",
+      "bytes": 6695
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/box_head/loss.py",
+      "sha": "a1fdd2308fe7bc0680517b361148ae0dde0d2d90",
+      "mode": "100755",
+      "bytes": 7059
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/box_head/roi_box_feature_extractors.py",
+      "sha": "e477147462937f72280a7ec73cf8226647f47bf7",
+      "mode": "100755",
+      "bytes": 5404
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/box_head/roi_box_predictors.py",
+      "sha": "66ee4ace585cff5ea2933553d3e800f03757eba9",
+      "mode": "100755",
+      "bytes": 2295
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/keypoint_head/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/keypoint_head/inference.py",
+      "sha": "1f6fe2be3efb883ebd7fe86ccfd00377f1e55c5c",
+      "mode": "100755",
+      "bytes": 4468
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/keypoint_head/keypoint_head.py",
+      "sha": "5a842cad3f37343c7906cc30e86388513f9ba521",
+      "mode": "100755",
+      "bytes": 2057
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/keypoint_head/loss.py",
+      "sha": "5c0c7ac397b96804d18b5cbb032c7d544ed8f1e6",
+      "mode": "100755",
+      "bytes": 7103
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/keypoint_head/roi_keypoint_feature_extractors.py",
+      "sha": "952ae81c97117df349e1910df08cfe82e87c193a",
+      "mode": "100755",
+      "bytes": 1892
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/keypoint_head/roi_keypoint_predictors.py",
+      "sha": "7193efc25b5204e6f7f549a1a073111dff935473",
+      "mode": "100755",
+      "bytes": 1273
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/mask_head/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/mask_head/inference.py",
+      "sha": "953bb520ca0d049afde63459d589a41353808c62",
+      "mode": "100755",
+      "bytes": 6698
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/mask_head/loss.py",
+      "sha": "d4c5e3621b030db0b769330c98831e7ea9c5411c",
+      "mode": "100755",
+      "bytes": 5367
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/mask_head/mask_head.py",
+      "sha": "a9ce245b618287f6dfe1730db83b625094b0592e",
+      "mode": "100755",
+      "bytes": 3126
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/mask_head/roi_mask_feature_extractors.py",
+      "sha": "117edc4cc2b7af3758e14e88ef509b7370a30323",
+      "mode": "100755",
+      "bytes": 2502
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/mask_head/roi_mask_predictors.py",
+      "sha": "c954e332eb0288c168fa3467f34d103b059254c0",
+      "mode": "100755",
+      "bytes": 2229
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/roi_heads/roi_heads.py",
+      "sha": "99ed7b981cd70cdcff7b8fce45ff663b05d1cff2",
+      "mode": "100755",
+      "bytes": 3269
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/__init__.py",
+      "sha": "b01f30cfddd8ed97d5a39f55641fbc929297d885",
+      "mode": "100755",
+      "bytes": 101
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/anchor_generator.py",
+      "sha": "413f5bed929b667fcd981876a4292845bd017567",
+      "mode": "100755",
+      "bytes": 9947
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/inference.py",
+      "sha": "5f2eb1742f7698e3ca3847133b22e0478164d624",
+      "mode": "100755",
+      "bytes": 7758
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/loss.py",
+      "sha": "11e83b392ef56a0bb95c8276d2824b4c274ec86b",
+      "mode": "100755",
+      "bytes": 5775
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/retinanet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/retinanet/inference.py",
+      "sha": "2ff3a1482a63f247154a8d003d52f49db78d438f",
+      "mode": "100755",
+      "bytes": 6865
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/retinanet/loss.py",
+      "sha": "080e2153ba59e90e620f30a5adc5426a1551e4e8",
+      "mode": "100755",
+      "bytes": 3484
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/retinanet/retinanet.py",
+      "sha": "1599b29b2e9bbb626b31d652022fbbd034bf5e30",
+      "mode": "100755",
+      "bytes": 5301
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/rpn.py",
+      "sha": "c279a232f1369eb887995583ab958a4ce1a6e860",
+      "mode": "100755",
+      "bytes": 7616
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/rpn/utils.py",
+      "sha": "37a9ca6f228ac4315746a234533edbdd9fa73569",
+      "mode": "100755",
+      "bytes": 1679
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/modeling/utils.py",
+      "sha": "5b1d79a812ab3db034cf817583281c006b11b90a",
+      "mode": "100755",
+      "bytes": 400
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/solver/__init__.py",
+      "sha": "75f40530cccb6b989d33193de92a6c26a07cf751",
+      "mode": "100755",
+      "bytes": 187
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/solver/build.py",
+      "sha": "865a4ec8d1b3d996b0618e3b2b77bd1b44acfa96",
+      "mode": "100755",
+      "bytes": 976
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/solver/lr_scheduler.py",
+      "sha": "d7d45b6c6f98e66a5da5b8b84a50258a517bb1e4",
+      "mode": "100755",
+      "bytes": 1817
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/structures/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/structures/bounding_box.py",
+      "sha": "25791d578c9e473e0a10a3b1d074a4252972eee5",
+      "mode": "100755",
+      "bytes": 9645
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/structures/boxlist_ops.py",
+      "sha": "02dcaf121ea588900170962a5a981548bd19207a",
+      "mode": "100755",
+      "bytes": 3716
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/structures/image_list.py",
+      "sha": "590b87a65a23aa94234022bcc530cb00e1e25b47",
+      "mode": "100755",
+      "bytes": 2485
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/structures/keypoint.py",
+      "sha": "a6881f72f4f757855105638f2f7a9fca81760bb7",
+      "mode": "100755",
+      "bytes": 6555
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/structures/segmentation_mask.py",
+      "sha": "84ef9dbc93d79a082161ae7c4c0a5046652e78d3",
+      "mode": "100755",
+      "bytes": 18778
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/README.md",
+      "sha": "9765b24a730b77556104187ac3ef5439ab0859fd",
+      "mode": "100755",
+      "bytes": 175
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/c2_model_loading.py",
+      "sha": "cbf4c050ab51973cb0a6d5ac57fe7b6f9581ceec",
+      "mode": "100755",
+      "bytes": 8333
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/checkpoint.py",
+      "sha": "2af2565ed7577bf6348902133c6300c99a2ab4c0",
+      "mode": "100755",
+      "bytes": 4836
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/collect_env.py",
+      "sha": "2d0641dda61c9950cb54d0552106246248e571ef",
+      "mode": "100755",
+      "bytes": 338
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/comm.py",
+      "sha": "669f208ad36a446412df6de2d5931199a02bccd8",
+      "mode": "100755",
+      "bytes": 3372
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/cv2_util.py",
+      "sha": "0bbc0fb2d08337bfd8242cbedd514a41d8d7353f",
+      "mode": "100755",
+      "bytes": 640
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/env.py",
+      "sha": "1c7db32e41ec266ead9734f90d0173b4feff61ef",
+      "mode": "100755",
+      "bytes": 1249
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/imports.py",
+      "sha": "53e27e2bcfd6d9dd57579f48d42811072daf0df5",
+      "mode": "100755",
+      "bytes": 843
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/logger.py",
+      "sha": "13847a3a76b481e132190ee0757b3539fb8981ae",
+      "mode": "100755",
+      "bytes": 783
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/metric_logger.py",
+      "sha": "5e37a72ea4b4c85546de98210295a6adb134a297",
+      "mode": "100755",
+      "bytes": 1862
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/miscellaneous.py",
+      "sha": "ce1c279bf64025cff677eee113797523a109ae00",
+      "mode": "100755",
+      "bytes": 1151
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/model_serialization.py",
+      "sha": "a95ad8b2a7a787d62dc3ea580b2dfd30e358da28",
+      "mode": "100755",
+      "bytes": 3464
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/model_zoo.py",
+      "sha": "2128ad7bb54fa5d7aeb58a4bc87e4a1ed636692a",
+      "mode": "100755",
+      "bytes": 3045
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/registry.py",
+      "sha": "c3204e14148fe3341307c5d24ba9154c07449511",
+      "mode": "100755",
+      "bytes": 1385
+    },
+    {
+      "path": "tools/cityscapes/maskrcnn_benchmark/utils/timer.py",
+      "sha": "935af1a30811abd81de29afd2cfec6cf6880cc5e",
+      "mode": "100755",
+      "bytes": 1127
+    },
+    {
+      "path": "tools/kitti/convert_kitti_to_coco.py",
+      "sha": "e88f1d8dadf9494916250c6f3ad1072db76d4145",
+      "mode": "100755",
+      "bytes": 4176
+    },
+    {
+      "path": "tools/test_net.py",
+      "sha": "24e99ac1f03734dd0574e95b43a95c721e655fe8",
+      "mode": "100644",
+      "bytes": 3739
+    },
+    {
+      "path": "tools/test_net_batch.py",
+      "sha": "f2e25d0ca95c3484809afcc22a66f894b7a186fc",
+      "mode": "100644",
+      "bytes": 3785
+    },
+    {
+      "path": "tools/train_net-img.py",
+      "sha": "41c15f7fab58ec7e699b32c04da0e46b9ecc6f83",
+      "mode": "100644",
+      "bytes": 6795
+    },
+    {
+      "path": "tools/train_net-ins.py",
+      "sha": "f75fac22e87e9ec6e668b5347f5d56f9dbd8c885",
+      "mode": "100644",
+      "bytes": 6956
+    },
+    {
+      "path": "tools/train_net.py",
+      "sha": "ed2ce66ea4b2ae3e5fa1fd3bd515a01fa9b6a525",
+      "mode": "100644",
+      "bytes": 6674
+    },
+    {
+      "path": "tools/train_net_triplet.py",
+      "sha": "777bf520964527a95a30c6aa02527097e7a0979d",
+      "mode": "100644",
+      "bytes": 10767
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
   "provenance_file": "SOURCE.md"
 }
