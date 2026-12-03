@@ -1,0 +1,6 @@
+Original source: https://github.com/tileb1/global-local-self-distillation
+Resolved source: https://github.com/tileb1/global-local-self-distillation
+Imported upstream SHA: 7de2526ca965124d14d901f519a9b3324df21006
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

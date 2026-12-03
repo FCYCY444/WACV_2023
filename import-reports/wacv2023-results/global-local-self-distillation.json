@@ -1,0 +1,1218 @@
+{
+  "folder": "global-local-self-distillation",
+  "repo": "tileb1/global-local-self-distillation",
+  "resolved_repo": "tileb1/global-local-self-distillation",
+  "status": "imported",
+  "upstream_commit": "7de2526ca965124d14d901f519a9b3324df21006",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "c05dbfc156cc2bca47750d36f9742f79607ceafddbe506c4bb45e06558634f55",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 199,
+  "code_file_count": 41,
+  "source_bytes": 855172,
+  "example_file": "main_global_local_self_distillation.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "1fd32ff95cc88e7eaa713719a3d526165ccedf6c",
+      "mode": "100644",
+      "bytes": 22
+    },
+    {
+      "path": "LICENSE",
+      "sha": "29050b3cf49d8e782bc5cc8d867a2650152f2665",
+      "mode": "100644",
+      "bytes": 1082
+    },
+    {
+      "path": "README.md",
+      "sha": "4f5d9e3ce877bc80e191d92e70b7672161c6baca",
+      "mode": "100644",
+      "bytes": 2411
+    },
+    {
+      "path": "config/__init__.py",
+      "sha": "d428737d5837cd55984d960f58a8c7f90fba1ba3",
+      "mode": "100644",
+      "bytes": 180
+    },
+    {
+      "path": "config/default.py",
+      "sha": "e2da3f9c67353847eed51da696d233b8a4a54a31",
+      "mode": "100644",
+      "bytes": 8007
+    },
+    {
+      "path": "config/models.py",
+      "sha": "c3c298bc1454e95b668b680a4aa85b7ff56f1e3e",
+      "mode": "100644",
+      "bytes": 2701
+    },
+    {
+      "path": "datasets/__init__.py",
+      "sha": "7cdb5d0b0f7f164b033ebe74e10d813a3c3bf363",
+      "mode": "100644",
+      "bytes": 38
+    },
+    {
+      "path": "datasets/blob_storage.py",
+      "sha": "c5954e4a85a573dc5aed5d26cc5b0b08295c48fb",
+      "mode": "100644",
+      "bytes": 6868
+    },
+    {
+      "path": "datasets/build.py",
+      "sha": "4b45bd94cdac8e86819c70cd9d257d4a3cd48d8a",
+      "mode": "100644",
+      "bytes": 12779
+    },
+    {
+      "path": "datasets/comm.py",
+      "sha": "9a6e3e0e33bc9927df0eb4bc3a69ba2c93b4f33f",
+      "mode": "100644",
+      "bytes": 3973
+    },
+    {
+      "path": "datasets/samplers/__init__.py",
+      "sha": "1a0fe45f8d23aa5328a95e920af83a856065a34d",
+      "mode": "100644",
+      "bytes": 227
+    },
+    {
+      "path": "datasets/samplers/class_aware_sampler.py",
+      "sha": "35a552828c9a93d153afbfe0d75c14d3aaee1d78",
+      "mode": "100644",
+      "bytes": 7973
+    },
+    {
+      "path": "datasets/samplers/distributed_chunk_sampler.py",
+      "sha": "ec34d9856821affb98947582a1dffc57c15636d8",
+      "mode": "100644",
+      "bytes": 7686
+    },
+    {
+      "path": "datasets/samplers/ra_sampler.py",
+      "sha": "d3bd0dbfa422c398f7482f4aa113c3fc4cde58be",
+      "mode": "100644",
+      "bytes": 2425
+    },
+    {
+      "path": "datasets/tsv.py",
+      "sha": "d8a93090dcf21fbd19480f94a8a773c9441e4c88",
+      "mode": "100644",
+      "bytes": 8447
+    },
+    {
+      "path": "datasets/tsv_file.py",
+      "sha": "8e1775429f1c45287b7b805010530feee786f669",
+      "mode": "100644",
+      "bytes": 9606
+    },
+    {
+      "path": "datasets/tsv_openimage.py",
+      "sha": "7bf648a77b5745293150e30545b109c134535f8e",
+      "mode": "100644",
+      "bytes": 3472
+    },
+    {
+      "path": "datasets/zipdata.py",
+      "sha": "716c282060cbc71ab5589a8120522a8786b3ed3c",
+      "mode": "100644",
+      "bytes": 3451
+    },
+    {
+      "path": "experiments/imagenet/base/aug4-w5c300-bnwd0.yaml",
+      "sha": "f384994169dde1b814b102d09833036736fe62c2",
+      "mode": "100644",
+      "bytes": 703
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/res_stem/s1_rpe_w14.yaml",
+      "sha": "6bd0a0df374506d614313c5b0ba06ff7ba2117af",
+      "mode": "100644",
+      "bytes": 80
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/res_stem/s1_w14.yaml",
+      "sha": "e172df918cbabdaaac7e3be8f984df1169267c36",
+      "mode": "100644",
+      "bytes": 1617
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/res_stem/s3_rpe_w14.yaml",
+      "sha": "393c90a96707dc88c30b722f7f23bbc506a81926",
+      "mode": "100644",
+      "bytes": 80
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/res_stem/s3_w14.yaml",
+      "sha": "ca1bd925c81d169fa31e5e275857c2841af1aac9",
+      "mode": "100644",
+      "bytes": 1618
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s1.yaml",
+      "sha": "176ea8974b06ae7ec23c716d8c79e37d6aad7fd9",
+      "mode": "100644",
+      "bytes": 1602
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s1_rpe.yaml",
+      "sha": "121bb5d133672320c70c4c7a8d3838f62c7122db",
+      "mode": "100644",
+      "bytes": 84
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s1_rpe_shift.yaml",
+      "sha": "b952fcece2d94421fad2eead47b6b000e4abc092",
+      "mode": "100644",
+      "bytes": 112
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s1_shift.yaml",
+      "sha": "9d1185db024dc07490c3651706aec6353fbf913c",
+      "mode": "100644",
+      "bytes": 88
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s3.yaml",
+      "sha": "04b960f0f10d00596e352d6179f98ad3ff718819",
+      "mode": "100644",
+      "bytes": 1595
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s3_rpe.yaml",
+      "sha": "0c96ddd9825c2e1f1d980187ec5da4636b0872fb",
+      "mode": "100644",
+      "bytes": 76
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s3_rpe_shift.yaml",
+      "sha": "53e82cf57e19a5a1a775010fc74cec0bbee3e5ca",
+      "mode": "100644",
+      "bytes": 112
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s3_rpe_vil_receipe.yaml",
+      "sha": "6672355ceb03f8af4959fd38e87bf225624c55c5",
+      "mode": "100644",
+      "bytes": 267
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/s3_shift.yaml",
+      "sha": "893ccb00c52f7d2cc35cff9a90e790c655b584ad",
+      "mode": "100644",
+      "bytes": 88
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/win_size/s1.yaml",
+      "sha": "3a338b4d7216dbb4e9ba9be97ad55a12a4141502",
+      "mode": "100644",
+      "bytes": 1598
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/win_size/s1_rpe.yaml",
+      "sha": "14b16a71a02fcfae2f0bbcee1d0bd66241e0d844",
+      "mode": "100644",
+      "bytes": 76
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/win_size/s3.yaml",
+      "sha": "6e205230c1d27bfcb5606b54bb8a97fdc02b7e33",
+      "mode": "100644",
+      "bytes": 1599
+    },
+    {
+      "path": "experiments/imagenet/cvt_v4/win_size/s3_rpe.yaml",
+      "sha": "0c96ddd9825c2e1f1d980187ec5da4636b0872fb",
+      "mode": "100644",
+      "bytes": 76
+    },
+    {
+      "path": "experiments/imagenet/swin/swin_base_patch4_window14_224.yaml",
+      "sha": "791d5d7f36e9443e2669e30b58cacf4df1fcea6f",
+      "mode": "100644",
+      "bytes": 1389
+    },
+    {
+      "path": "experiments/imagenet/swin/swin_base_patch4_window7_224.yaml",
+      "sha": "0b203817060d3309abeb8ce1d28f603b5413dc08",
+      "mode": "100644",
+      "bytes": 1388
+    },
+    {
+      "path": "experiments/imagenet/swin/swin_large_patch4_window7_224.yaml",
+      "sha": "710dd72d325cfe2451fb6f5744c4fb9ab0330375",
+      "mode": "100644",
+      "bytes": 1389
+    },
+    {
+      "path": "experiments/imagenet/swin/swin_small_patch4_window14_224.yaml",
+      "sha": "713ccf7e233fce793ca8fe019e4428f982e1c7da",
+      "mode": "100644",
+      "bytes": 1388
+    },
+    {
+      "path": "experiments/imagenet/swin/swin_small_patch4_window7_224.yaml",
+      "sha": "88d37b3c640aba6cc748bb07b5bd8c3387dd58c1",
+      "mode": "100644",
+      "bytes": 1387
+    },
+    {
+      "path": "experiments/imagenet/swin/swin_tiny_patch4_window14_224.yaml",
+      "sha": "9d7323b52e20e810e056cd358f8b4c16845733ba",
+      "mode": "100644",
+      "bytes": 1398
+    },
+    {
+      "path": "experiments/imagenet/swin/swin_tiny_patch4_window7_224.yaml",
+      "sha": "7438dd530bf6e9d76f92621469c9bd6c115a5e0e",
+      "mode": "100644",
+      "bytes": 1397
+    },
+    {
+      "path": "experiments/imagenet/vil/vil_small/base.yaml",
+      "sha": "60a23e831579454e97a18f999da45e2ab521b405",
+      "mode": "100644",
+      "bytes": 1590
+    },
+    {
+      "path": "experiments/imagenet/vil/vil_tiny/base.yaml",
+      "sha": "acc25621520379178dfd7667379101c98fa939d6",
+      "mode": "100644",
+      "bytes": 1479
+    },
+    {
+      "path": "experiments/imagenet/vit/ablation/attn_drop/s16_attn_drop0.yaml",
+      "sha": "15307ba9b38d9a7fc7ecee36d7601479ab5e708c",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "experiments/imagenet/vit/ablation/cls_token/gap.yaml",
+      "sha": "523ef8767d4510898fb81e0e947a796f5c5261a1",
+      "mode": "100644",
+      "bytes": 97
+    },
+    {
+      "path": "experiments/imagenet/vit/ablation/cls_token/s16_224_aug4_w5c300_adamW0.003wd0.05bnwd0.yaml",
+      "sha": "1a95444a3b32db9cea3878572dd1df1735f55131",
+      "mode": "100644",
+      "bytes": 873
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/b16_224_aug4_w5c300_adamW0.0001wd0.03bnwd0.yaml",
+      "sha": "7929764496981490a53043486185dbc22c5732ad",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/b16_224_aug4_w5c300_adamW0.002wd0.05bnwd0.yaml",
+      "sha": "769fd974fd5cf4401b751d015a43dbe90a637877",
+      "mode": "100644",
+      "bytes": 76
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/b16_224_aug4_w5c300_adamW0.003wd0.03bnwd0.yaml",
+      "sha": "94000588cfaf2767d8a5c53e994380df3fb2a2e4",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/b16_224_aug4_w5c300_adamW0.003wd0.05bnwd0.yaml",
+      "sha": "2c939eb644e04ecbee0cff325b26ebd4cb25b708",
+      "mode": "100644",
+      "bytes": 297
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/b16dp0.2_224_aug4_w5c300_adamW0.002wd0.05bnwd0.yaml",
+      "sha": "de1ea869b16dadb7075f659548e5a704d0311fca",
+      "mode": "100644",
+      "bytes": 115
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug1_w5c300_adam0.003wd0.3.yaml",
+      "sha": "32079de707eb5fbe7351010e6905b83e30844c95",
+      "mode": "100644",
+      "bytes": 769
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug2_ls0.1_w5c300_adam0.003wd0.3.yaml",
+      "sha": "5b1572c0e13229c576f18ee45689cc25d32b6689",
+      "mode": "100644",
+      "bytes": 97
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug2_w5c300_adam0.003wd0.3.yaml",
+      "sha": "df6bf7a11b2aa3881e1c261c0a0559dd6682c279",
+      "mode": "100644",
+      "bytes": 68
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug3_w5c300_adamW0.003wd0.03bnwd0.yaml",
+      "sha": "3a5c3accc22b2465c2c3995fe711be663b82d9d8",
+      "mode": "100644",
+      "bytes": 106
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adam0.003wd0.3.yaml",
+      "sha": "d78a04d033a78a7ed18ebd7306912dd7c425a7ee",
+      "mode": "100644",
+      "bytes": 129
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adam0.003wd0.3bnwd0.yaml",
+      "sha": "fbdb214383ff1ca6b6d8329b90b214b4941e1f88",
+      "mode": "100644",
+      "bytes": 83
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adam0.003wd0.yaml",
+      "sha": "58dd0cea0afa98eac0217d66bb7cbe21ea5a3a9d",
+      "mode": "100644",
+      "bytes": 67
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adam0.003wd0_clip.yaml",
+      "sha": "0d01a01dd19a9b505f1d47e1476232f29fbd145e",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.0001wd0.03bnwd0.yaml",
+      "sha": "fd310f719c452e864fc34c203fcd88ddc18294de",
+      "mode": "100644",
+      "bytes": 87
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.00025wd0.03bnwd0.yaml",
+      "sha": "45756dd8e68952aea611b6c972af84e9a64d69d1",
+      "mode": "100644",
+      "bytes": 88
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.0005wd0.03bnwd0.yaml",
+      "sha": "b1577c7fda3a3ed35717111907e8c8e1db81d6a6",
+      "mode": "100644",
+      "bytes": 87
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.0005wd0.05bnwd0.yaml",
+      "sha": "76f9af1b8313b90cd92f3f5bd92668f6341fa52e",
+      "mode": "100644",
+      "bytes": 87
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.001wd0.03bnwd0.yaml",
+      "sha": "c17f83c8ff26d290012fd7459a40f997f1fb8ffe",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.001wd0.05bnwd0.yaml",
+      "sha": "1a58f644f11ed6b67232a3a86c39cfa71e640022",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.002wd0.05bnwd0.yaml",
+      "sha": "5ccdfae2a569387f28e678fc880a8e55a8a88c92",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.003wd0.0001bnwd0.yaml",
+      "sha": "8c2c8473bd0ba18221cdacb17779da049ef7f163",
+      "mode": "100644",
+      "bytes": 76
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.003wd0.03bnwd0.yaml",
+      "sha": "123614184c519636385e8cdc8d872dee09a73133",
+      "mode": "100644",
+      "bytes": 74
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.003wd0.05bnwd0.yaml",
+      "sha": "a3e1ab0516d1c9e076557f420436d6146d1edd36",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.003wd0.1bnwd0.yaml",
+      "sha": "eccfc4f2449d17b644083b3c3e35b0646a457f9e",
+      "mode": "100644",
+      "bytes": 103
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.003wd0.3bnwd0.yaml",
+      "sha": "c8da589c161be8ab2727d5b7057e9b1026ea5fbb",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.003wd0.yaml",
+      "sha": "1ae3f8d2a52b800c6839a530a87802bc1f799878",
+      "mode": "100644",
+      "bytes": 73
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_adamW0.005wd0.05bnwd0.yaml",
+      "sha": "c50abcb8595d47ef6065078e7b0e510b25685f80",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_sgd0.1wd0.3bnwd0.yaml",
+      "sha": "ca78fd3741cca56dc42cfcf17ecb8dfa4a790ab3",
+      "mode": "100644",
+      "bytes": 132
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/s16_224_aug4_w5c300_sgd0.1wd1e-4bnwd0.yaml",
+      "sha": "e90a29af64d6f39faff7b403b337c80c50061510",
+      "mode": "100644",
+      "bytes": 135
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/ss16_224_aug4_w5c300_adamW0.00025wd0.03bnwd0.yaml",
+      "sha": "813b433100736246f1c12b2ddbef479a3ae12c8d",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "experiments/imagenet/vit/archived/ss16_224_aug4_w5c300_adamW0.003wd0.05bnwd0.yaml",
+      "sha": "519dae69e3e85d64bbf3f48f38c7b5650f400216",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "experiments/imagenet/vit/base/b16_224_aug4_w5c300_adamW0.003wd0.05bnwd0.yaml",
+      "sha": "ef89d46e404a9ae199d6519cde06e35779de86ec",
+      "mode": "100644",
+      "bytes": 875
+    },
+    {
+      "path": "experiments/imagenet/vit/base/s16_224_aug4_w5c300_adamW0.003wd0.05bnwd0.yaml",
+      "sha": "1a95444a3b32db9cea3878572dd1df1735f55131",
+      "mode": "100644",
+      "bytes": 873
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/ablation_mlp_factor/small-norm-embed-mlp_r1.yaml",
+      "sha": "5dc12b58cbe11f8ac0e4d4c03587e08b30a62ebe",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/ablation_mlp_factor/small-norm-embed-mlp_r1_5.yaml",
+      "sha": "71d3f1b54d8c39897d94270745e2b7c12734db05",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/ablation_mlp_factor/small-norm-embed-mlp_r2.yaml",
+      "sha": "e21139714916d93fea7d4531778c348513a30c08",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/ablation_mlp_factor/small-norm-embed-mlp_r3.yaml",
+      "sha": "5d012940bc9df00060a88a03ed81fbf5b270a8c6",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/ablation_mlp_factor/small-norm-embed-mlp_r5e-1.yaml",
+      "sha": "db03be896e927e83bcab558c29de409be0cea5ae",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/archived/small-axial.yaml",
+      "sha": "d34159eb0e3441b70c65560c8a47176bf48673ab",
+      "mode": "100644",
+      "bytes": 1439
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/archived/small-axial_fullcls.yaml",
+      "sha": "72800aa46239898f98a4eba1d8e5e6f8b0017478",
+      "mode": "100644",
+      "bytes": 1438
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/archived/small-axial_interproj0_fullcls.yaml",
+      "sha": "98cb677eedd2a81bfa5bc851e8bb11abddb068d7",
+      "mode": "100644",
+      "bytes": 1439
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/archived/small-axial_interproj0_shareqkv1_fullcls.yaml",
+      "sha": "8c924e9a07efd6e880fc9fe512154aee441157d1",
+      "mode": "100644",
+      "bytes": 1438
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/archived/small-axial_shareqkv1_fullcls.yaml",
+      "sha": "d2981a472e6fb746bbdd4b53d3ba2f1a18c77d1e",
+      "mode": "100644",
+      "bytes": 1437
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/small-axial_res_ln.yaml",
+      "sha": "d2fbfa439238bdedb38477bd363f2ae257d6a2c8",
+      "mode": "100644",
+      "bytes": 1547
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/small-axial_res_ln_fullcls.yaml",
+      "sha": "1a589949b8eee226775e56c71b2b48ce65454e62",
+      "mode": "100644",
+      "bytes": 227
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/small-axial_res_ln_sharenormqkv_fullcls.yaml",
+      "sha": "4011b924139a667bc2f88391a521f484d53f86ca",
+      "mode": "100644",
+      "bytes": 249
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/axial/small-axial_res_ln_sharenormqkvproj_fullcls.yaml",
+      "sha": "399d9581499e2ea70e59cbd8e636f9346af3abe9",
+      "mode": "100644",
+      "bytes": 272
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/base-finetune.yaml",
+      "sha": "26cf9f77cd9194da894265fb530e972295d0b711",
+      "mode": "100644",
+      "bytes": 934
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/base-norm-embed-ra.yaml",
+      "sha": "89be6fd1aaa243312968d9be3a9230b01f35d512",
+      "mode": "100644",
+      "bytes": 59
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/base-post-norm-ra.yaml",
+      "sha": "6127e495d93d6d8f6658182ec78053c192b99998",
+      "mode": "100644",
+      "bytes": 58
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/base-ra-lnwd0.yaml",
+      "sha": "9e6b0500e7783209a78e1c7470ab75e7551dad95",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/base-ra-timm-optim.yaml",
+      "sha": "6a2b95b919577925352d9fe29ef2e00d4f2ae3f2",
+      "mode": "100644",
+      "bytes": 126
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/base-ra.yaml",
+      "sha": "cf0f5192873aedcd7c2cecb41d36e97a6aa69090",
+      "mode": "100644",
+      "bytes": 117
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/base.yaml",
+      "sha": "d31fbad5005994216b7214baecaa6742dc2ae721",
+      "mode": "100644",
+      "bytes": 1292
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/criss_cross/small-norm-embed-cc.yaml",
+      "sha": "b1d868779b7cd28a1de50777fb8f25365939252f",
+      "mode": "100644",
+      "bytes": 1509
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/criss_cross/small-norm-embed-share_cc.yaml",
+      "sha": "e0190dfade4acd338c64ecd7173bda8e777fd775",
+      "mode": "100644",
+      "bytes": 238
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/delight/small-norm-embed-delight_r2g1_r2g1.yaml",
+      "sha": "dd2f6653c8ff3e5f2ee34b0ea0a1682a0208043a",
+      "mode": "100644",
+      "bytes": 207
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/delight/small-norm-embed-delight_r4g3.yaml",
+      "sha": "e29c6e419f92943f713ed32e69b09792daa86566",
+      "mode": "100644",
+      "bytes": 207
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/delight/small-norm-embed-delight_r4g3_winoutproj.yaml",
+      "sha": "65acf7b306c556b47c21f0c5b5bc3e9798f6264e",
+      "mode": "100644",
+      "bytes": 323
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/delight/small-norm-embed-delight_r4g3_woutproj.yaml",
+      "sha": "db4bba7d4170daafacb9ee3f48152ff21f28ba8e",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/delight/small-norm-embed-delight_r4g6.yaml",
+      "sha": "fcc9d7286f91a61877f10edb0370151968581e98",
+      "mode": "100644",
+      "bytes": 207
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-3sf_freeze_3_2avgsfsf_finetune.yaml",
+      "sha": "374361274bc6a3cbc756e2ddcebd6355dffff1ea",
+      "mode": "100644",
+      "bytes": 835
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-3sf_freeze_9avgs_finetune.yaml",
+      "sha": "40431cf0b1ed5901a8acbd3305777c4faf9166af",
+      "mode": "100644",
+      "bytes": 939
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-3sf_freeze_9avgsf_finetune.yaml",
+      "sha": "5ed255098390841bc62e22db5a0ee815fe69d90e",
+      "mode": "100644",
+      "bytes": 844
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-6sf_6avgsf_finetune.yaml",
+      "sha": "f4f31a00ab46591bbb9e34b548508923d502bcaa",
+      "mode": "100644",
+      "bytes": 709
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-6sf_freeze_2avgsf_sf_2avgsf_sf_finetune.yaml",
+      "sha": "6f28a0f6b832bbfeb634be3b8bf690cfd2a1880d",
+      "mode": "100644",
+      "bytes": 875
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-6sf_freeze_6avgs_finetune.yaml",
+      "sha": "5a8aa69b4d09421c9ff4e414a1cda8fb3cd082a1",
+      "mode": "100644",
+      "bytes": 974
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-6sf_freeze_6avgsa_finetune.yaml",
+      "sha": "c6fa6f3d5b8137b1200f014eb7fbf28f7109be93",
+      "mode": "100644",
+      "bytes": 978
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-6sf_freeze_6avgsaf_finetune.yaml",
+      "sha": "43aa03db73e439012a8d19c809ed86029416b699",
+      "mode": "100644",
+      "bytes": 886
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-6sf_freeze_6avgsf_finetune.yaml",
+      "sha": "85cc58fedc0f0fd95882abdef25b3a7c32f25382",
+      "mode": "100644",
+      "bytes": 882
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-6sf_freeze_avgs_f_s_avgs_f_avgs_finetune.yaml",
+      "sha": "1b0082ed7409244a6125553bfbea6db18e85fe9b",
+      "mode": "100644",
+      "bytes": 1052
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_3avgsaf_finetune.yaml",
+      "sha": "776bb6c924285d87d192b95e4570f9bf220e50c3",
+      "mode": "100644",
+      "bytes": 704
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_3avgsf_finetune.yaml",
+      "sha": "d41eac25144e7809b82b64181e7e07e95b85924c",
+      "mode": "100644",
+      "bytes": 700
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_3f_finetune.yaml",
+      "sha": "6a7fcc4ff3e6ca488ae16c7f70d2fefc510c0118",
+      "mode": "100644",
+      "bytes": 836
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_3s_finetune.yaml",
+      "sha": "070a8ecd30ac3a12c3786b8257eec58e4d8410f6",
+      "mode": "100644",
+      "bytes": 836
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_finetune.yaml",
+      "sha": "ffe4306480417bed93ebb118ca005654bfa3b31b",
+      "mode": "100644",
+      "bytes": 670
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_2avgf_sf_finetune.yaml",
+      "sha": "e55c21b5a60cd534d03cabc475b3c3428fddc2e3",
+      "mode": "100644",
+      "bytes": 915
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_3avgf_finetune.yaml",
+      "sha": "1b04529333a41e514920760ad224918e2cddc220",
+      "mode": "100644",
+      "bytes": 919
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_3avgs_finetune.yaml",
+      "sha": "630381cb32ef897fc6a7d9a6df45b9e17634b496",
+      "mode": "100644",
+      "bytes": 1008
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_3avgsaf_finetune.yaml",
+      "sha": "9f4bcc0dca57640671ad921202de9aac6f91df18",
+      "mode": "100644",
+      "bytes": 923
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_3avgsf_finetune.yaml",
+      "sha": "1b04529333a41e514920760ad224918e2cddc220",
+      "mode": "100644",
+      "bytes": 919
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_3f_finetune.yaml",
+      "sha": "8e8563b00be383033321bcf8f7907cc92b093780",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_3s_finetune.yaml",
+      "sha": "1573d06e8bbd25d30e2ac2b8bdae6a3bcfa4733a",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_3sf_finetune.yaml",
+      "sha": "e52930293a03ecc06a77db51db4d382040c725be",
+      "mode": "100644",
+      "bytes": 889
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed-9sf_freeze_finetune.yaml",
+      "sha": "612d0ab115ee329e8d8e0b9bcafec32ee6c620dc",
+      "mode": "100644",
+      "bytes": 766
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/finetune/small-norm-embed_finetune.yaml",
+      "sha": "63cb826f5322db6dd87ab2d15555c58c89e6467f",
+      "mode": "100644",
+      "bytes": 660
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-finetune-deit.yaml",
+      "sha": "2bf1344bed97dbf5a8ef850cb0f1bcb92c75afdb",
+      "mode": "100644",
+      "bytes": 1244
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-finetune.yaml",
+      "sha": "7c6b5e7d391ba08510bf14d80df25b46c0851c2b",
+      "mode": "100644",
+      "bytes": 933
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-nope.yaml",
+      "sha": "5a97a70a1af758d6bf9c73d93eef224dfbe5a89c",
+      "mode": "100644",
+      "bytes": 271
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-3groupffn.yaml",
+      "sha": "e5fc2e40971fafc6aa88ae74b95b65cf5082d99d",
+      "mode": "100644",
+      "bytes": 132
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-3groupffn_winoutproj-d16.yaml",
+      "sha": "3d81c393ff9fa43ff76b5ee1f0ea61924930ef0f",
+      "mode": "100644",
+      "bytes": 193
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-3groupffn_winoutproj.yaml",
+      "sha": "356f6f2c7367d366e369683a5a5ea0d0ff82e26b",
+      "mode": "100644",
+      "bytes": 179
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-3groupffn_wproj.yaml",
+      "sha": "617f1383c66780caaae0d29473c10e15fa20ee84",
+      "mode": "100644",
+      "bytes": 154
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-3groupffn_wproj_res.yaml",
+      "sha": "722c7ac5e86b87c9ce2d91120bae933fde001f20",
+      "mode": "100644",
+      "bytes": 175
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-3groupffnx2_wproj.yaml",
+      "sha": "5c03a5de370438c502e2f9ae73f8ca1edc0ee6f8",
+      "mode": "100644",
+      "bytes": 174
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-3sf6f3sf.yaml",
+      "sha": "d062eac5e5a4d2e4879742374cfec799baf76a87",
+      "mode": "100644",
+      "bytes": 225
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-6groupffn.yaml",
+      "sha": "fbd043059e787a40fad8600d11e8c476cbb3bf8a",
+      "mode": "100644",
+      "bytes": 132
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-6sf6f.yaml",
+      "sha": "eb7adcbb2ec1f94fb69eebaa38fc6bba90f3b050",
+      "mode": "100644",
+      "bytes": 230
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-6sf_mlp4_6sf_mlp1.yaml",
+      "sha": "0979b92ef82740f8f58cb2a9708c7f8db75e5546",
+      "mode": "100644",
+      "bytes": 123
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-augdeit-finetune.yaml",
+      "sha": "9c7abaa5ae43b652478942972b059faac857471d",
+      "mode": "100644",
+      "bytes": 1273
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-finetune.yaml",
+      "sha": "124f25b692dd1f88c2e3064201bf273ea3de254c",
+      "mode": "100644",
+      "bytes": 990
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-res.yaml",
+      "sha": "da3378aef1bb92f29c42bbb416e4d01a76d5c7ec",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-sepmlp_e1s1.yaml",
+      "sha": "0e1ba27593806277b95dffa5b3cc38e0edf7661b",
+      "mode": "100644",
+      "bytes": 142
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-sepmlp_e1s4.yaml",
+      "sha": "2f66de3a74f8fdf3edb766230b077ad37789259e",
+      "mode": "100644",
+      "bytes": 143
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-sf11f.yaml",
+      "sha": "0a3907979a175a8875c1bf0c4ebcbf455c38efad",
+      "mode": "100644",
+      "bytes": 235
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed-sf11fsf.yaml",
+      "sha": "06e968b2e16b3265ff7a2172be30a9594824106c",
+      "mode": "100644",
+      "bytes": 229
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-norm-embed.yaml",
+      "sha": "0d36bb0caafc50541f72230ad06d04c92e056417",
+      "mode": "100644",
+      "bytes": 57
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-post-norm-res.yaml",
+      "sha": "f8e891ec82b7d3b65351510d83fe0bc0f4062b2e",
+      "mode": "100644",
+      "bytes": 66
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-post-norm.yaml",
+      "sha": "61032ce2f029d049561eb59b6223ad7526921dd9",
+      "mode": "100644",
+      "bytes": 56
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small-ra.yaml",
+      "sha": "c00734d2a0591dfd12b458109d7c7bebbd8b9852",
+      "mode": "100644",
+      "bytes": 117
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small.yaml",
+      "sha": "2ff77d56cb075c3ad3d590b74ba5b32cf20bea04",
+      "mode": "100644",
+      "bytes": 1296
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/small_local.yaml",
+      "sha": "41a02a8b1824ec42a63d03a0d9cb9817e84b78a0",
+      "mode": "100644",
+      "bytes": 1283
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/t2t/small-norm-embed-convt2t.yaml",
+      "sha": "a69d760e89afe0a34c529190a40222a8ecd0eb77",
+      "mode": "100644",
+      "bytes": 123
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/t2t/small-norm-embed-t2t.yaml",
+      "sha": "ae4bb0633adfbe8d35c609f967b7439e37f04f74",
+      "mode": "100644",
+      "bytes": 123
+    },
+    {
+      "path": "experiments/imagenet/vit/deit/tiny.yaml",
+      "sha": "ae7d5dadbdf1ec664c1ef217f2d7c06011acd788",
+      "mode": "100644",
+      "bytes": 1290
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/b16_lr0.03wd0.yaml",
+      "sha": "c05cc1e28beb5de302d56ea3da2e351b6ef1a5b6",
+      "mode": "100644",
+      "bytes": 1022
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/l14-480-norm-embed.yaml",
+      "sha": "83a3a9873c8851909a322831e904c74a4252a870",
+      "mode": "100644",
+      "bytes": 141
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/l14-512-norm-embed.yaml",
+      "sha": "07c19b601039e777b5ef42b1a2b953e6cfa24b2e",
+      "mode": "100644",
+      "bytes": 141
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/l14-norm-embed-swa.yaml",
+      "sha": "95d5f341f026f8db2781ef74916e55e961085466",
+      "mode": "100644",
+      "bytes": 68
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/l14-norm-embed.yaml",
+      "sha": "eca48c5fe37406a83c927b4e7665795b97ce1744",
+      "mode": "100644",
+      "bytes": 995
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/l16-norm-embed-swa.yaml",
+      "sha": "cd5565e66e54d7df458d60a94ce31e5bb9a74274",
+      "mode": "100644",
+      "bytes": 997
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/l16-norm-embed.yaml",
+      "sha": "f3190a3f73270a022e5433e14a7d215fc642fdef",
+      "mode": "100644",
+      "bytes": 966
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/l16_lr0.03wd0.yaml",
+      "sha": "b4608cfa58f5a1c29396fb9e743c8b14dfd29af6",
+      "mode": "100644",
+      "bytes": 945
+    },
+    {
+      "path": "experiments/imagenet/vit/finetune/s16_lr0.03wd0.yaml",
+      "sha": "3364d47d435c2cda9ef163316581780cff273ddf",
+      "mode": "100644",
+      "bytes": 1021
+    },
+    {
+      "path": "layers/__init__.py",
+      "sha": "d549c2d682d704f5cfb248c4a23700a3245165a3",
+      "mode": "100644",
+      "bytes": 458
+    },
+    {
+      "path": "layers/attention.py",
+      "sha": "b27d6a56942cd42d423eb1d134f09ce3ad38f7e5",
+      "mode": "100644",
+      "bytes": 55986
+    },
+    {
+      "path": "layers/batch_norm.py",
+      "sha": "b44b6de48f1e44ba8f974462fc33b37b6dbd3c72",
+      "mode": "100644",
+      "bytes": 5686
+    },
+    {
+      "path": "layers/blocks.py",
+      "sha": "5ece91111387ecdd59e5527077cbb8af78ebe57b",
+      "mode": "100644",
+      "bytes": 1311
+    },
+    {
+      "path": "layers/dropblock.py",
+      "sha": "29cd41e194e0d0d4e3c0354f52732b45085fbbb2",
+      "mode": "100644",
+      "bytes": 2573
+    },
+    {
+      "path": "layers/dy_relu.py",
+      "sha": "66046377faa1de9aae782e0339ce2381783fa774",
+      "mode": "100755",
+      "bytes": 5693
+    },
+    {
+      "path": "layers/linformer.py",
+      "sha": "5d7cf45c34c3c8c29372c3a32eaaf7cec1d865aa",
+      "mode": "100644",
+      "bytes": 2703
+    },
+    {
+      "path": "layers/longformer2d.py",
+      "sha": "84fb817768206e2a8b7790d94118be56db56697a",
+      "mode": "100644",
+      "bytes": 16217
+    },
+    {
+      "path": "layers/performer.py",
+      "sha": "302a4552e71fb3580cac0d113bcd26e643567e7d",
+      "mode": "100644",
+      "bytes": 7231
+    },
+    {
+      "path": "layers/se_layer.py",
+      "sha": "2c6ac4efce5cebc33a0709359ad198039f2f317d",
+      "mode": "100644",
+      "bytes": 2216
+    },
+    {
+      "path": "layers/shape_spec.py",
+      "sha": "ed7f0d08268a2342cfb8246cc032686f2343ef8f",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "layers/slidingchunk_2d.py",
+      "sha": "b5d9add970e27017f410a08abd1c4d55a73da0f8",
+      "mode": "100644",
+      "bytes": 15300
+    },
+    {
+      "path": "layers/srformer.py",
+      "sha": "bddf067399cc3f4faf903529d1971e9af9b0da0a",
+      "mode": "100644",
+      "bytes": 2227
+    },
+    {
+      "path": "layers/t2t.py",
+      "sha": "d92f07f00b0b715461ea6dd747ba1c7cf37ad709",
+      "mode": "100644",
+      "bytes": 20001
+    },
+    {
+      "path": "layers/wrappers.py",
+      "sha": "70278d011393654426afe309f0f8d287e85f0027",
+      "mode": "100644",
+      "bytes": 7964
+    },
+    {
+      "path": "main_global_local_self_distillation.py",
+      "sha": "73342d6822f031c0f8a59f37b3874b6dd767ef7e",
+      "mode": "100644",
+      "bytes": 29284
+    },
+    {
+      "path": "mainfig.jpg",
+      "sha": "8cecc79b048aafb4ee70986945c9d3319de59a21",
+      "mode": "100644",
+      "bytes": 366416
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "a4f118d13a66e95759ea14ffd3a83c3fd4d8f6dc",
+      "mode": "100644",
+      "bytes": 300
+    },
+    {
+      "path": "models/build.py",
+      "sha": "bfb5d1e2641a502a3b070bbc5dd697b5b819250e",
+      "mode": "100644",
+      "bytes": 292
+    },
+    {
+      "path": "models/cvt_v4_transformer.py",
+      "sha": "6fa12aae615259dbcd8917a61f4dffd8c5db0c1c",
+      "mode": "100644",
+      "bytes": 22590
+    },
+    {
+      "path": "models/registry.py",
+      "sha": "ed92ae026c8addd83fb1cd818acbcf6dd2dbd65a",
+      "mode": "100644",
+      "bytes": 345
+    },
+    {
+      "path": "models/swin_transformer.py",
+      "sha": "32d32a550a0b7898741dcdbb634c7d5e6ee484fb",
+      "mode": "100644",
+      "bytes": 38876
+    },
+    {
+      "path": "models/vision_longformer.py",
+      "sha": "72afebc9c963f38600793485fe30f89f1c132dd9",
+      "mode": "100644",
+      "bytes": 31125
+    },
+    {
+      "path": "models/vision_transformer.py",
+      "sha": "8d392515171f3d59cb0bc475054e0285204c3aa3",
+      "mode": "100644",
+      "bytes": 15838
+    },
+    {
+      "path": "my_utils/hpc.py",
+      "sha": "f0051346f21017b000aac4053f49daea345956f4",
+      "mode": "100644",
+      "bytes": 523
+    },
+    {
+      "path": "my_utils/parser.py",
+      "sha": "a6745729682a4e7ecbf221951a5194faa4476609",
+      "mode": "100644",
+      "bytes": 12385
+    },
+    {
+      "path": "utils.py",
+      "sha": "e5f7b47cce2863b330f42c72d9732785f44207a0",
+      "mode": "100644",
+      "bytes": 22703
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
