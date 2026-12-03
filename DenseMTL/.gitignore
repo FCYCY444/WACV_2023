@@ -1,0 +1,13 @@
+**/__pycache__
+_data
+results
+.vscode
+wandb
+jzout*
+
+# excluded from the party
+/weights
+/jobs
+**.tar.gz
+configs/**/_*
+*.txt
