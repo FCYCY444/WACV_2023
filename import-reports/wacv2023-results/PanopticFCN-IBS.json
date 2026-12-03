@@ -1,0 +1,282 @@
+{
+  "folder": "PanopticFCN-IBS",
+  "repo": "DdeGeus/PanopticFCN-IBS",
+  "resolved_repo": "DdeGeus/PanopticFCN-IBS",
+  "status": "imported",
+  "upstream_commit": "5b5e14e6b692e28d5fb160f8deda8923fe187548",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "18c3a41ecd4659f0d0b4d15f4fe5b99f40a9c458ca9980d60255d630972fb030",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 43,
+  "code_file_count": 23,
+  "source_bytes": 1096329,
+  "example_file": "train.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "d85ae24afbc16424a2a96c0b402897accd77c50e",
+      "mode": "100644",
+      "bytes": 187
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "a9f8335bfc78b6d31dfaa2d4328b453c87a87601",
+      "mode": "100644",
+      "bytes": 6237
+    },
+    {
+      "path": "configs/cityscapes/PanopticFCN-R50-cityscapes-ibs-cropsampling.yaml",
+      "sha": "9df2b59be86120ce518d17a7d176c8e98dc51655",
+      "mode": "100644",
+      "bytes": 2016
+    },
+    {
+      "path": "configs/cityscapes/PanopticFCN-R50-cityscapes.yaml",
+      "sha": "52729d522054bc641f72aa82fbdf1724b2f02a71",
+      "mode": "100644",
+      "bytes": 1792
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-1x-FAST.yaml",
+      "sha": "3446d1715ce377c9d0d04f0e5aaecb449974e8f4",
+      "mode": "100644",
+      "bytes": 1096
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-1x.yaml",
+      "sha": "823ba3eb58768a75b1afbc2243f3390db91a3f8f",
+      "mode": "100644",
+      "bytes": 1023
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-3x-FAST.yaml",
+      "sha": "94362dffeaa573f60f77ef5dd03d22f2ef8042a4",
+      "mode": "100644",
+      "bytes": 1097
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-3x.yaml",
+      "sha": "14b459b7b59812995db7e3946df446695c88c458",
+      "mode": "100644",
+      "bytes": 1024
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-400-3x-FAST.yaml",
+      "sha": "092834e3ab8b41fcb05f753ec3fd9d2194963342",
+      "mode": "100644",
+      "bytes": 1112
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-400-3x.yaml",
+      "sha": "3abe7562b7452a641929c5be4ada7b0346ec52ad",
+      "mode": "100644",
+      "bytes": 1067
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-512-3x-FAST.yaml",
+      "sha": "5179754a77d2b2f7b9a1db161753fb89273f4b08",
+      "mode": "100644",
+      "bytes": 1112
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-512-3x.yaml",
+      "sha": "c1e46a572ff50d6158f0065a6a7dd3fb4ec92a17",
+      "mode": "100644",
+      "bytes": 1067
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-600-3x-FAST.yaml",
+      "sha": "502873cbaa4f53f0a3c449319d8f2900441eb31e",
+      "mode": "100644",
+      "bytes": 1114
+    },
+    {
+      "path": "configs/coco/PanopticFCN-R50-600-3x.yaml",
+      "sha": "4498ba560df0191ababab26322045d7ff1e810d8",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "configs/coco/PanopticFCN-Star-R50-3x-FAST.yaml",
+      "sha": "565609f8b582065aaa41ae994c87cb02f79af6cc",
+      "mode": "100644",
+      "bytes": 1152
+    },
+    {
+      "path": "configs/coco/PanopticFCN-Star-R50-3x.yaml",
+      "sha": "98b50ccfddae0a4e4c81dd1668d2b479c62351e8",
+      "mode": "100644",
+      "bytes": 1079
+    },
+    {
+      "path": "configs/mapillary-vistas/PanopticFCN-R50-mapillaryvistas-ibs-cropsampling.yaml",
+      "sha": "4bbbeca6b90b3831865a000d4d5ddd77dee93ab0",
+      "mode": "100644",
+      "bytes": 2202
+    },
+    {
+      "path": "configs/mapillary-vistas/PanopticFCN-R50-mapillaryvistas.yaml",
+      "sha": "e6a26079d9bfb155050aec9a5a18fb01fa1f9be2",
+      "mode": "100644",
+      "bytes": 1972
+    },
+    {
+      "path": "data/cityscapes/augmentations.py",
+      "sha": "d52343733695b963fbaaf743ae3fa37f23b0041c",
+      "mode": "100644",
+      "bytes": 8222
+    },
+    {
+      "path": "data/cityscapes/cityscapes_panoptic_separated.py",
+      "sha": "d8a55b39c3fb86935b68096dad00c17e26894915",
+      "mode": "100644",
+      "bytes": 9672
+    },
+    {
+      "path": "data/cityscapes/cityscapes_panoptic_separated_sampling.py",
+      "sha": "1269c5e4108e4369eb9116804d5571735117acb6",
+      "mode": "100644",
+      "bytes": 11465
+    },
+    {
+      "path": "data/cityscapes/dataset_mapper.py",
+      "sha": "6f3f247db1e6869e491a83112c887bfb3f673cec",
+      "mode": "100644",
+      "bytes": 9435
+    },
+    {
+      "path": "data/cityscapes/dataset_mapper_sampling.py",
+      "sha": "6133fcaff9b8f7874599e69e3d5568d7d7ddece0",
+      "mode": "100644",
+      "bytes": 13953
+    },
+    {
+      "path": "data/cityscapes/prepare_cityscapes_sampling.py",
+      "sha": "020c8d5a02dc616efcfb25f5a62305f0918db23f",
+      "mode": "100644",
+      "bytes": 3261
+    },
+    {
+      "path": "data/mapillaryvistas/augmentations.py",
+      "sha": "7969fc769a6ad812732e231357436ad3a9f2580e",
+      "mode": "100644",
+      "bytes": 8357
+    },
+    {
+      "path": "data/mapillaryvistas/dataset_mapper.py",
+      "sha": "0f285d102727b1db4393ba475f4300d3670b6e77",
+      "mode": "100644",
+      "bytes": 9695
+    },
+    {
+      "path": "data/mapillaryvistas/dataset_mapper_sampling.py",
+      "sha": "7b95f25d3ee079a0fd0143704e778d4647a9f41f",
+      "mode": "100644",
+      "bytes": 13715
+    },
+    {
+      "path": "data/mapillaryvistas/mapillary_vistas_panoptic_separated.py",
+      "sha": "9ff4e9b2acbf69894e3bf5135d5f3a48920d223d",
+      "mode": "100644",
+      "bytes": 9574
+    },
+    {
+      "path": "data/mapillaryvistas/mapillary_vistas_panoptic_separated_sampling.py",
+      "sha": "a9b48db3949eff1f967267f33a9e59cffc754038",
+      "mode": "100644",
+      "bytes": 11267
+    },
+    {
+      "path": "data/mapillaryvistas/prepare_mapillary_sampling.py",
+      "sha": "c8ee5f26d7d91c5a38f157f2bfd0a573ca757cf6",
+      "mode": "100644",
+      "bytes": 2698
+    },
+    {
+      "path": "docs/panoptic_fcn.png",
+      "sha": "6313d70f14460b086fe5d7f6ef8957a84d7aef4d",
+      "mode": "100644",
+      "bytes": 857073
+    },
+    {
+      "path": "panopticfcn/__init__.py",
+      "sha": "81b43298bda18b704f77ed56a530bc20370af1bf",
+      "mode": "100644",
+      "bytes": 126
+    },
+    {
+      "path": "panopticfcn/backbone_utils.py",
+      "sha": "403adb23968d77a5cfaa9a0840eed1244f271375",
+      "mode": "100644",
+      "bytes": 4469
+    },
+    {
+      "path": "panopticfcn/build_solver.py",
+      "sha": "9e7e12edcf796f1b9bd146a4ce0a1af2fae642f1",
+      "mode": "100644",
+      "bytes": 3241
+    },
+    {
+      "path": "panopticfcn/config.py",
+      "sha": "7672f40958e2096d1f7777a4435acf8b6b6e7256",
+      "mode": "100644",
+      "bytes": 4020
+    },
+    {
+      "path": "panopticfcn/deform_conv_with_off.py",
+      "sha": "37eb057af51142aed83886dfcf22f22a443d6d0e",
+      "mode": "100644",
+      "bytes": 2083
+    },
+    {
+      "path": "panopticfcn/gt_generate.py",
+      "sha": "79c7359baf7f203a4d814e5460840d59dc749dac",
+      "mode": "100644",
+      "bytes": 15665
+    },
+    {
+      "path": "panopticfcn/head.py",
+      "sha": "9a4b6d87ab357b2e380ad38f361f842a54673b76",
+      "mode": "100644",
+      "bytes": 12006
+    },
+    {
+      "path": "panopticfcn/loss.py",
+      "sha": "4cccbb945428a95329548aad03e953a81a95022e",
+      "mode": "100644",
+      "bytes": 7593
+    },
+    {
+      "path": "panopticfcn/panoptic_seg.py",
+      "sha": "5c28791c556ee222762c830094aac0578b896b56",
+      "mode": "100644",
+      "bytes": 30757
+    },
+    {
+      "path": "panopticfcn/utils.py",
+      "sha": "395987092f81bb58773b9bfc5c8cc21d72d97bfd",
+      "mode": "100644",
+      "bytes": 1941
+    },
+    {
+      "path": "train.py",
+      "sha": "cd1990b4d607bc18ee4d601f658bcb6b22b56c26",
+      "mode": "100644",
+      "bytes": 7266
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

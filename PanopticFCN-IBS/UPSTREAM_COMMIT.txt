@@ -1,0 +1,6 @@
+Original source: https://github.com/DdeGeus/PanopticFCN-IBS
+Resolved source: https://github.com/DdeGeus/PanopticFCN-IBS
+Imported upstream SHA: 5b5e14e6b692e28d5fb160f8deda8923fe187548
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
