@@ -1,5 +1,40 @@
-# WACV 2023 参考源码
+# WACV_2023 参考源码
 
-两份清单共 50 条作者仓库或组件记录，按上游 GitHub 地址去重后为 38 个仓库（12 条重复）。另有 9 条去重后的待核实项目或源码线索。
+本仓库整理上传的“冠层图”和“叶面斑块”两份代码清单，保留原项目名称并合并重复仓库。
 
-源码导入尚未完成；实际状态以逐项目导入记录和最终报告为准。
+两份清单共 **50** 条作者仓库或组件记录（冠层图 21、叶面斑块 29），去重后 **38** 个仓库，合并 **12** 个重复项。另有 9 条去重后的待核实项目或源码线索，见 [待核实项目](pending-projects.md)。
+
+## 当前状态（2026-12-03）
+
+已导入 **22** 个实际源码快照；**16** 个项目仅保留来源链接；**0** 个导入失败。
+
+仓库已保存 **3,332** 个上游文件，其中 **1,936** 个代码文件。实际源码保存状态见下表和导入报告。
+
+- [完整导入报告](import-reports/wacv2023-import.md)
+- [项目清单与状态 CSV](projects.csv)
+- [仅保留来源链接的项目及原因](unverified-sources.md)
+- 原始清单：[冠层图](sources/冠层图.md)、[叶面斑块](sources/叶面斑块.md)
+
+## 可直接查看的源码
+
+- [ConfMix/detect.py](ConfMix/detect.py)
+- [dla-afa/afa/__init__.py](dla-afa/afa/__init__.py)
+- [Self-Attentive-Pooling-for-Efficient-Deep-Learning/base/ann.py](Self-Attentive-Pooling-for-Efficient-Deep-Learning/base/ann.py)
+- [BoxMask/conversion_scripts/imagenet2coco_det.py](BoxMask/conversion_scripts/imagenet2coco_det.py)
+- [ISSA/load_config.py](ISSA/load_config.py)
+- [global-local-self-distillation/main_global_local_self_distillation.py](global-local-self-distillation/main_global_local_self_distillation.py)
+
+## 保存方式
+
+每个已导入项目保存原有代码、README、许可证及相关说明，并记录上游固定提交。所有项目按原仓库名建目录；没有用 Git 子模块或空索引代替已标记成功的源码快照。
+
+每个项目的 `SOURCE.md` 和 `UPSTREAM_COMMIT.txt` 给出来源、范围和提交。若上游已经占用这些名称，会保留上游原文件，并将新增说明写为 `IMPORT_*` 文件；准确路径见逐项目 JSON。
+
+快照不包含 Git 历史、外部下载的模型权重/数据集、Git LFS 对象、子模块内容、超过 20 MiB 的文件及不安全的软链接。未运行任何上游安装、训练或推理程序；成功导入表示源码文件与固定提交相符，不表示已完成运行复现。
+
+为控制大型综合仓库的体积，以下项目使用指定范围：
+
+
+各项目仍遵循其原有许可证及第三方例外。非商业、署名或 ShareAlike 等条件保留在对应目录的许可文件和来源说明中；本汇总仓库未统一改变这些许可。
+
+原始上传清单中的“待下载”文字作为历史输入保留，当前状态以本 README、`projects.csv` 和导入报告为准。
