@@ -1,0 +1,6 @@
+Original source: https://github.com/cbmi-group/SCTS
+Resolved source: https://github.com/cbmi-group/SCTS
+Imported upstream SHA: 174a276fceecc63be2a846dc926ecd9212ccedb2
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
