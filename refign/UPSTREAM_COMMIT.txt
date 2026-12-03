@@ -1,0 +1,6 @@
+Original source: https://github.com/brdav/refign
+Resolved source: https://github.com/brdav/refign
+Imported upstream SHA: 4efc6a8db31a8624068612e85b21fd841ba8bfd0
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

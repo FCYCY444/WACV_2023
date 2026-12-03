@@ -1,0 +1,462 @@
+{
+  "folder": "refign",
+  "repo": "brdav/refign",
+  "resolved_repo": "brdav/refign",
+  "status": "imported",
+  "upstream_commit": "4efc6a8db31a8624068612e85b21fd841ba8bfd0",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "e6df3fe7c9ec99239702744b184072f25a802d2b817b2bed5493cf7420918219",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 73,
+  "code_file_count": 45,
+  "source_bytes": 824876,
+  "example_file": "setup.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "fd37a03122160b8b8a2a8e2cc81486b4b34f13fc",
+      "mode": "100644",
+      "bytes": 238
+    },
+    {
+      "path": "LICENSE",
+      "sha": "9af1eb0080e0579215fac471a66a71ff72524bca",
+      "mode": "100644",
+      "bytes": 1061
+    },
+    {
+      "path": "README.md",
+      "sha": "b7294cc3bbbc707d61a40482f8c2da1e0ea21c80",
+      "mode": "100644",
+      "bytes": 15862
+    },
+    {
+      "path": "configs/cityscapes_acdc/ablations/refign_daformer_row1.yaml",
+      "sha": "00f753f37b08f7d07f816dd6e00d643acada4795",
+      "mode": "100644",
+      "bytes": 5068
+    },
+    {
+      "path": "configs/cityscapes_acdc/ablations/refign_daformer_row2.yaml",
+      "sha": "aabefd4a12ab0e3d5032ac93673fa835f4cd8a04",
+      "mode": "100644",
+      "bytes": 5067
+    },
+    {
+      "path": "configs/cityscapes_acdc/ablations/refign_daformer_row3.yaml",
+      "sha": "1e49d874231da21e14558cb464e95a320fd72ce1",
+      "mode": "100644",
+      "bytes": 5047
+    },
+    {
+      "path": "configs/cityscapes_acdc/ablations/refign_daformer_row4.yaml",
+      "sha": "f55e39c700123910a2296d1e0fe8a072ad70ff08",
+      "mode": "100644",
+      "bytes": 5027
+    },
+    {
+      "path": "configs/cityscapes_acdc/ablations/refign_daformer_row5.yaml",
+      "sha": "e26a152a58be0683d3a94bc479f597a060b96b19",
+      "mode": "100644",
+      "bytes": 5030
+    },
+    {
+      "path": "configs/cityscapes_acdc/ablations/refign_daformer_row6.yaml",
+      "sha": "25619346bdb8c689060b57c60346fbb4f8635d56",
+      "mode": "100644",
+      "bytes": 5029
+    },
+    {
+      "path": "configs/cityscapes_acdc/refign_daformer.yaml",
+      "sha": "d5fd8289e2cedc7d6a297d41e4658a997f27ad77",
+      "mode": "100644",
+      "bytes": 5014
+    },
+    {
+      "path": "configs/cityscapes_acdc/refign_deeplabv2.yaml",
+      "sha": "99a7bcfb26b933a98069ffe2c9220d88cc9bb928",
+      "mode": "100644",
+      "bytes": 5004
+    },
+    {
+      "path": "configs/cityscapes_acdc/refign_hrda_star.yaml",
+      "sha": "8a0a9f67259b643d68e992c792e156eb13065933",
+      "mode": "100644",
+      "bytes": 4964
+    },
+    {
+      "path": "configs/cityscapes_darkzurich/refign_daformer.yaml",
+      "sha": "9774b8417794a81bf424d4892766813c26ab93f2",
+      "mode": "100644",
+      "bytes": 6396
+    },
+    {
+      "path": "configs/cityscapes_darkzurich/refign_deeplabv2.yaml",
+      "sha": "403a07d4cbc9b26fd2a016835c42829550d2626c",
+      "mode": "100644",
+      "bytes": 6395
+    },
+    {
+      "path": "configs/cityscapes_darkzurich/refign_hrda_star.yaml",
+      "sha": "1acb9d070a01c079447afd0a72bbf9ceddc01185",
+      "mode": "100644",
+      "bytes": 5980
+    },
+    {
+      "path": "configs/cityscapes_robotcar/refign_daformer.yaml",
+      "sha": "aaad61271e498f8520739fa9201024451b6e36d6",
+      "mode": "100644",
+      "bytes": 5441
+    },
+    {
+      "path": "configs/cityscapes_robotcar/refign_deeplabv2.yaml",
+      "sha": "b82c3da6e517df1080fd2aa15e3aa6c896f0ae87",
+      "mode": "100644",
+      "bytes": 5440
+    },
+    {
+      "path": "configs/megadepth/uawarpc_evalonly.yaml",
+      "sha": "17760152c977c72148fe6614d693be5382b6f610",
+      "mode": "100644",
+      "bytes": 3358
+    },
+    {
+      "path": "configs/megadepth/uawarpc_stage1.yaml",
+      "sha": "3573ea7f7febb9f030bad31304c3ca9574f8df0e",
+      "mode": "100644",
+      "bytes": 5748
+    },
+    {
+      "path": "configs/megadepth/uawarpc_stage2.yaml",
+      "sha": "d48053ffb57ccc6ddb9a8c851d589229c0341022",
+      "mode": "100644",
+      "bytes": 5830
+    },
+    {
+      "path": "data_modules/__init__.py",
+      "sha": "3ee021de84cd63ce5db631a4ded44cc6b65a9a26",
+      "mode": "100644",
+      "bytes": 53
+    },
+    {
+      "path": "data_modules/combined_data_module.py",
+      "sha": "82e484f2e05a7a11078fbb57c6ac75b3522d1abb",
+      "mode": "100644",
+      "bytes": 12346
+    },
+    {
+      "path": "data_modules/datasets/__init__.py",
+      "sha": "a9c944c37bb310185b44c2e59d12b76c896abba1",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "data_modules/datasets/acdc.py",
+      "sha": "c3bf965bd6dabc34ba16a0865d30e81339317e10",
+      "mode": "100644",
+      "bytes": 4915
+    },
+    {
+      "path": "data_modules/datasets/bdd100knight.py",
+      "sha": "14b7ea3219fd3c1c0b5f3144980df6af625a5eda",
+      "mode": "100644",
+      "bytes": 2617
+    },
+    {
+      "path": "data_modules/datasets/cityscapes.py",
+      "sha": "67c6bb5f04c6b6369f290fd6ac60c30590f3fe26",
+      "mode": "100644",
+      "bytes": 7567
+    },
+    {
+      "path": "data_modules/datasets/darkzurich.py",
+      "sha": "e0c8245e5201cedf2d1523e015d118396dd1a89e",
+      "mode": "100644",
+      "bytes": 6347
+    },
+    {
+      "path": "data_modules/datasets/lists/images_trainval_night_correct_filenames.txt",
+      "sha": "d0a027bc558c57135db8389c7dacf7ced1790efa",
+      "mode": "100644",
+      "bytes": 3367
+    },
+    {
+      "path": "data_modules/datasets/lists/test_scenes_MegaDepth.txt",
+      "sha": "4d0fe26c9b4850c61172d586d54a110be89e5a87",
+      "mode": "100644",
+      "bytes": 94
+    },
+    {
+      "path": "data_modules/datasets/lists/train_debug_scenes_MegaDepth.txt",
+      "sha": "d602ba823bb7f26089d99863e23b09968d4a0398",
+      "mode": "100644",
+      "bytes": 35
+    },
+    {
+      "path": "data_modules/datasets/lists/train_scenes_MegaDepth.txt",
+      "sha": "884aa6bb93692b21974030778423375a0e52db7e",
+      "mode": "100644",
+      "bytes": 749
+    },
+    {
+      "path": "data_modules/datasets/lists/validation_scenes_MegaDepth.txt",
+      "sha": "e05db69b35cd0da9c6c7f22e20a53e055decc080",
+      "mode": "100644",
+      "bytes": 124
+    },
+    {
+      "path": "data_modules/datasets/lists/zurich_dn_pair_train.csv",
+      "sha": "5c98325748b4d1d18fdb93e05bee525ccb776caf",
+      "mode": "100644",
+      "bytes": 202944
+    },
+    {
+      "path": "data_modules/datasets/megadepth.py",
+      "sha": "61424dd7d913e9e5ea26941f42cc59eb52cfe756",
+      "mode": "100644",
+      "bytes": 18764
+    },
+    {
+      "path": "data_modules/datasets/nighttimedriving.py",
+      "sha": "3a8f107fcbd5bae7b96a6af5c37763033d51acaf",
+      "mode": "100644",
+      "bytes": 3307
+    },
+    {
+      "path": "data_modules/datasets/robotcar.py",
+      "sha": "1a28d45054b804e24a866ef2c8272d0e9863c510",
+      "mode": "100644",
+      "bytes": 6883
+    },
+    {
+      "path": "data_modules/datasets/robotcarmatching.py",
+      "sha": "5742cdc9b15ede5e6a492ad65129af0d597f1db6",
+      "mode": "100644",
+      "bytes": 4363
+    },
+    {
+      "path": "data_modules/transforms.py",
+      "sha": "def001d0c762066287682e8ff6285b5ecac45ca2",
+      "mode": "100644",
+      "bytes": 58832
+    },
+    {
+      "path": "docs/method.png",
+      "sha": "367906c99a4ce2dbb54c8555541f4a88ec457f58",
+      "mode": "100644",
+      "bytes": 159207
+    },
+    {
+      "path": "helpers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "helpers/callbacks.py",
+      "sha": "e002661b1ff28a1852a58026c73756901b2b84b0",
+      "mode": "100644",
+      "bytes": 1007
+    },
+    {
+      "path": "helpers/cli.py",
+      "sha": "1587aa0e4f3811710d460b86411d8e8aa021c394",
+      "mode": "100644",
+      "bytes": 967
+    },
+    {
+      "path": "helpers/dacs_transforms.py",
+      "sha": "76e8a1c9a7d3afc1280ba5e139fc176a958b766b",
+      "mode": "100644",
+      "bytes": 4044
+    },
+    {
+      "path": "helpers/lr_scheduler.py",
+      "sha": "e9dd5158c2058aa8be9a5832485e5b5a07e5bd22",
+      "mode": "100644",
+      "bytes": 2037
+    },
+    {
+      "path": "helpers/matching_utils.py",
+      "sha": "811ecc917189a9c2c1bb233c1eaec87fcbf69928",
+      "mode": "100644",
+      "bytes": 8337
+    },
+    {
+      "path": "helpers/metrics.py",
+      "sha": "936f488f1842ffa25aed46793a42640641670ad1",
+      "mode": "100644",
+      "bytes": 16982
+    },
+    {
+      "path": "helpers/utils.py",
+      "sha": "f6ceeb64c6e0103f301e1c477373f0fe1285ceee",
+      "mode": "100644",
+      "bytes": 1857
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "aa7c036eb4480a36377a0ad5f44b0f9b2171d158",
+      "mode": "100644",
+      "bytes": 110
+    },
+    {
+      "path": "models/alignment_model.py",
+      "sha": "1a125d483b088c577f8972c04e1ca31ef816804f",
+      "mode": "100644",
+      "bytes": 10450
+    },
+    {
+      "path": "models/backbones/__init__.py",
+      "sha": "aac04d7ff02f35a920d3dbe512fb214402354b61",
+      "mode": "100644",
+      "bytes": 98
+    },
+    {
+      "path": "models/backbones/mix_transformer.py",
+      "sha": "05a0de1b87293c7a98397eed70b158e2b2791516",
+      "mode": "100644",
+      "bytes": 19007
+    },
+    {
+      "path": "models/backbones/resnet.py",
+      "sha": "c75ea0e6012d5e1487291bcaa5884e173625bee3",
+      "mode": "100644",
+      "bytes": 15034
+    },
+    {
+      "path": "models/backbones/vgg.py",
+      "sha": "56a8574d5e839230e764214638124e3dc9ee6f91",
+      "mode": "100644",
+      "bytes": 5310
+    },
+    {
+      "path": "models/correlation_ops/__init__.py",
+      "sha": "6a5a5d0388b72f373e0fe2fc763bd8032952241b",
+      "mode": "100644",
+      "bytes": 1235
+    },
+    {
+      "path": "models/correlation_ops/correlation.cpp",
+      "sha": "935e7d74585d88478f7fb00c2939cd5b064b1f3c",
+      "mode": "100644",
+      "bytes": 6037
+    },
+    {
+      "path": "models/correlation_ops/correlation_cuda_kernel.cu",
+      "sha": "83183759255a1690bd74f014820f46135e23b59c",
+      "mode": "100644",
+      "bytes": 10475
+    },
+    {
+      "path": "models/correlation_ops/correlation_function.py",
+      "sha": "efc6a48b4ab5b366b2c9ab2f2b148ba8a3448a11",
+      "mode": "100644",
+      "bytes": 4109
+    },
+    {
+      "path": "models/correlation_ops/correlation_sampler.cpp",
+      "sha": "204d0f3f7cf3141332bb8d50dbea61bebb686ff8",
+      "mode": "100644",
+      "bytes": 4442
+    },
+    {
+      "path": "models/correlation_ops/correlation_sampler_cpu.cpp",
+      "sha": "665ba5f5bfaaf20976060129d41e567979d43e00",
+      "mode": "100644",
+      "bytes": 1085
+    },
+    {
+      "path": "models/heads/__init__.py",
+      "sha": "cd0620fe3f26e7a2cc98c56fe505f8e03d70d53e",
+      "mode": "100644",
+      "bytes": 142
+    },
+    {
+      "path": "models/heads/base.py",
+      "sha": "3ca3f85a32aba9a4da44e1ad2951f9d3214a8a78",
+      "mode": "100644",
+      "bytes": 1466
+    },
+    {
+      "path": "models/heads/daformer.py",
+      "sha": "9cfc7fdf8dd050fb91647922ff93a5c8fb67d074",
+      "mode": "100644",
+      "bytes": 8103
+    },
+    {
+      "path": "models/heads/deeplabv2.py",
+      "sha": "c3114dbe8020348591ea2a92f40ea5d21496f099",
+      "mode": "100644",
+      "bytes": 1025
+    },
+    {
+      "path": "models/heads/segformer.py",
+      "sha": "d83f2fc46b65dc878021db39081539012ce83291",
+      "mode": "100644",
+      "bytes": 4047
+    },
+    {
+      "path": "models/heads/uawarpc.py",
+      "sha": "7ea76c39e50db609bcaf7e79fda5df7109df2102",
+      "mode": "100644",
+      "bytes": 14238
+    },
+    {
+      "path": "models/hrda.py",
+      "sha": "30ff5879dc8fb5fbc0f7ce50c89b9c5b5a1df38b",
+      "mode": "100644",
+      "bytes": 9030
+    },
+    {
+      "path": "models/losses.py",
+      "sha": "3b229538a24dee77392c7962caf99cfbdccd1dce",
+      "mode": "100644",
+      "bytes": 14775
+    },
+    {
+      "path": "models/modules.py",
+      "sha": "ac8f71fdccc6d6f4962118d82dfdd240af60a8af",
+      "mode": "100644",
+      "bytes": 23965
+    },
+    {
+      "path": "models/segmentation_model.py",
+      "sha": "73fbca44ce4e6d51b3f213d882a614f5c36af949",
+      "mode": "100644",
+      "bytes": 30910
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "881076172d0d5f8217bf2e86f00ffa7afc8f9943",
+      "mode": "100644",
+      "bytes": 191
+    },
+    {
+      "path": "setup.py",
+      "sha": "f9d6edfa20bdbb81853133ddca91ef3e8119d4f5",
+      "mode": "100644",
+      "bytes": 329
+    },
+    {
+      "path": "tools/convert_cityscapes.py",
+      "sha": "a913ec0b581784a6854f90729c0c0c744d4df193",
+      "mode": "100644",
+      "bytes": 3837
+    },
+    {
+      "path": "tools/run.py",
+      "sha": "c67d4df5b6fcf90a227281ccc9b88d1f817cb6eb",
+      "mode": "100644",
+      "bytes": 392
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
