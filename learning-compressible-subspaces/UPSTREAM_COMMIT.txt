@@ -1,0 +1,6 @@
+Original source: https://github.com/apple-aiml-research/learning-compressible-subspaces
+Resolved source: https://github.com/apple-aiml-research/learning-compressible-subspaces
+Imported upstream SHA: e6d3924368faccbdfd3d89c4a4735dba947275c9
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

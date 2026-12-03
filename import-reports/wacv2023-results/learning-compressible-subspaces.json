@@ -1,0 +1,306 @@
+{
+  "folder": "learning-compressible-subspaces",
+  "repo": "apple-aiml-research/learning-compressible-subspaces",
+  "resolved_repo": "apple-aiml-research/learning-compressible-subspaces",
+  "status": "imported",
+  "upstream_commit": "e6d3924368faccbdfd3d89c4a4735dba947275c9",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "a55da01a79ac964d99b5c42f23a29293850c40af66dd16c051d4cb5b5b00eb03",
+  "scope_paths": [],
+  "license_label": "Apple software license",
+  "source_file_count": 47,
+  "code_file_count": 31,
+  "source_bytes": 227756,
+  "example_file": "args.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "ACKNOWLEDGMENTS",
+      "sha": "4a3c447eeaf679d65f183bf83f831ee233da742d",
+      "mode": "100644",
+      "bytes": 33739
+    },
+    {
+      "path": "LICENSE",
+      "sha": "b7048f7a4a9f24c30d128676193d326294b422db",
+      "mode": "100644",
+      "bytes": 2317
+    },
+    {
+      "path": "README.md",
+      "sha": "7eb6c846e03bb637ec02903244ff4adadd736deb",
+      "mode": "100644",
+      "bytes": 9397
+    },
+    {
+      "path": "args.py",
+      "sha": "8a8a4fb789b206d777cdf37e407d18dc16ac42a2",
+      "mode": "100644",
+      "bytes": 7702
+    },
+    {
+      "path": "configs/quantized/lcs_l.yaml",
+      "sha": "d5e37162760e888c5d5fcad6ae06f997101914ee",
+      "mode": "100644",
+      "bytes": 1089
+    },
+    {
+      "path": "configs/quantized/lcs_p.yaml",
+      "sha": "27a09d822aefd2588348e9cdfb1d32af0b625d92",
+      "mode": "100644",
+      "bytes": 1167
+    },
+    {
+      "path": "configs/quantized/target_bit_width.yaml",
+      "sha": "46627ce3a25a7e36ee6433c7fdb1380d7a8dcbe7",
+      "mode": "100644",
+      "bytes": 1061
+    },
+    {
+      "path": "configs/structured_sparsity/lcs_l.yaml",
+      "sha": "21b6755dd42f5687dd71273ddb2263b87e3a1717",
+      "mode": "100644",
+      "bytes": 1479
+    },
+    {
+      "path": "configs/structured_sparsity/lcs_p.yaml",
+      "sha": "e67d3bf7569b349cc41798a8a7f0bd9fc359c090",
+      "mode": "100644",
+      "bytes": 1455
+    },
+    {
+      "path": "configs/structured_sparsity/lec.yaml",
+      "sha": "aafb5bf83cb6a8f59cf1ab2b13714fbbc3851405",
+      "mode": "100644",
+      "bytes": 919
+    },
+    {
+      "path": "configs/structured_sparsity/ns.yaml",
+      "sha": "930f887804714e7bf3845a99127f95b1396749f5",
+      "mode": "100644",
+      "bytes": 1531
+    },
+    {
+      "path": "configs/structured_sparsity/us.yaml",
+      "sha": "2a7f38067cfff1d8391ac8ceaa33bb11765f223e",
+      "mode": "100644",
+      "bytes": 1455
+    },
+    {
+      "path": "configs/unstructured_sparsity/lcs_l.yaml",
+      "sha": "6bce21fea29c2ff64073742581a5af3ef857523e",
+      "mode": "100644",
+      "bytes": 1157
+    },
+    {
+      "path": "configs/unstructured_sparsity/lcs_p.yaml",
+      "sha": "416b39a7a0bcf282425806a0abe4b7eda2968c25",
+      "mode": "100644",
+      "bytes": 1321
+    },
+    {
+      "path": "configs/unstructured_sparsity/target_topk.yaml",
+      "sha": "c71df9b7b05b795fc1f173e7d0fc99699d092a6b",
+      "mode": "100644",
+      "bytes": 957
+    },
+    {
+      "path": "curve_utils.py",
+      "sha": "9b749cc4a9de4e40543541d7c7a19de4c144baac",
+      "mode": "100644",
+      "bytes": 2917
+    },
+    {
+      "path": "get_training_params.py",
+      "sha": "77032ac227aa454cf37d752d28e677cba23c7d9d",
+      "mode": "100644",
+      "bytes": 9759
+    },
+    {
+      "path": "main.py",
+      "sha": "baac59373f7b5ebbf596ae80b9f846c6ea1f4f5c",
+      "mode": "100644",
+      "bytes": 415
+    },
+    {
+      "path": "model_logging.py",
+      "sha": "1f973ffc4fdce8b2cf089981d5d3cc3974a80860",
+      "mode": "100644",
+      "bytes": 5308
+    },
+    {
+      "path": "models/builder.py",
+      "sha": "14ff1e14a0ceb8230f2bf8622b519e349b2ff055",
+      "mode": "100644",
+      "bytes": 5785
+    },
+    {
+      "path": "models/init.py",
+      "sha": "59474fe401b40c571ae6003b13d446ffaf897a3a",
+      "mode": "100644",
+      "bytes": 207
+    },
+    {
+      "path": "models/modules.py",
+      "sha": "2e2b49891363057b745f2ee5a67648112b145334",
+      "mode": "100644",
+      "bytes": 15732
+    },
+    {
+      "path": "models/networks/__init__.py",
+      "sha": "9f4de486886e03e8b0fbff1f5dba6328c3ec06b9",
+      "mode": "100644",
+      "bytes": 393
+    },
+    {
+      "path": "models/networks/channel_selection.py",
+      "sha": "f5e82247c459f7f75a015482126841dc2b8fcbc8",
+      "mode": "100644",
+      "bytes": 1552
+    },
+    {
+      "path": "models/networks/cpreresnet.py",
+      "sha": "cc2cc00f96e5c541605113c15c9b8ec1d3848517",
+      "mode": "100644",
+      "bytes": 6299
+    },
+    {
+      "path": "models/networks/model_profiling.py",
+      "sha": "d8e18b33a30b94b4a3e646372ef74692dd64231a",
+      "mode": "100644",
+      "bytes": 7001
+    },
+    {
+      "path": "models/networks/resnet.py",
+      "sha": "ad679f64c56189fe3f83a62602a570e1597bdd8d",
+      "mode": "100644",
+      "bytes": 5553
+    },
+    {
+      "path": "models/networks/resprune.py",
+      "sha": "2a504e2d106dfc6463037d8d3ab7a4ca1a16c82a",
+      "mode": "100644",
+      "bytes": 5246
+    },
+    {
+      "path": "models/networks/utils.py",
+      "sha": "6cfbad66f98165efbfc7799d37a748df03d3e5e6",
+      "mode": "100644",
+      "bytes": 1066
+    },
+    {
+      "path": "models/networks/vgg.py",
+      "sha": "0c468e3d90c9c5e4d526901f1a4a7da19a883798",
+      "mode": "100644",
+      "bytes": 4807
+    },
+    {
+      "path": "models/networks/vggprune.py",
+      "sha": "fcc4bb5dc727ef6368e09e9b0abafcea7bd6ab82",
+      "mode": "100644",
+      "bytes": 2649
+    },
+    {
+      "path": "models/quantize_affine.py",
+      "sha": "8fea43ff96fb14aaacb4c3cf72634ca5ae07aaf4",
+      "mode": "100644",
+      "bytes": 14297
+    },
+    {
+      "path": "models/quantized_modules.py",
+      "sha": "32e204d121a9791e6e5f5d4186a8af592d595f2d",
+      "mode": "100644",
+      "bytes": 12151
+    },
+    {
+      "path": "models/sparse_modules.py",
+      "sha": "941f2c78749ec9d8aa76e0faa3e1a141b42eb5c4",
+      "mode": "100644",
+      "bytes": 2115
+    },
+    {
+      "path": "models/special_tensors.py",
+      "sha": "c0ebac4ab996b305d4af158e61ede7d45f0985a2",
+      "mode": "100644",
+      "bytes": 5002
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "92505b4666d8df751758e0e98c9d29ba821dd521",
+      "mode": "100644",
+      "bytes": 113
+    },
+    {
+      "path": "schedulers.py",
+      "sha": "5875627aa71a29250430bc210369f6f69eb20522",
+      "mode": "100644",
+      "bytes": 866
+    },
+    {
+      "path": "setup.sh",
+      "sha": "f6a0d658462b652a857cd1dd5110a872fadc172c",
+      "mode": "100644",
+      "bytes": 32
+    },
+    {
+      "path": "tools/format-python",
+      "sha": "0e0d101163edc1915bc03189778dcb62981326b4",
+      "mode": "100755",
+      "bytes": 156
+    },
+    {
+      "path": "tools/remove-whitespace.sh",
+      "sha": "dd06dc2e852f02f7d971f143eedf33172b4ad9d0",
+      "mode": "100755",
+      "bytes": 37
+    },
+    {
+      "path": "train_curve.py",
+      "sha": "c120ede21b41657f634ef863edec0635650dd639",
+      "mode": "100644",
+      "bytes": 13802
+    },
+    {
+      "path": "train_indep.py",
+      "sha": "7721e72daa25cef038281aaafe50766315c34941",
+      "mode": "100644",
+      "bytes": 14349
+    },
+    {
+      "path": "train_quantized.py",
+      "sha": "5821c871466bed2d3ac9727b41fa9438b94df318",
+      "mode": "100644",
+      "bytes": 223
+    },
+    {
+      "path": "train_structured.py",
+      "sha": "6aa372800773d7354d52d731ca82535ab82732cc",
+      "mode": "100644",
+      "bytes": 234
+    },
+    {
+      "path": "train_unstructured.py",
+      "sha": "a673fc8bd0fcc9a389a3cc230b4507719828af57",
+      "mode": "100644",
+      "bytes": 238
+    },
+    {
+      "path": "training_params.py",
+      "sha": "1c5b574e2a56470dcab6cb5b242a73ea6136664c",
+      "mode": "100644",
+      "bytes": 1050
+    },
+    {
+      "path": "utils.py",
+      "sha": "84e67b6f88c508ea12db2ac8c82f276d47d93ffd",
+      "mode": "100644",
+      "bytes": 21656
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
